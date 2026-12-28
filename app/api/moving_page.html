@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>비마디</title>
+    __SHARE__
+    <style>
+      body { margin: 0; min-height: 100dvh; display: grid; place-items: center; color-scheme: light dark; font: 600 16px/1.5 system-ui, sans-serif; }
+      a { padding: 16px; color: inherit; }
+    </style>
+  </head>
+  <body>
+    <a href="__LINK__">bimadi.app</a>
+    <noscript><meta http-equiv="refresh" content="0;url=__LINK__"></noscript>
+    <script nonce="__NONCE__">
+      // 로그인, 알림을 켠 기기, 고른 테마는 주소마다 따로라 옛 주소에서만 알 수 있다. 들고 새 주소로 간다
+      (async () => {
+        const next = new URL("/move", __NEW__);
+        next.searchParams.set("to", location.pathname + location.search);
+        // 서버는 4096자가 넘는 주소를 받지 않는다. 찾던 말이 아주 길면 그 화면까지만 간다
+        if (next.href.length > 3500) next.searchParams.set("to", location.pathname);
+        const kept = ["moved"];
+        // 새 주소가 죽었으면 옛 주소에서 그대로 쓴다
+        const alive = fetch(__NEW__ + "/healthz", { cache: "no-store" }).then((r) => r.ok);
+        const soon = (work) => Promise.race([work, new Promise((_, no) => setTimeout(no, 4000))]);
+        if (!(await soon(alive).catch(() => false))) {
+          const stay = new URL(location.href);
+          stay.searchParams.set("stay", "1");
+          return location.replace(stay.href);
+        }
+        try {
+          const theme = localStorage.getItem("bimadi-theme");
+          if (theme) kept.push("theme=" + encodeURIComponent(theme));
+          if (localStorage.getItem("bimadi-survey")) kept.push("survey=1");
+        } catch {}
+        try {
+          const worker = await soon(navigator.serviceWorker.getRegistration());
+          const device = await soon(worker.pushManager.getSubscription());
+          if (device) kept.push("alarm=" + encodeURIComponent(device.endpoint));
+        } catch {}
+        try {
+          const { ticket } = await soon(fetch("/api/v1/move/ticket", { method: "POST" }).then((r) => r.json()));
+          if (ticket) next.searchParams.set("ticket", ticket);
+        } catch {}
+        location.replace(next.href + (kept.length > 1 ? "#" + kept.join("&") : location.hash));
+      })();
+    </script>
+  </body>
+</html>

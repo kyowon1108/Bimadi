@@ -1,0 +1,15 @@
+[tools]
+python = "3.12"
+uv = "0.14.0"
+
+[tasks.setup]
+run = "script/setup"
+
+[tasks.dev]
+run = "script/dev"
+
+[tasks.test]
+run = "script/test"
+
+[tasks.check]
+run = "script/check"

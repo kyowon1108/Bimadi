@@ -1,0 +1,51 @@
+[project]
+name = "app"
+version = "0.1.0"
+description = "bimadi"
+requires-python = ">=3.12"
+dependencies = [
+    "anthropic>=2.25.0",
+    "beautifulsoup4>=4.15.0",
+    "cryptography>=51.0.1",
+    "fastapi>=0.168.4",
+    "holidays>=0.111",
+    "httpx>=0.29.0",
+    "olefile>=0.47",
+    "pillow>=13.0.0",
+    "pypdf>=7.4.2",
+    "pypdfium2>=4.30",
+    "uvicorn[standard]>=0.58.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8",
+    "pytest-xdist>=3.9.0",
+    "ruff>=0.8",
+]
+
+[tool.uv]
+package = false
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+extend-exclude = ["frontend", "data"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.ruff.lint.isort]
+combine-as-imports = true
+
+[tool.pytest]
+minversion = "9.0"
+testpaths = ["tests"]
+pythonpath = ["."]
+# 시계를 앱보다 먼저 손본다
+addopts = ["-p", "tests.support.clock"]
+strict_config = true
+strict_markers = true
+strict_xfail = true
+markers = ["today(moment): 이 시험을 언제 돌려도 그날(한국 시각)로 본다"]
+tmp_path_retention_count = 1

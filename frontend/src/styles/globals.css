@@ -1,0 +1,232 @@
+@import "tailwindcss";
+@import "./pretendard.css";
+@import "./tokens.css";
+@import "./motion.css";
+
+@theme inline {
+  --color-brand-solid: var(--color-bg-brand-solid);
+  --color-brand-solid-pressed: var(--color-bg-brand-solid-pressed);
+  --color-brand-weak: var(--color-bg-brand-weak);
+  --color-brand-weak-pressed: var(--color-bg-brand-weak-pressed);
+  --color-fg-brand: var(--color-fg-brand);
+  --color-stroke-brand-solid: var(--color-stroke-brand-solid);
+  --color-stroke-brand-weak: var(--color-stroke-brand-weak);
+
+  --color-layer-basement: var(--color-bg-layer-basement);
+  --color-layer-default: var(--color-bg-layer-default);
+  --color-layer-fill: var(--color-bg-layer-fill);
+  --color-layer-fill-pressed: var(--color-bg-layer-fill-pressed);
+  --color-layer-floating: var(--color-bg-layer-floating);
+
+  --color-fg-neutral: var(--color-fg-neutral);
+  --color-fg-neutral-muted: var(--color-fg-neutral-muted);
+  --color-fg-neutral-subtle: var(--color-fg-neutral-subtle);
+  --color-fg-on-brand: var(--color-fg-on-brand);
+
+  --color-stroke-neutral-weak: var(--color-stroke-neutral-weak);
+  --color-stroke-neutral-muted: var(--color-stroke-neutral-muted);
+
+  --color-critical-solid: var(--color-bg-critical-solid);
+  --color-fg-critical: var(--color-fg-critical);
+  --color-bg-critical-weak: var(--color-bg-critical-weak);
+  --color-stroke-critical-weak: var(--color-stroke-critical-weak);
+
+
+
+
+  --color-kakao: var(--color-bg-kakao);
+  --color-kakao-pressed: var(--color-bg-kakao-pressed);
+  --color-fg-kakao: var(--color-fg-kakao);
+
+  --font-sans: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", system-ui, sans-serif;
+}
+
+html,
+body {
+  background-color: var(--color-bg-layer-basement);
+  color: var(--color-fg-neutral);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+  overflow-x: clip;
+}
+
+/* 아래에 붙는 것. 값은 KeepBottomInPlace가 정한다. */
+.keep-bottom {
+  margin-bottom: calc(var(--bottom-drop, 0px) * -1);
+}
+
+.tnum {
+  font-variant-numeric: tabular-nums;
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+input[type="search"]::-webkit-search-cancel-button {
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.floating-surface {
+  background-color: var(--color-bg-layer-floating);
+  box-shadow: var(--shadow-floating);
+}
+
+/*
+ * 바탕은 하나다. 상자로 묶지 않고 선과 여백으로 나눈다. 떠 있는 창에만 그림자가 있다.
+ */
+.surface {
+  background-color: transparent;
+  border: 0;
+}
+/* 상세 화면의 정보 상자 */
+.panel {
+  background-color: var(--color-bg-layer-fill);
+  border: 0;
+  border-radius: 12px;
+}
+/* 글자를 넣는 칸 */
+.field {
+  background-color: var(--color-bg-layer-fill);
+}
+.cover::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  box-shadow: inset 0 0 0 1px var(--image-outline);
+  pointer-events: none;
+}
+:root[data-theme="dark"] :is(.cover-poster:not(.mascot-wide), .cover:has(> .mascot-wide)) {
+  filter: brightness(0.9);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) :is(.cover-poster:not(.mascot-wide), .cover:has(> .mascot-wide)) {
+    filter: brightness(0.9);
+  }
+}
+.pressable {
+  -webkit-tap-highlight-color: transparent;
+  transition:
+    transform 150ms ease-out,
+    background-color 150ms ease-out,
+    border-color 150ms ease-out,
+    opacity 150ms ease-out;
+}
+/* 카드 안의 담기 단추를 누를 때 카드가 줄면 단추가 손가락 밑에서 비켜난다 */
+.pressable:active:not(:has([data-save]:active)) {
+  transform: scale(0.98);
+}
+@media (prefers-reduced-motion: reduce) {
+  .pressable,
+  .pressable:active:not(:has([data-save]:active)) {
+    transform: none;
+    transition: none;
+  }
+}
+
+[tabindex="-1"]:focus-visible {
+  outline: none;
+}
+
+:root:not([data-kbd]) :focus-visible:not(input):not(textarea) {
+  outline: none;
+}
+
+:root[data-kbd] :focus-visible:not([tabindex="-1"]),
+input:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--color-stroke-brand-solid);
+  outline-offset: 2px;
+}
+
+/* 0.3초 안에 끝나는 로딩에서는 선·점·바탕까지 아무 흔적도 남기지 않고 한꺼번에 나타난다. */
+.skeleton-group {
+  animation: skeleton-in 200ms 300ms both;
+}
+.skeleton {
+  background: linear-gradient(
+      90deg,
+      transparent 25%,
+      var(--color-bg-layer-default) 50%,
+      transparent 75%
+    )
+    0 0 / 300% 100% var(--color-bg-layer-fill-pressed);
+  animation: skeleton-in 200ms 300ms both, skeleton-shimmer 1600ms 300ms linear infinite;
+}
+.skeleton-group .skeleton {
+  animation: skeleton-shimmer 1600ms 300ms linear infinite;
+}
+@keyframes skeleton-in {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes skeleton-shimmer {
+  from {
+    background-position: 150% 0;
+  }
+  to {
+    background-position: -150% 0;
+  }
+}
+
+.sheet::backdrop {
+  background: var(--color-bg-overlay);
+}
+.sheet[open] {
+  animation: sheet-in 220ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+@keyframes sheet-in {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .skeleton-group {
+    animation: skeleton-in 0s 300ms both;
+  }
+  .skeleton {
+    animation: skeleton-in 0s 300ms both;
+  }
+  .skeleton-group .skeleton {
+    animation: none;
+  }
+  .sheet[open] {
+    animation: none;
+  }
+}
+
+/* 넓은 칸의 마스코트: 그림의 세로 한가운데가 아니라 마스코트가 가운데에 온다 */
+.mascot-wide {
+  transform: translate(-50%, -56%);
+  mask-image: linear-gradient(to right, transparent, #000 22%, #000 78%, transparent);
+}
+
+/* 가이드 대표 날짜 카드: 옅은 마스코트 바탕 위 글자는 밝고 어두운 화면 모두 짙은 먹색을 쓴다 */
+:root {
+  --hero-fg: #171717;
+  --hero-fg-muted: #525252;
+}
+.situation-hero {
+  color: var(--hero-fg);
+}
+.situation-hero-art {
+  mask-image: linear-gradient(to right, transparent, #000 18%);
+}
+:root[data-theme="dark"] .situation-hero {
+  filter: brightness(0.9);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .situation-hero {
+    filter: brightness(0.9);
+  }
+}

@@ -1,0 +1,173 @@
+/* SEED Design 기반 비마디 시맨틱 컬러 토큰 (Light / Dark) */
+:root {
+  color-scheme: light;
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+
+  /* Brand: 버건디 하나만 강조색으로 쓴다 */
+  --color-bg-brand-solid: #7a182b;
+  --color-bg-brand-solid-pressed: #5e1020;
+  --color-bg-brand-weak: #fceef1;
+  --color-bg-brand-weak-pressed: #f7dce2;
+  --color-fg-brand: #7a182b;
+  --color-stroke-brand-solid: #7a182b;
+  --color-stroke-brand-weak: #ebc2cb;
+
+  /* Neutral & Page Layers */
+  --color-bg-layer-basement: #ffffff;
+  --color-bg-layer-default: #ffffff;
+  --color-bg-layer-fill: #f4f4f6;
+  --color-bg-layer-fill-pressed: #ebebee;
+  --color-bg-layer-floating: #ffffff;
+  --color-fg-neutral: #171717;
+  --color-fg-neutral-muted: #5c5c5c;
+  --color-fg-neutral-subtle: #696969;
+  --color-fg-on-brand: #ffffff;
+  --color-stroke-neutral-weak: #dedede;
+  --color-stroke-neutral-muted: #ececef;
+
+  /* Status Roles (Warm Vermilion Critical ~14°, Amber, Emerald, Slate Blue) */
+  --color-bg-critical-solid: #c93214;
+  --color-fg-critical: #c93214;
+  --color-bg-overlay: rgb(12 14 18 / 0.5);
+  --color-bg-critical-weak: #fff0ed;
+  --color-stroke-critical-weak: #f7c7be;
+
+  /* Kakao Official Button */
+  --color-bg-kakao: #fee500;
+  --color-bg-kakao-pressed: #eed700;
+  --color-fg-kakao: #191919;
+
+  /* Elevation */
+  --shadow-floating: 0 12px 32px rgba(22, 24, 29, 0.14);
+  --shadow-card: 0 1px 2px rgb(23 23 23 / 0.04), 0 2px 8px rgb(23 23 23 / 0.04);
+  --edge-card: rgb(23 23 23 / 0.06);
+  --edge-card-hover: rgb(23 23 23 / 0.14);
+  --image-outline: oklch(0 0 0 / 0.08);
+  --shadow-mascot: rgb(60 20 20 / 0.18);
+
+  /* 표지 색. NOL 3D 물건(금색·코발트·코랄·민트)과 어울리는 맑은 단색 3변주(탁한 갈색 없음). */
+
+  /* 문서 종류 */
+  --file-pdf-bg: #fdeceb;
+  --file-pdf-fg: #9b2335;
+  --file-hwp-bg: #e2f2ff;
+  --file-hwp-fg: #0c4a6e;
+  --file-doc-bg: #e6eeff;
+  --file-doc-fg: #1d3f91;
+  --file-xls-bg: #dcfce7;
+  --file-xls-fg: #0f5338;
+  --file-ppt-bg: #fef0db;
+  --file-ppt-fg: #8a3b08;
+  --file-zip-bg: #eee9ff;
+  --file-zip-fg: #431d92;
+  --file-img-bg: #d6faf0;
+  --file-img-fg: #0d544b;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+
+  --color-bg-brand-solid: #c93a55;
+  --color-bg-brand-solid-pressed: #ad2d46;
+  --color-bg-brand-weak: #32131b;
+  --color-bg-brand-weak-pressed: #421823;
+  --color-fg-brand: #f47b90;
+  --color-stroke-brand-solid: #f47b90;
+  --color-stroke-brand-weak: #5a2230;
+
+  /* 바탕은 하나, 누르거나 떠 있는 것만 한 단계 밝다 */
+  --color-bg-layer-basement: #101012;
+  --color-bg-layer-default: #101012;
+  --color-bg-layer-fill: #1c1c20;
+  --color-bg-layer-fill-pressed: #26262b;
+  --color-bg-layer-floating: #1c1c20;
+  --color-fg-neutral: #f5f5f5;
+  --color-fg-neutral-muted: #ababab;
+  --color-fg-neutral-subtle: #969696;
+  --color-fg-on-brand: #ffffff;
+  --color-stroke-neutral-weak: #383838;
+  --color-stroke-neutral-muted: #232328;
+
+  --color-bg-critical-solid: #c93214;
+  --color-fg-critical: #ff7a61;
+  --color-bg-overlay: rgb(12 14 18 / 0.5);
+  --color-bg-critical-weak: #361712;
+  --color-stroke-critical-weak: #5e271e;
+
+  --shadow-floating: 0 12px 36px rgba(0, 0, 0, 0.45);
+  --shadow-card: none;
+  --edge-card: rgb(255 255 255 / 0.07);
+  --edge-card-hover: rgb(255 255 255 / 0.14);
+  --image-outline: oklch(1 0 0 / 0.1);
+  --shadow-mascot: rgb(0 0 0 / 0.4);
+  /* 다크 표지는 눈부시지 않게 한 단계 낮춘다 */
+
+  --file-pdf-bg: #33171b;
+  --file-pdf-fg: #f5b8c0;
+  --file-hwp-bg: #12273c;
+  --file-hwp-fg: #a9dcf8;
+  --file-doc-bg: #162344;
+  --file-doc-fg: #bfd6ff;
+  --file-xls-bg: #122d23;
+  --file-xls-fg: #a3e8c8;
+  --file-ppt-bg: #332011;
+  --file-ppt-fg: #f7c99b;
+  --file-zip-bg: #1f1940;
+  --file-zip-fg: #d9c8fa;
+  --file-img-bg: #112c2b;
+  --file-img-fg: #9ce8dc;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+
+    --color-bg-brand-solid: #c93a55;
+    --color-bg-brand-solid-pressed: #ad2d46;
+    --color-bg-brand-weak: #32131b;
+    --color-bg-brand-weak-pressed: #421823;
+    --color-fg-brand: #f47b90;
+    --color-stroke-brand-solid: #f47b90;
+    --color-stroke-brand-weak: #5a2230;
+
+    --color-bg-layer-basement: #101012;
+    --color-bg-layer-default: #101012;
+    --color-bg-layer-fill: #1c1c20;
+    --color-bg-layer-fill-pressed: #26262b;
+    --color-bg-layer-floating: #1c1c20;
+    --color-fg-neutral: #f5f5f5;
+    --color-fg-neutral-muted: #ababab;
+    --color-fg-neutral-subtle: #969696;
+    --color-fg-on-brand: #ffffff;
+    --color-stroke-neutral-weak: #383838;
+    --color-stroke-neutral-muted: #232328;
+
+    --color-bg-critical-solid: #c93214;
+    --color-fg-critical: #ff7a61;
+    --color-bg-overlay: rgb(12 14 18 / 0.5);
+    --color-bg-critical-weak: #361712;
+    --color-stroke-critical-weak: #5e271e;
+
+    --shadow-floating: 0 12px 36px rgba(0, 0, 0, 0.45);
+    --shadow-card: none;
+    --edge-card: rgb(255 255 255 / 0.07);
+    --edge-card-hover: rgb(255 255 255 / 0.14);
+    --image-outline: oklch(1 0 0 / 0.1);
+    --shadow-mascot: rgb(0 0 0 / 0.4);
+
+    --file-pdf-bg: #33171b;
+    --file-pdf-fg: #f5b8c0;
+    --file-hwp-bg: #12273c;
+    --file-hwp-fg: #a9dcf8;
+    --file-doc-bg: #162344;
+    --file-doc-fg: #bfd6ff;
+    --file-xls-bg: #122d23;
+    --file-xls-fg: #a3e8c8;
+    --file-ppt-bg: #332011;
+    --file-ppt-fg: #f7c99b;
+    --file-zip-bg: #1f1940;
+    --file-zip-fg: #d9c8fa;
+    --file-img-bg: #112c2b;
+    --file-img-fg: #9ce8dc;
+  }
+}

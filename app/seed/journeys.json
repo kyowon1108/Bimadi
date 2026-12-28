@@ -1,0 +1,3556 @@
+[
+ {
+  "theme": "tuition",
+  "id": "national",
+  "tab": "국가장학금",
+  "mascot": "money-1",
+  "hero": {
+   "label": "국가장학금 신청",
+   "when": {
+    "notice": "국가장학금 1차 신청",
+    "deadline": "^(1차)?신청",
+    "or": {
+     "notice": "국가장학금 2차 신청",
+     "deadline": "^(2차)?신청",
+     "note": "2차"
+    }
+   },
+   "text": "1차에 신청해요",
+   "sub": "재학생은 1차에 해야 해요"
+  },
+  "action": {
+   "label": "신청하러 가기",
+   "url": "https://www.kosaf.go.kr"
+  },
+  "figure": {
+   "kind": "table",
+   "title": "구간별 연간 최대",
+   "rows": [
+    [
+     "가",
+     "기존 1~3구간",
+     "600만원"
+    ],
+    [
+     "나",
+     "기존 4~6구간",
+     "440만원"
+    ],
+    [
+     "다",
+     "기존 7~8구간",
+     "360만원"
+    ],
+    [
+     "라",
+     "기존 9구간",
+     "100만원"
+    ],
+    [
+     "마",
+     "기존 10구간",
+     "없음"
+    ],
+    [
+     "기초, 차상위",
+     "",
+     "필수경비 전액"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "title": "1차 신청",
+    "when": {
+     "notice": "국가장학금 1차 신청",
+     "deadline": "^(1차)?신청"
+    },
+    "when_text": "",
+    "text": "한국장학재단 홈페이지나 모바일 앱에서 신청해요.",
+    "klas": "",
+    "url": "",
+    "question": "scholar-national-timing",
+    "guide": "",
+    "todo": true
+   },
+   {
+    "title": "서류제출 및 가구원 동의",
+    "when": {
+     "notice": "국가장학금 1차 신청",
+     "deadline": "가구원 동의"
+    },
+    "when_text": "",
+    "text": "부모님 두 분 모두 한국장학재단에서 정보 제공에 동의해야 해요. 서류도 같은 기간에 내요.",
+    "klas": "",
+    "url": "",
+    "question": "scholar-national-type1-income",
+    "guide": "",
+    "todo": true
+   },
+   {
+    "title": "소득구간 심사",
+    "when": null,
+    "when_text": "약 8~12주",
+    "text": "재단이 신청 순서대로 심사해요. 고지서 발급 전 선발되면 등록금에서 차감되고, 늦으면 학기 중에 지급돼요.",
+    "klas": "",
+    "url": "",
+    "question": "scholar-national-payment-method",
+    "guide": ""
+   },
+   {
+    "title": "결과 확인",
+    "when": null,
+    "when_text": "",
+    "text": "KLAS 장학 조회에서 선발 여부를 확인해요.",
+    "klas": "scholar",
+    "url": "",
+    "question": "scholar-national-result-check",
+    "guide": ""
+   }
+  ],
+  "warn": [
+   "재학생은 1차를 놓치면 안 돼요. 구제는 재학 중 2회까지예요.",
+   "결격사유가 생긴 장학금은 바로 알리고 반환해야 해요."
+  ],
+  "cases": [
+   {
+    "if": "1차를 놓쳤어요",
+    "then": "2차에 신청하면 재학 중 2회까지만 구제신청이 자동 적용돼요.",
+    "question": "scholar-national-timing"
+   },
+   {
+    "if": "휴학하려고 해요",
+    "then": "등록금을 안 내고 휴학하면 선발만 취소되고 횟수는 그대로예요. 내고 환불받으면 반환해요.",
+    "question": "scholar-national-leave-withdraw"
+   },
+   {
+    "if": "성적이 80점 아래예요",
+    "then": "'가' 구간은 70점 이상이면 C학점 경고제로 2회까지 받을 수 있어요.",
+    "question": "scholar-national-type1-income"
+   },
+   {
+    "if": "자녀가 3명 이상인 가구예요",
+    "then": "다자녀 국가장학금이 먼저 적용돼요. '라' 구간 이하 미혼 대학생이 대상이에요.",
+    "question": "scholar-multi-child"
+   },
+   {
+    "if": "2유형은 안 들어오나요",
+    "then": "최근 공지는 지급하지 않고, 화도·동해장학금을 적극 신청하라고 했어요.",
+    "question": "scholar-national-type2"
+   }
+  ],
+  "questions": [
+   "scholar-national-disqualify-return"
+  ],
+  "office": "scholar-national-timing",
+  "lead": "any",
+  "notices": "국가장학금|학자금\\s*지원구간",
+  "rest": false
+ },
+ {
+  "theme": "tuition",
+  "id": "campus",
+  "tab": "교내장학금",
+  "mascot": "money-4",
+  "hero": {
+   "label": "교내장학금 신청",
+   "when": "steps",
+   "text": "단과대학에 제출해요",
+   "sub": "휴학 예정이어도 신청해요"
+  },
+  "action": null,
+  "figure": {
+   "kind": "table",
+   "title": "등록금 감면 비율",
+   "rows": [
+    [
+     "수석",
+     "성적장학",
+     "전액"
+    ],
+    [
+     "참빛",
+     "성적장학",
+     "50%"
+    ],
+    [
+     "비마",
+     "성적장학",
+     "25%"
+    ],
+    [
+     "화도",
+     "가계곤란",
+     "50%"
+    ],
+    [
+     "동해",
+     "가계곤란",
+     "25%"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "title": "학과 기준 확인",
+    "when": null,
+    "when_text": "수강신청 전에",
+    "text": "학과 홈페이지나 내규에서 선발 기준을 먼저 확인해요.",
+    "klas": "",
+    "url": "",
+    "question": "scholar-merit-criteria",
+    "guide": ""
+   },
+   {
+    "title": "성적장학 신청",
+    "when": {
+     "notice": "성적우수 및 프론티어",
+     "deadline": "^신청$|성적|프론티어",
+     "note": "성적, 프론티어",
+     "calendar": "장학금 신청기간"
+    },
+    "when_text": "",
+    "text": "지원신청서와 서류를 소속 단과대학에 내요.",
+    "klas": "",
+    "url": "",
+    "question": "scholar-merit-apply-period",
+    "guide": ""
+   },
+   {
+    "title": "화도·동해장학금 신청",
+    "when": {
+     "notice": "화도\\s*(?:및|[·ㆍ/,])\\s*동해\\s*장학금",
+     "deadline": "신청",
+     "note": "화도·동해",
+     "expect": {
+      "notice": "국가장학금 1차 신청",
+      "says": "화도/동해장학금 신청"
+     },
+     "unless": "2차|추가|지급|선발|결과",
+     "or": {
+      "notice": "화도\\s*(?:및|[·ㆍ/,])\\s*동해\\s*장학금\\s*2차",
+      "deadline": "신청",
+      "note": "화도·동해 2차",
+      "or": {
+       "notice": "화도\\s*(?:및|[·ㆍ/,])\\s*동해\\s*장학금\\s*추가",
+       "deadline": "신청",
+       "note": "화도·동해 추가"
+      }
+     }
+    },
+    "when_text": "매 학기",
+    "text": "국가장학금을 1차 기간에 먼저 신청한 뒤, KLAS 장학조회에서 신청해요.",
+    "klas": "scholar",
+    "url": "",
+    "question": "scholar-need-based",
+    "guide": "tuition/national"
+   },
+   {
+    "title": "감면 결과 확인",
+    "when": null,
+    "when_text": "",
+    "text": "적용된 장학금을 장학조회에서 확인해요.",
+    "klas": "scholar",
+    "url": "",
+    "question": "scholar-hwado-overlap-merit",
+    "guide": ""
+   }
+  ],
+  "warn": [
+   "신입, 편입, 재입학생과 복학생은 단과대 장학을 못 받아요.",
+   "직전학기 학사경고면 그 학기 장학금 지급이 제한돼요."
+  ],
+  "cases": [
+   {
+    "if": "휴학하면 어떻게 돼요",
+    "then": "단과대 장학은 선발이 유지돼요. 화도·동해는 등록금을 안 내고 휴학하면 취소돼 다시 신청해요.",
+    "question": "scholar-leave-carryover"
+   },
+   {
+    "if": "두 개 다 받을 수 있나요",
+    "then": "교내장학금끼리는 원칙적으로 안 돼요. 근로나 봉사처럼 대가성은 겹쳐 받을 수 있어요.",
+    "question": "scholar-duplicate"
+   },
+   {
+    "if": "몇 학점 들어야 해요",
+    "then": "성적장학은 15학점(4학년 12학점), 화도·동해는 12학점 이상 취득해야 해요.",
+    "question": "scholar-min-credits"
+   },
+   {
+    "if": "계절학기도 성적에 들어가요",
+    "then": "계절학기는 빼고 직전 정규학기 성적으로 봐요.",
+    "question": "scholar-gpa-calculation"
+   },
+   {
+    "if": "학교에서 일하고 싶어요",
+    "then": "국가근로는 한국장학재단에서, 교내 근로장학은 학생복지팀에 신청해요.",
+    "question": "scholar-work-study"
+   }
+  ],
+  "questions": [
+   "scholar-freshman",
+   "scholar-clawback-refund",
+   "scholar-probation",
+   "scholar-veterans-defector",
+   "scholar-disability",
+   "scholar-over-tuition",
+   "scholar-family",
+   "scholar-national-exam",
+   "scholar-installment",
+   "scholar-extra-semester",
+   "scholar-international",
+   "scholar-contact",
+   "scholar-frontier",
+   "scholar-service-council",
+   "scholar-types-list",
+   "scholar-where-to-apply",
+   "scholar-staff-children",
+   "scholar-activity-based",
+   "scholar-disaster",
+   "scholar-hwado-donghae-2nd",
+   "scholar-robot-micromodule"
+  ],
+  "office": "scholar-contact",
+  "lead": "enrolled",
+  "notices": "교내장학|성적우수|프론티어|화도|동해장학|국가근로|근로장학",
+  "rest": false
+ },
+ {
+  "theme": "tuition",
+  "id": "outside",
+  "tab": "교외장학금",
+  "mascot": "money-3",
+  "hero": {
+   "label": "교외장학금",
+   "when": null,
+   "text": "재단마다 달라요",
+   "sub": "공고에서 확인해요"
+  },
+  "action": null,
+  "figure": {
+   "kind": "table",
+   "title": "장학금별 금액",
+   "rows": [
+    [
+     "해동",
+     "1년",
+     "1,200만원"
+    ],
+    [
+     "운해",
+     "연",
+     "800만원"
+    ],
+    [
+     "한국지도자",
+     "학기당 생활비",
+     "350만원"
+    ],
+    [
+     "교수상조회",
+     "",
+     "최대 100만원"
+    ],
+    [
+     "재직동문회",
+     "",
+     "최대 100만원"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "title": "공고 확인",
+    "when": null,
+    "when_text": "",
+    "text": "학교 공지사항의 등록/장학에서 재단 공고를 확인해요.",
+    "klas": "",
+    "url": "",
+    "question": "scholar-external-notice",
+    "guide": ""
+   },
+   {
+    "title": "자격 확인",
+    "when": null,
+    "when_text": "",
+    "text": "공고별로 학년, 성적, 소득, 중복 수혜 조건을 확인해요.",
+    "klas": "",
+    "url": "",
+    "question": "scholar-korea-leader",
+    "guide": ""
+   },
+   {
+    "title": "서류 제출",
+    "when": null,
+    "when_text": "",
+    "text": "학과 사무실, 교학팀, 학생복지팀 등 정해진 곳에 내요.",
+    "klas": "",
+    "url": "",
+    "question": "scholar-foundation-notices",
+    "guide": ""
+   },
+   {
+    "title": "결과 및 수여식",
+    "when": null,
+    "when_text": "",
+    "text": "꼭 참석해야 하는 수여식이 있는지 챙겨요.",
+    "klas": "",
+    "url": "",
+    "question": "scholar-alumni-result",
+    "guide": ""
+   }
+  ],
+  "warn": [
+   "총동문회와 해동은 수여식에 불참하면 선발이 취소돼요.",
+   "재단에 따라 휴학 시 반환해야 하는 장학금이 있어요."
+  ],
+  "cases": [
+   {
+    "if": "총동문회 장학금을 신청하고 싶어요",
+    "then": "회비를 낸 학부 재학생이 선발 공지를 보고 신청해요. 초과학기자는 안 돼요.",
+    "question": "scholar-alumni-apply"
+   },
+   {
+    "if": "다른 장학금이랑 겹쳐요",
+    "then": "재단마다 달라요. 총동문회는 안내가 서로 달라서 등록금을 넘을 것 같으면 먼저 물어보세요.",
+    "question": "scholar-alumni-overlap-refund"
+   },
+   {
+    "if": "공대 2~3학년이 돼요",
+    "then": "해동장학금은 다음 3월에 2학년이나 3학년 첫 학기가 되는 정해진 공학 전공 학생 중 소득 4분위 이하가 대상이에요. 지난 모집은 전년도 10월에 마감했어요.",
+    "question": "scholar-haedong"
+   },
+   {
+    "if": "3학년이 돼요",
+    "then": "한국지도자육성장학재단은 전체 85점 이상인 3학년 등록 예정자를 선발해요.",
+    "question": "scholar-korea-leader"
+   },
+   {
+    "if": "성적이 좋은 편이에요",
+    "then": "교수상조회 장학금은 지정 단과대에서 학과장 추천을 받아 최대 100만원이에요.",
+    "question": "scholar-dept-recommend"
+   }
+  ],
+  "questions": [
+   "scholar-alumni-eligibility",
+   "scholar-alumni-fee"
+  ],
+  "office": "scholar-external-notice",
+  "lead": "",
+  "notices": "",
+  "rest": true
+ },
+ {
+  "theme": "tuition",
+  "id": "pay",
+  "tab": "등록금 납부",
+  "mascot": "enroll",
+  "hero": {
+   "label": "등록금 납부",
+   "when": {
+    "calendar": "등록"
+   },
+   "text": "학기마다 납부해요",
+   "sub": "고지서를 출력해 납부해요"
+  },
+  "action": null,
+  "figure": {
+   "kind": "table",
+   "title": "초과학기 수업료",
+   "rows": [
+    [
+     "0학점",
+     "",
+     "1/12"
+    ],
+    [
+     "1~3학점",
+     "",
+     "1/6"
+    ],
+    [
+     "4~6학점",
+     "",
+     "1/3"
+    ],
+    [
+     "7~9학점",
+     "",
+     "1/2"
+    ],
+    [
+     "10학점 이상",
+     "",
+     "전액"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "title": "학자금대출 신청",
+    "when": null,
+    "when_text": "등록 마감 8주쯤 전",
+    "text": "한국장학재단에서 신청하고 '대출실행'까지 마쳐요.",
+    "klas": "",
+    "url": "",
+    "question": "tuition-student-loan",
+    "guide": ""
+   },
+   {
+    "title": "고지서 출력",
+    "when": {
+     "calendar": "등록"
+    },
+    "when_text": "",
+    "text": "KLAS 학사 서비스 → 등록관리 → 등록금 고지서출력에서 출력해요.",
+    "klas": "bill",
+    "url": "",
+    "question": "tuition-bill-payment-method",
+    "guide": ""
+   },
+   {
+    "title": "등록금 납부",
+    "when": {
+     "calendar": "등록"
+    },
+    "when_text": "",
+    "text": "내 가상계좌로 이체하거나 하나은행, 국민은행, 신한은행에서 납부해요.",
+    "klas": "bill",
+    "url": "",
+    "question": "tuition-bill-payment-method",
+    "guide": "",
+    "todo": true
+   },
+   {
+    "title": "납부 확인",
+    "when": null,
+    "when_text": "낸 다음 날부터",
+    "text": "납부 다음 날 오전부터 KLAS 등록금 납부 확인서에서 확인해요.",
+    "klas": "cert",
+    "url": "",
+    "question": "tuition-payment-certificate",
+    "guide": ""
+   }
+  ],
+  "warn": [
+   "재학생이 끝내 안 내면 제적될 수 있어요.",
+   "전액 장학생도 '0원 납부처리'를 해야 등록이 끝나요."
+  ],
+  "cases": [
+   {
+    "if": "기간을 놓쳤어요",
+    "then": "재학생은 2차 납부기간에 납부할 수 있어요.",
+    "question": "tuition-missed-deadline"
+   },
+   {
+    "if": "나눠서 내고 싶어요",
+    "then": "등록기간 내 전액 납부가 어려우면 분할납부할 수 있어요. 장학금(학비감면) 수혜자는 신청할 수 없어요.",
+    "question": "tuition-installment"
+   },
+   {
+    "if": "초과학기예요",
+    "then": "신청 학점에 따라 4학년 수업료의 1/12부터 전액까지 납부해요. 교육지원팀 확인을 받은 뒤 고지서를 출력해요.",
+    "question": "tuition-excess-semester"
+   },
+   {
+    "if": "재입학했어요",
+    "then": "재입학금과 해당 학년 등록금을 등록기간 안에 납부해요. 재입학금은 해당 연도 신입생 입학금과 같아요.",
+    "question": "tuition-readmission-fee"
+   }
+  ],
+  "questions": [
+   "tuition-disability-credit-registration",
+   "tuition-repeat-semester-fee"
+  ],
+  "office": "tuition-bill-payment-method",
+  "lead": "any",
+  "notices": "등록금(?!성)|대출|분할\\s*납부",
+  "rest": false,
+  "task": "등록금 납부"
+ },
+ {
+  "theme": "tuition",
+  "id": "refund",
+  "tab": "등록금 환불",
+  "mascot": "life-4",
+  "hero": {
+   "label": "등록금 환불",
+   "when": null,
+   "text": "날짜 따라 달라요",
+   "sub": "늦을수록 환불 비율이 줄어요"
+  },
+  "action": null,
+  "figure": {
+   "kind": "scale",
+   "title": "등록금 환불 비율",
+   "rows": [
+    {
+     "label": "개강 전",
+     "value": "전액",
+     "ratio": 1.0
+    },
+    {
+     "label": "30일까지",
+     "value": "5/6",
+     "ratio": 0.83
+    },
+    {
+     "label": "60일까지",
+     "value": "2/3",
+     "ratio": 0.67
+    },
+    {
+     "label": "90일까지",
+     "value": "1/2",
+     "ratio": 0.5
+    },
+    {
+     "label": "그 뒤",
+     "value": "없음",
+     "ratio": 0
+    }
+   ]
+  },
+  "steps": [
+   {
+    "title": "환불 계좌 등록",
+    "when": null,
+    "when_text": "",
+    "text": "KLAS 개인정보수정에서 내 은행계좌를 등록해요.",
+    "klas": "",
+    "url": "",
+    "question": "tuition-refund-bank-account",
+    "guide": "",
+    "todo": true
+   },
+   {
+    "title": "휴학 신청",
+    "when": {
+     "notice": "휴학 일정",
+     "deadline": "일반휴학",
+     "calendar": "휴학신청"
+    },
+    "when_text": "",
+    "text": "KLAS 대학생활 → 학적관리 → 휴복학 신청",
+    "klas": "leave",
+    "url": "",
+    "question": "tuition-refund-schedule",
+    "guide": "leave/leave",
+    "todo": true
+   },
+   {
+    "title": "환불 금액 확인",
+    "when": null,
+    "when_text": "",
+    "text": "환불받을 금액은 재무팀에 문의해요.",
+    "klas": "",
+    "url": "",
+    "question": "tuition-refund-schedule",
+    "guide": ""
+   }
+  ],
+  "warn": [
+   "휴학을 신청한 뒤에는 등록금을 납부할 수 없어요.",
+   "분할납부 중에는 휴학할 수 없고, 자퇴해도 낸 돈은 못 돌려받아요."
+  ],
+  "cases": [
+   {
+    "if": "아직 안 냈는데 휴학해요",
+    "then": "휴학을 신청한 뒤에는 등록금을 낼 수 없으니 안 내도 돼요.",
+    "question": "tuition-leave-payment-timing"
+   },
+   {
+    "if": "예전에 내고 휴학했어요",
+    "then": "제도 변경 전에 납부하고 휴학했다면 일반휴학, 군휴학 모두 복학 시까지 이월돼요. 현재는 휴학일에 따라 환불돼요.",
+    "question": "tuition-military-leave-carryover"
+   },
+   {
+    "if": "자퇴해요",
+    "then": "자퇴원서를 낼 때 통장 사본을 함께 내요.",
+    "question": "tuition-withdrawal-refund-procedure"
+   },
+   {
+    "if": "입학금도 돌려받아요?",
+    "then": "개강(신입생은 입학일) 전날까지 사유가 발생하면 수업료와 함께 전액 환불돼요.",
+    "question": "tuition-admission-fee-vs-tuition-refund"
+   },
+   {
+    "if": "장학생이에요",
+    "then": "장학생은 등록금을 납부한 뒤에는 일반휴학을 할 수 없어요.",
+    "question": "tuition-refund-schedule"
+   }
+  ],
+  "questions": [],
+  "office": "tuition-refund-schedule",
+  "lead": "",
+  "notices": "환불|반환",
+  "rest": false
+ },
+ {
+  "theme": "enroll",
+  "id": "apply",
+  "tab": "수강신청",
+  "mascot": "academic-2",
+  "hero": {
+   "label": "수강신청",
+   "when": {
+    "notice": "수강신청 공고",
+    "deadline": "2~4(\\(5\\)|·건축5)?학년",
+    "calendar": "학기 수강신청",
+    "or": {
+     "notice": "수강신청 공고",
+     "deadline": "^1학년",
+     "or": {
+      "notice": "수강신청 공고",
+      "deadline": "^전체(?!.*정정).*(학생|신청)|타 학과",
+      "or": {
+       "notice": "수강신청 공고",
+       "deadline": "추가 (수강)?신청|미신청"
+      }
+     }
+    }
+   },
+   "text": "공고부터 봐요",
+   "sub": "학년과 학과마다 날짜가 달라요"
+  },
+  "action": null,
+  "figure": {
+   "kind": "table",
+   "title": "수강신청 학점",
+   "rows": [
+    [
+     "17학번부터",
+     "최대",
+     "19학점"
+    ],
+    [
+     "16학번까지",
+     "최대",
+     "21학점"
+    ],
+    [
+     "더 신청",
+     "17학번부터 평점 3.5 이상",
+     "3학점"
+    ],
+    [
+     "최소",
+     "졸업예정학기는 6학점",
+     "12학점"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "title": "신청 준비",
+    "when": null,
+    "when_text": "",
+    "text": "KLAS에서 강의계획서를 보고, 수강신청 프로그램을 새로 설치해요. 과목은 신청일 0시부터 담을 수 있어요.",
+    "klas": "syllabus",
+    "url": "",
+    "question": "enroll-timetable-where",
+    "guide": ""
+   },
+   {
+    "title": "2~4학년 신청",
+    "when": {
+     "notice": "수강신청 공고",
+     "deadline": "2~4(\\(5\\)|·건축5)?학년",
+     "calendar": "학기 수강신청"
+    },
+    "when_text": "",
+    "text": "소속 단과대학에 지정된 날에 신청해요.",
+    "klas": "",
+    "url": "",
+    "question": "enroll-schedule-where",
+    "guide": "",
+    "todo": true
+   },
+   {
+    "title": "1학년 신청",
+    "when": {
+     "notice": "수강신청 공고",
+     "deadline": "^1학년"
+    },
+    "when_text": "",
+    "text": "분반이 정해진 과목은 내 분반으로만 신청해요.",
+    "klas": "",
+    "url": "",
+    "question": "enroll-freshman-section",
+    "guide": "",
+    "todo": true
+   },
+   {
+    "title": "타 학과 과목 신청",
+    "when": {
+     "notice": "수강신청 공고",
+     "deadline": "^전체(?!.*정정).*(학생|신청)|타 학과"
+    },
+    "when_text": "",
+    "text": "타 학과와 다전공 과목은 이날 신청해요. 여석이 있으면 내 학과 과목도 돼요.",
+    "klas": "",
+    "url": "",
+    "question": "enroll-other-major-courses",
+    "guide": ""
+   },
+   {
+    "title": "수강정정 및 포기",
+    "when": {
+     "notice": "수강신청 공고",
+     "deadline": "^(?!.*폐강).*(수강정정|수강신청변경)"
+    },
+    "when_text": "",
+    "text": "여석이 있는 과목으로 변경하고, 못 듣는 과목은 포기해요.",
+    "klas": "program",
+    "url": "",
+    "question": "enroll-change-period",
+    "guide": "enroll/change"
+   }
+  ],
+  "warn": [
+   "즐겨찾기는 신청이 아니에요. 신청 내역까지 다시 봐야 해요.",
+   "프로그램은 윈도우에서만 돌고 해외에서는 쓸 수 없어요."
+  ],
+  "cases": [
+   {
+    "if": "인기 강의가 꽉 찼어요",
+    "then": "누가 취소해도 여석이 바로 생기지는 않아요.",
+    "question": "enroll-wishlist"
+   },
+   {
+    "if": "신청일을 놓쳤어요",
+    "then": "한 과목도 신청하지 못했거나 신청일이 지나 복학했으면 추가 신청 기간 중 하루만 신청할 수 있어요.",
+    "question": "enroll-returning-student"
+   },
+   {
+    "if": "평점이 3.5 이상이에요",
+    "then": "17학번부터는 직전학기 평점평균이 3.5 이상이면 3학점을 더 신청할 수 있어요.",
+    "question": "enroll-extra-credits"
+   },
+   {
+    "if": "학사경고를 받았어요",
+    "then": "신청 학점은 줄지 않지만 수강신청 전에 지도교수 상담을 받아야 해요.",
+    "question": "grade-academic-warning-registration"
+   },
+   {
+    "if": "타과 전공 들으면 전공인가요?",
+    "then": "보통은 일반선택이에요. 학과가 지정한 과목을 지정 학기에 들으면 전공으로 인정돼요.",
+    "question": "enroll-other-major-courses"
+   }
+  ],
+  "questions": [
+   "enroll-max-credits",
+   "enroll-credit-carryover",
+   "enroll-min-credits",
+   "enroll-final-semester-min",
+   "enroll-ninth-semester",
+   "enroll-program-install",
+   "enroll-online-limit",
+   "enroll-overcap-duplicate",
+   "enroll-credit-exchange",
+   "enroll-prerequisite",
+   "enroll-grad-linked-courses",
+   "enroll-gened-difficulty",
+   "enroll-notice-search",
+   "enroll-wishlist",
+   "enroll-seat-quota",
+   "grade-course-drop",
+   "enroll-change-period"
+  ],
+  "office": "enroll-schedule-where",
+  "lead": "any",
+  "notices": "",
+  "rest": true
+ },
+ {
+  "theme": "enroll",
+  "id": "change",
+  "tab": "수강정정 및 포기",
+  "mascot": "academic-3",
+  "hero": {
+   "label": "수강정정",
+   "when": {
+    "notice": "수강신청 공고",
+    "deadline": "^(?!.*폐강).*(수강정정|수강신청변경)"
+   },
+   "text": "개강 후에 신청해요",
+   "sub": "여석 내에서 변경할 수 있어요"
+  },
+  "action": null,
+  "figure": {
+   "kind": "table",
+   "title": "수강포기와 학점포기",
+   "rows": [
+    [
+     "수강포기",
+     "이번에 신청한 과목",
+     "12학점은 남겨야"
+    ],
+    [
+     "수강포기",
+     "졸업예정학기",
+     "6학점은 남겨야"
+    ],
+    [
+     "학점포기",
+     "폐지, 장기 미개설",
+     "최대 6학점"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "title": "수강정정",
+    "when": {
+     "notice": "수강신청 공고",
+     "deadline": "^(?!.*폐강).*(수강정정|수강신청변경)"
+    },
+    "when_text": "",
+    "text": "여석이 있는 범위에서 수강신청 프로그램으로 바꿔요.",
+    "klas": "program",
+    "url": "",
+    "question": "enroll-change-period",
+    "guide": ""
+   },
+   {
+    "title": "폐강과목 수강정정",
+    "when": {
+     "notice": "수강신청 공고",
+     "deadline": "폐강"
+    },
+    "when_text": "",
+    "text": "신청한 과목이 폐강되면 여석 있는 과목으로 바꿔요.",
+    "klas": "program",
+    "url": "",
+    "question": "enroll-closed-course-change",
+    "guide": ""
+   },
+   {
+    "title": "수강포기",
+    "when": {
+     "notice": "수강신청 공고",
+     "deadline": "수강포기"
+    },
+    "when_text": "",
+    "text": "KLAS에서 사유를 입력해 신청한 뒤 교수 승인을 받아요.",
+    "klas": "drop",
+    "url": "",
+    "question": "grade-course-drop",
+    "guide": ""
+   },
+   {
+    "title": "학점포기",
+    "when": null,
+    "when_text": "학기 초에 공지",
+    "text": "폐지됐거나 오래 안 열린 지난 과목의 학점을 포기해요.",
+    "klas": "waive",
+    "url": "",
+    "question": "grade-credit-withdrawal",
+    "guide": ""
+   }
+  ],
+  "warn": [
+   "수강포기 기간에는 과목을 추가 신청할 수 없어요.",
+   "학점포기는 승인 후 철회하거나 취소할 수 없어요."
+  ],
+  "cases": [
+   {
+    "if": "수강포기하면 12학점이 안 돼요",
+    "then": "신청할 수 없어요. 졸업예정학기는 6학점 이상만 남으면 돼요.",
+    "question": "grade-course-drop"
+   },
+   {
+    "if": "교수님 승인이 안 났어요",
+    "then": "지난 공고에서는 기한까지 승인이나 불가 처리가 없으면 교무처가 일괄 삭제했어요.",
+    "question": "grade-course-drop"
+   },
+   {
+    "if": "신청한 과목이 폐강됐어요",
+    "then": "폐강 학점 범위 내에서만 변경해요. 이때 다른 과목은 변경하거나 취소할 수 없어요.",
+    "question": "enroll-closed-course-change"
+   },
+   {
+    "if": "B0 과목도 학점포기 되나요?",
+    "then": "안 돼요. 이미 재수강한 과목도 안 돼요.",
+    "question": "grade-withdrawal-restrictions"
+   },
+   {
+    "if": "몇 명이면 폐강돼요?",
+    "then": "교양 일반 이론과목은 15명 미만이고, 어학, 실기, 필수 과목 등은 8명 미만이에요. 전공은 기준이 달라요.",
+    "question": "enroll-course-closure-criteria"
+   }
+  ],
+  "questions": [],
+  "office": "enroll-change-period",
+  "lead": "enrolled",
+  "notices": "정정|포기",
+  "rest": false
+ },
+ {
+  "theme": "enroll",
+  "id": "retake",
+  "tab": "재수강, 성적",
+  "mascot": "academic-1",
+  "hero": {
+   "label": "재수강",
+   "when": null,
+   "text": "C+ 이하면 돼요",
+   "sub": "한 과목 2회, 모두 8과목까지"
+  },
+  "action": null,
+  "figure": {
+   "kind": "table",
+   "title": "재수강 한도",
+   "rows": [
+    [
+     "대상 성적",
+     "",
+     "C+ 이하"
+    ],
+    [
+     "한 과목",
+     "",
+     "2회까지"
+    ],
+    [
+     "재학 중",
+     "F, NP 제외",
+     "8과목"
+    ],
+    [
+     "받을 성적",
+     "",
+     "상한 없음"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "title": "성적 확인",
+    "when": null,
+    "when_text": "성적 열람기간",
+    "text": "강의평가 후 열람기간에 KLAS에서 성적을 확인해요.",
+    "klas": "grades",
+    "url": "",
+    "question": "grade-transcript-issue",
+    "guide": ""
+   },
+   {
+    "title": "성적 이의신청",
+    "when": null,
+    "when_text": "성적 열람기간",
+    "text": "이의가 있으면 열람기간 안에 담당 교강사에게 알려요.",
+    "klas": "",
+    "url": "",
+    "question": "grade-appeal",
+    "guide": ""
+   },
+   {
+    "title": "재수강 과목 선택",
+    "when": null,
+    "when_text": "",
+    "text": "C+ 이하 과목과 동일과목으로 인정되는 과목을 확인해요.",
+    "klas": "grades",
+    "url": "",
+    "question": "grade-retake-eligibility",
+    "guide": ""
+   },
+   {
+    "title": "재수강 신청",
+    "when": {
+     "notice": "수강신청 공고",
+     "deadline": "2~4(\\(5\\)|·건축5)?학년",
+     "calendar": "학기 수강신청",
+     "or": {
+      "notice": "수강신청 공고",
+      "deadline": "^1학년",
+      "or": {
+       "notice": "수강신청 공고",
+       "deadline": "^전체(?!.*정정).*(학생|신청)|타 학과",
+       "or": {
+        "notice": "수강신청 공고",
+        "deadline": "추가 (수강)?신청|미신청"
+       }
+      }
+     }
+    },
+    "when_text": "",
+    "text": "수강신청 기간에 수강신청 프로그램으로 재수강 과목을 신청해요.",
+    "klas": "program",
+    "url": "",
+    "question": "enroll-retake",
+    "guide": "enroll/apply",
+    "todo": true
+   }
+  ],
+  "warn": [
+   "재수강 성적이 더 낮아도 최근 성적만 인정돼요.",
+   "열람기간을 놓치지 마세요. 교무처에 낸 성적은 마음대로 못 고쳐요."
+  ],
+  "cases": [
+   {
+    "if": "A+도 받을 수 있나요?",
+    "then": "네, 재수강으로 받을 수 있는 성적에는 상한이 없어요.",
+    "question": "grade-retake-grade-cap"
+   },
+   {
+    "if": "전공필수가 F예요",
+    "then": "현재도 필수과목이면 반드시 재수강해야 해요.",
+    "question": "grade-required-course-retake"
+   },
+   {
+    "if": "원래 성적은 지워지나요?",
+    "then": "증명서에 'R'로 표기되고 총 취득학점과 평점에서 빠져요. 예전 석차, 장학금, 학사경고는 그대로예요.",
+    "question": "grade-retake-original-record"
+   },
+   {
+    "if": "학사경고 기준이 뭐예요?",
+    "then": "학기 평량평균이 1.50 미만이면 받아요. 거듭 받으면 제적될 수 있어요.",
+    "question": "grade-academic-warning-dismissal"
+   },
+   {
+    "if": "중간고사 보고 입대해요",
+    "then": "원하면 중간시험 성적을 기말시험 성적으로 인정받을 수 있어요.",
+    "question": "grade-military-midterm"
+   }
+  ],
+  "questions": [
+   "grade-retake-limit",
+   "grade-relative-distribution",
+   "grade-pass-fail-gpa",
+   "grade-gpa-calculation",
+   "grade-f-credit",
+   "grade-percentage-conversion",
+   "grade-two-year-completion-cert"
+  ],
+  "office": "grade-retake-eligibility",
+  "lead": "",
+  "notices": "재수강|성적",
+  "rest": false,
+  "task": "재수강"
+ },
+ {
+  "theme": "enroll",
+  "id": "season",
+  "tab": "계절학기",
+  "mascot": "life-2",
+  "hero": {
+   "label": "계절수업 수강신청",
+   "when": {
+    "calendar": "계절수업 수강신청"
+   },
+   "text": "방학마다 신청해요",
+   "sub": "한 번에 6학점까지예요"
+  },
+  "action": null,
+  "figure": {
+   "kind": "scale",
+   "title": "수강료 환불 비율",
+   "rows": [
+    {
+     "label": "개강 전",
+     "value": "전액",
+     "ratio": 1.0
+    },
+    {
+     "label": "수업 1/3 지나기 전",
+     "value": "2/3",
+     "ratio": 0.67
+    },
+    {
+     "label": "수업 1/2 지나기 전",
+     "value": "1/2",
+     "ratio": 0.5
+    }
+   ]
+  },
+  "steps": [
+   {
+    "title": "개설과목 확인",
+    "when": null,
+    "when_text": "",
+    "text": "계절수업 공지에서 일정과 개설과목을 확인해요.",
+    "klas": "",
+    "url": "",
+    "question": "season-eligibility-registration",
+    "guide": ""
+   },
+   {
+    "title": "수강신청",
+    "when": {
+     "calendar": "계절수업 수강신청"
+    },
+    "when_text": "",
+    "text": "수강신청 프로그램으로 6학점까지 신청해요.",
+    "klas": "program",
+    "url": "",
+    "question": "season-max-credits",
+    "guide": "",
+    "todo": true
+   },
+   {
+    "title": "폐강 확인",
+    "when": null,
+    "when_text": "수강신청 뒤",
+    "text": "폐강되면 정정 기간에 다른 과목을 신청해요.",
+    "klas": "program",
+    "url": "",
+    "question": "season-cancel-rule",
+    "guide": ""
+   },
+   {
+    "title": "수강료 납부",
+    "when": null,
+    "when_text": "납부 기간",
+    "text": "가상계좌로 납부해요. 최근 수강료는 학점당 90,000원이에요.",
+    "klas": "season",
+    "url": "",
+    "question": "season-fee",
+    "guide": "",
+    "todo": true
+   }
+  ],
+  "warn": [
+   "기간 안에 수강료를 안 내면 수강이 삭제돼요.",
+   "휴학생이 계절수업을 이수하면 다음 학기에 복학해야 해요."
+  ],
+  "cases": [
+   {
+    "if": "휴학 중인데 들어도 돼요?",
+    "then": "복학 예정 학기 직전 계절수업은 수강할 수 있어요. 타 대학 학점교류는 휴학 중 신청할 수 없어요.",
+    "question": "season-leave-student"
+   },
+   {
+    "if": "재수강할 수 있어요?",
+    "then": "본교 계절수업은 C+ 이하 과목을 재수강할 수 있어요. 타 대학 학점교류로는 안 돼요.",
+    "question": "season-retake"
+   },
+   {
+    "if": "학점 평균에 들어가요?",
+    "then": "평량평균, 장학, 석차에는 안 들어가고, 졸업할 때는 학점으로 인정돼요.",
+    "question": "season-grade-reflection"
+   },
+   {
+    "if": "타대에서 듣고 싶어요",
+    "then": "1학년(2개 학기) 이상 이수한 재학생이 KLAS에서 신청해 허가받으면 인정돼요. 35학점 미만이면 먼저 문의하세요.",
+    "question": "season-other-univ-credit"
+   },
+   {
+    "if": "조기졸업에 쓸 수 있어요?",
+    "then": "계절수업 학점으로는 조기졸업할 수 없어요. 재수강 과목은 예외예요.",
+    "question": "season-early-graduation"
+   }
+  ],
+  "questions": [
+   "exchange-credit-transfer-apply",
+   "season-credit-waiver"
+  ],
+  "office": "season-eligibility-registration",
+  "lead": "any",
+  "notices": "계절",
+  "rest": false
+ },
+ {
+  "theme": "enroll",
+  "id": "attend",
+  "tab": "출석, 공결",
+  "mascot": "class",
+  "hero": {
+   "label": "출석 기준",
+   "when": null,
+   "text": "1/4 결석하면 F",
+   "sub": "지각이나 조퇴 3회는 결석 1회"
+  },
+  "action": null,
+  "figure": {
+   "kind": "table",
+   "title": "유고결석 허용 기간",
+   "rows": [
+    [
+     "직계존속, 배우자 사망",
+     "",
+     "5일 이내"
+    ],
+    [
+     "형제자매 사망",
+     "",
+     "3일 이내"
+    ],
+    [
+     "본인 결혼",
+     "",
+     "5일 이내"
+    ],
+    [
+     "출산",
+     "본인",
+     "20일"
+    ],
+    [
+     "출산",
+     "배우자",
+     "5일"
+    ],
+    [
+     "응급 질병, 사고",
+     "입원은 수업일수 1/4 이내",
+     "진료 당일, 입원기간"
+    ],
+    [
+     "전염병 격리",
+     "",
+     "격리기간 전체"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "title": "출석 기준 확인",
+    "when": null,
+    "when_text": "학기 초",
+    "text": "강의계획서와 학기 초 공지에서 과목별 기준을 확인해요.",
+    "klas": "syllabus",
+    "url": "",
+    "question": "class-attendance-score",
+    "guide": ""
+   },
+   {
+    "title": "담당 교수 연락",
+    "when": null,
+    "when_text": "사유가 생기면 바로",
+    "text": "빠질 일이 생기면 사유와 증빙을 이메일로 먼저 보내요.",
+    "klas": "",
+    "url": "",
+    "question": "class-absence-claim-procedure",
+    "guide": ""
+   },
+   {
+    "title": "증빙서류 제출",
+    "when": null,
+    "when_text": "제출 기한 안",
+    "text": "유고결석출석인정원과 원본을 학과(부) 사무실에 내요.",
+    "klas": "",
+    "url": "",
+    "question": "class-official-absence",
+    "guide": ""
+   },
+   {
+    "title": "출석 기록 확인",
+    "when": null,
+    "when_text": "",
+    "text": "출석관리(KW출첵)에서 확인하고, 오류가 있으면 교수에게 요청해요.",
+    "klas": "attend",
+    "url": "",
+    "question": "class-attendance-correction",
+    "guide": ""
+   },
+   {
+    "title": "강의평가",
+    "when": {
+     "calendar": "강의평가"
+    },
+    "when_text": "",
+    "text": "중간과 기말 두 번, KLAS 수업평가에서 해요.",
+    "klas": "",
+    "url": "",
+    "question": "class-course-evaluation",
+    "guide": "",
+    "todo": true
+   }
+  ],
+  "warn": [
+   "수업일수의 1/4 이상 결석하면 그 과목은 F예요.",
+   "유고결석 서류는 제출 기한이 지나면 접수되지 않아요."
+  ],
+  "cases": [
+   {
+    "if": "면접 때문에 빠져요",
+    "then": "면접이나 체험형 인턴 같은 취업 준비는 유고결석이나 공결로 인정되지 않아요.",
+    "question": "class-job-interview-absence"
+   },
+   {
+    "if": "코로나나 독감에 걸렸어요",
+    "then": "확진은 공결로 인정되지 않아요. 격리 공문 등 격리 요건이 있는 경우는 담당 부서에 문의하세요.",
+    "question": "class-absence-not-recognized"
+   },
+   {
+    "if": "시험 날 못 가요",
+    "then": "교수에게 즉시 알리고 증빙을 제출해요. 다시 볼 수 있는지는 교수에게 문의해요.",
+    "question": "class-exam-missed"
+   },
+   {
+    "if": "예비군 훈련에 가요",
+    "then": "훈련 당일은 공결이에요. 학교 예비군연대에서 확인되면 서류 없이 일괄 처리돼요.",
+    "question": "class-reserve-training"
+   },
+   {
+    "if": "졸업 전에 취업했어요",
+    "then": "졸업예정자는 서류 제출 후 대면수업 출석인정을 받을 수 있어요.",
+    "question": "class-early-employment"
+   }
+  ],
+  "questions": [
+   "class-absence-f",
+   "class-excused-absence-days",
+   "class-makeup-lecture",
+   "class-exam-rules",
+   "class-period-times",
+   "class-enrollment-cap",
+   "class-field-practice-credit",
+   "class-startup-credit"
+  ],
+  "office": "class-absence-claim-procedure",
+  "lead": "",
+  "notices": "출석|강의평가|보강",
+  "rest": false,
+  "task": "강의평가"
+ },
+ {
+  "theme": "leave",
+  "id": "return",
+  "tab": "복학",
+  "mascot": "academic-4",
+  "hero": {
+   "label": "복학 신청",
+   "when": {
+    "notice": "복학 일정",
+    "deadline": "복학 신청",
+    "calendar": "복학신청"
+   },
+   "text": "개강 전 신청",
+   "sub": "KLAS에서 신청해요"
+  },
+  "action": null,
+  "figure": null,
+  "steps": [
+   {
+    "title": "복학 신청",
+    "when": {
+     "notice": "복학 일정",
+     "deadline": "복학 신청",
+     "calendar": "복학신청"
+    },
+    "when_text": "",
+    "text": "KLAS 휴복학 신청에서 복학을 신청해요.",
+    "klas": "leave",
+    "url": "",
+    "question": "status-return-apply",
+    "guide": "",
+    "todo": true
+   },
+   {
+    "title": "처리 확인",
+    "when": null,
+    "when_text": "신청하고 3일 정도 뒤",
+    "text": "처리상태가 '처리완료'인지 확인해요.",
+    "klas": "leave",
+    "url": "",
+    "question": "status-application-check",
+    "guide": ""
+   },
+   {
+    "title": "수강신청",
+    "when": {
+     "notice": "복학 일정",
+     "deadline": "수강신청",
+     "calendar": "학기 수강신청"
+    },
+    "when_text": "",
+    "text": "복학 처리가 끝난 뒤 해요. 신청일이 지났으면 추가 신청 기간에 해요.",
+    "klas": "",
+    "url": "",
+    "question": "status-after-return",
+    "guide": "enroll/apply",
+    "todo": true
+   },
+   {
+    "title": "등록금 납부",
+    "when": {
+     "notice": "복학 일정",
+     "deadline": "등록금 납부",
+     "calendar": "학기 등록"
+    },
+    "when_text": "",
+    "text": "KLAS에서 고지서를 출력해 내요.",
+    "klas": "bill",
+    "url": "",
+    "question": "status-after-return",
+    "guide": "",
+    "todo": true
+   },
+   {
+    "title": "예비군 신고",
+    "when": {
+     "notice": "복학 일정",
+     "deadline": "예비군.*신고"
+    },
+    "when_text": "",
+    "text": "병역을 마쳤으면 예비군 전입신고를 해요.",
+    "klas": "reserve",
+    "url": "",
+    "question": "military-reserve-training-hours",
+    "guide": ""
+   }
+  ],
+  "warn": [
+   "복학 신청은 취소할 수 없고 그 학기에는 휴학도 못 해요.",
+   "기간 안에 수강신청과 납부를 안 하면 미등록제적 대상이 돼요."
+  ],
+  "cases": [
+   {
+    "if": "전역하고 복학해요",
+    "then": "전역증 앞뒷면 사본, 병적증명서, 병적 주민등록초본 중 1부를 제출해요. 서류가 도착해야 처리돼요.",
+    "question": "status-return-after-military"
+   },
+   {
+    "if": "개강 직후에 전역해요",
+    "then": "개강 후 3주 안에 전역하면 전역예정증명서로 신청해요. 3주를 넘기면 그 학기에는 신청할 수 없어요.",
+    "question": "status-return-after-military"
+   },
+   {
+    "if": "한 학기 일찍 복학해요",
+    "then": "월반복학은 인터넷이나 방문으로 하고 성적증명서가 필요해요. 직전 성적 1.50 미만이면 인터넷 신청이 제한돼요.",
+    "question": "status-return-types"
+   },
+   {
+    "if": "복학을 안 하면요",
+    "then": "휴학기간이 끝난 학기에 복학하지 않으면 휴학만료제적이 돼요.",
+    "question": "status-no-return-expulsion"
+   },
+   {
+    "if": "유급하고 싶어요",
+    "then": "직전 평점 1.50 미만이면 원할 때 최대 두 학기까지 할 수 있어요. 그 학기 성적과 등록금은 사라져요.",
+    "question": "status-repeat-semester"
+   },
+   {
+    "if": "등록금 내고 휴학했어요",
+    "then": "이월 제도가 없어지기 전에 내고 휴학했다면 복학할 때까지 이월돼요. 새로 내기 전에 먼저 물어보세요.",
+    "question": "tuition-refund-schedule"
+   }
+  ],
+  "questions": [
+   "status-after-return",
+   "military-reserve-on-leave"
+  ],
+  "office": "status-return-apply",
+  "lead": "leave",
+  "notices": "복학",
+  "rest": true
+ },
+ {
+  "theme": "leave",
+  "id": "leave",
+  "tab": "휴학",
+  "mascot": "life-1",
+  "hero": {
+   "label": "일반휴학 신청",
+   "when": {
+    "notice": "휴학 일정",
+    "deadline": "일반휴학",
+    "calendar": "휴학신청"
+   },
+   "text": "개강 전 신청",
+   "sub": "KLAS에서 신청해요"
+  },
+  "action": null,
+  "figure": {
+   "kind": "scale",
+   "title": "등록금 환불 비율",
+   "rows": [
+    {
+     "label": "개강 전날까지",
+     "value": "전액",
+     "ratio": 1.0
+    },
+    {
+     "label": "개강 후 30일",
+     "value": "5/6",
+     "ratio": 0.83
+    },
+    {
+     "label": "60일까지",
+     "value": "2/3",
+     "ratio": 0.67
+    },
+    {
+     "label": "90일까지",
+     "value": "1/2",
+     "ratio": 0.5
+    },
+    {
+     "label": "90일 뒤",
+     "value": "없음",
+     "ratio": 0.0
+    }
+   ]
+  },
+  "steps": [
+   {
+    "title": "도서 반납 및 연체료 납부",
+    "when": null,
+    "when_text": "",
+    "text": "도서관 대출 도서와 연체료를 먼저 정산해요.",
+    "klas": "",
+    "url": "",
+    "question": "status-leave-tuition-library",
+    "guide": "",
+    "todo": true
+   },
+   {
+    "title": "휴학 신청",
+    "when": {
+     "notice": "휴학 일정",
+     "deadline": "일반휴학",
+     "calendar": "휴학신청"
+    },
+    "when_text": "",
+    "text": "KLAS 휴복학 신청에서 휴학을 신청해요.",
+    "klas": "leave",
+    "url": "",
+    "question": "status-leave-how-to-apply",
+    "guide": "",
+    "todo": true
+   },
+   {
+    "title": "처리 확인",
+    "when": null,
+    "when_text": "신청한 뒤",
+    "text": "처리상태가 '처리완료'인지 직접 확인해요.",
+    "klas": "leave",
+    "url": "",
+    "question": "status-application-check",
+    "guide": ""
+   },
+   {
+    "title": "복학 시기 확인",
+    "when": null,
+    "when_text": "휴학이 끝날 때",
+    "text": "휴학이 끝나는 학기에 맞춰 복학을 신청해요.",
+    "klas": "",
+    "url": "",
+    "question": "status-no-return-expulsion",
+    "guide": "leave/return"
+   }
+  ],
+  "warn": [
+   "휴학을 신청한 뒤에는 등록금을 납부할 수 없어요.",
+   "장학생은 등록금 납부 후 일반휴학할 수 없어요."
+  ],
+  "cases": [
+   {
+    "if": "몇 번까지 쉴 수 있어요",
+    "then": "일반휴학은 통산 3년(6학기)까지예요. 한 번에 두 학기, 연속으로는 2년을 넘길 수 없어요.",
+    "question": "status-leave-limit"
+   },
+   {
+    "if": "신청 기간을 놓쳤어요",
+    "then": "질병휴학과 군입휴학만 할 수 있어요.",
+    "question": "status-leave-late-application"
+   },
+   {
+    "if": "첫 학기인데 쉬고 싶어요",
+    "then": "원칙적으로 안 돼요. 신입생과 편입생은 군입대나 4주 이상 진단되는 질병이면 할 수 있어요.",
+    "question": "status-leave-first-semester"
+   },
+   {
+    "if": "국가장학금을 받았어요",
+    "then": "등록금 납부 후 휴학해 환불받으면 국가장학금도 반환해요.",
+    "question": "scholar-national-leave-withdraw"
+   },
+   {
+    "if": "휴학을 취소할래요",
+    "then": "개강 후 3주 안에 방문해 휴학취소원을 내요. 그 학기에는 일반휴학을 다시 못 해요.",
+    "question": "status-leave-cancel"
+   }
+  ],
+  "questions": [
+   "tuition-refund-schedule",
+   "status-leave-tuition-library",
+   "status-reserve-forces-leave"
+  ],
+  "office": "status-leave-how-to-apply",
+  "lead": "enrolled",
+  "notices": "휴학",
+  "rest": false
+ },
+ {
+  "theme": "leave",
+  "id": "army",
+  "tab": "군휴학",
+  "mascot": "global-3",
+  "hero": {
+   "label": "군입휴학 인터넷 신청",
+   "when": {
+    "notice": "휴학 일정",
+    "deadline": "군입휴학 인터넷"
+   },
+   "text": "입영 15일 전부터",
+   "sub": "입영통지서 사본이 필요해요"
+  },
+  "action": null,
+  "figure": {
+   "kind": "table",
+   "title": "예비군 훈련",
+   "rows": [
+    [
+     "학생예비군",
+     "기본훈련",
+     "8시간"
+    ],
+    [
+     "휴학생 예비군 1~4년차",
+     "동원 Ⅰ형",
+     "2박 3일"
+    ],
+    [
+     "휴학생 예비군 1~4년차",
+     "동원 Ⅱ형",
+     "4일 32시간/2박 3일"
+    ],
+    [
+     "휴학생 예비군 5~6년차",
+     "기본+작계",
+     "8시간+12시간"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "title": "입영일 확정",
+    "when": null,
+    "when_text": "입대 전",
+    "text": "병무청 누리집 본인선택원에서 입영일자를 골라요.",
+    "klas": "",
+    "url": "",
+    "question": "military-enlistment-deferral",
+    "guide": ""
+   },
+   {
+    "title": "군휴학 신청",
+    "when": {
+     "notice": "휴학 일정",
+     "deadline": "군입휴학 인터넷"
+    },
+    "when_text": "입영 15일 전부터",
+    "text": "입영통지서 사본을 첨부해 KLAS에서 신청해요.",
+    "klas": "leave",
+    "url": "",
+    "question": "status-military-leave",
+    "guide": "",
+    "todo": true
+   },
+   {
+    "title": "군 이러닝",
+    "when": null,
+    "when_text": "복무 중 2월, 8월",
+    "text": "장병e음에서 일정을 확인하고 수강신청해요. 학점은 복학 후 별도 신청해요.",
+    "klas": "",
+    "url": "",
+    "question": "military-elearning-credit",
+    "guide": ""
+   },
+   {
+    "title": "전역 후 복학",
+    "when": {
+     "notice": "복학 일정",
+     "deadline": "복학 신청",
+     "calendar": "복학신청"
+    },
+    "when_text": "",
+    "text": "전역 서류를 제출하고 복학을 신청해요.",
+    "klas": "",
+    "url": "",
+    "question": "status-return-after-military",
+    "guide": "leave/return"
+   },
+   {
+    "title": "예비군 전입신고",
+    "when": {
+     "notice": "복학 일정",
+     "deadline": "예비군.*신고"
+    },
+    "when_text": "",
+    "text": "복학한 뒤 KLAS에서 신고해요.",
+    "klas": "reserve",
+    "url": "",
+    "question": "military-reserve-training-hours",
+    "guide": ""
+   }
+  ],
+  "warn": [
+   "일반휴학 중에 입대하면 꼭 군입휴학연기를 신청해요.",
+   "제대 후 해당 학기에 복학하지 않으면 제적돼요."
+  ],
+  "cases": [
+   {
+    "if": "입영연기도 신청해요?",
+    "then": "아니요. 학교 명부로 직권 연기돼요. 4년제는 24세, 5년제는 25세까지예요.",
+    "question": "military-enlistment-deferral"
+   },
+   {
+    "if": "귀향조치를 받았어요",
+    "then": "일주일 안에 처리해야 해요. 교육지원팀(02-940-5511)에 바로 문의해요.",
+    "question": "status-military-leave"
+   },
+   {
+    "if": "군대에서 학점 따고 싶어요",
+    "then": "원격강좌로 통산 최대 12학점, 학기당 6학점까지예요. 복학 승인 후 화도관 116호에 방문해 신청서를 제출해야 학점이 인정돼요.",
+    "question": "military-elearning-credit"
+   },
+   {
+    "if": "올해 예비군은요",
+    "then": "그해 1개 학기 또는 180일 이상 재학했으면 기본훈련 8시간이에요.",
+    "question": "military-reserve-on-leave"
+   },
+   {
+    "if": "올해 훈련을 다녀왔어요",
+    "then": "올해 기본훈련 8시간을 모두 이수했으면 올해는 추가로 받지 않아요.",
+    "question": "military-reserve-training-schedule"
+   },
+   {
+    "if": "개강하고 한참 뒤 입대해요",
+    "then": "입영일에 따라 일반휴학부터 하고 군입휴학연기를 신청해야 할 수 있어요. 일반휴학은 개강 전에 해야 하니 휴학 공지의 날짜를 먼저 봐요.",
+    "question": "tuition-military-leave-carryover"
+   }
+  ],
+  "questions": [
+   "status-reserve-forces-leave",
+   "military-reserve-training-hours",
+   "military-reserve-shuttle-bus",
+   "military-contact-office"
+  ],
+  "office": "status-military-leave",
+  "lead": "",
+  "notices": "휴학|예비군|입대",
+  "rest": false
+ },
+ {
+  "theme": "leave",
+  "id": "other",
+  "tab": "질병, 창업, 육아휴학",
+  "mascot": "life-2",
+  "hero": {
+   "label": "창업휴학 신청",
+   "when": {
+    "notice": "휴학 일정",
+    "deadline": "창업휴학"
+   },
+   "text": "사유가 생기면",
+   "sub": "창업휴학은 방문 신청이에요"
+  },
+  "action": null,
+  "figure": {
+   "kind": "table",
+   "title": "휴학별 한도",
+   "rows": [
+    [
+     "질병휴학",
+     "6학기에 포함",
+     "일반휴학"
+    ],
+    [
+     "학생창업휴학",
+     "6학기에 안 들어감",
+     "총 2년"
+    ],
+    [
+     "육아휴학",
+     "6학기에 안 들어감",
+     "최대 2년"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "title": "휴학 사유 확인",
+    "when": null,
+    "when_text": "",
+    "text": "질병, 창업, 육아 중 어떤 휴학인지 정해요.",
+    "klas": "",
+    "url": "",
+    "question": "status-leave-limit",
+    "guide": ""
+   },
+   {
+    "title": "서류 준비",
+    "when": null,
+    "when_text": "신청 전",
+    "text": "진단서, 창업 서류, 임신이나 출생 증빙 중 맞는 것을 챙겨요.",
+    "klas": "",
+    "url": "",
+    "question": "status-illness-leave",
+    "guide": ""
+   },
+   {
+    "title": "교육지원팀 문의",
+    "when": null,
+    "when_text": "신청 전",
+    "text": "창업휴학은 교육지원팀에 전화로 먼저 문의해요.",
+    "klas": "",
+    "url": "",
+    "question": "status-startup-leave",
+    "guide": ""
+   },
+   {
+    "title": "서류 제출",
+    "when": null,
+    "when_text": "신청할 때",
+    "text": "화도관 116호에 제출해요. 육아휴학은 학과장 확인이 먼저 필요해요.",
+    "klas": "",
+    "url": "",
+    "question": "status-parental-leave",
+    "guide": ""
+   }
+  ],
+  "warn": [
+   "일반휴학한 학기의 성적은 인정되지 않아요.",
+   "예비창업자는 개강 전까지 사업자등록을 마쳐야 해요."
+  ],
+  "cases": [
+   {
+    "if": "아파서 쉬고 싶어요",
+    "then": "종합병원 이상 전문의의 4주 이상 진단서나 입원확인서가 필요해요. 신청 기간 내에는 KLAS로도 신청 가능해요.",
+    "question": "status-illness-leave"
+   },
+   {
+    "if": "창업해서 쉬고 싶어요",
+    "then": "위원회가 인정하고 총장이 승인하면 총 2년까지 할 수 있어요.",
+    "question": "status-startup-leave"
+   },
+   {
+    "if": "아이를 키워야 해요",
+    "then": "12세 이하 또는 초등학교 6학년 이하 자녀 양육이나 임신, 출산이면 최대 2년이에요. 장애 자녀는 16세 또는 고1 이하까지예요.",
+    "question": "status-parental-leave"
+   },
+   {
+    "if": "자퇴하려고 해요",
+    "then": "화도관 116호에 방문해 접수해요. 접수일 기준으로 처리돼요.",
+    "question": "status-withdrawal-procedure"
+   },
+   {
+    "if": "자퇴했다 돌아올래요",
+    "then": "12개월이 지나면 여석 범위에서 2회까지 재입학할 수 있어요. 징계제적 등은 원칙적으로 안 돼요.",
+    "question": "status-readmission"
+   }
+  ],
+  "questions": [
+   "status-dismissal-reasons",
+   "status-record-correction",
+   "status-leave-late-application"
+  ],
+  "office": "status-startup-leave",
+  "lead": "",
+  "notices": "휴학",
+  "rest": false
+ },
+ {
+  "theme": "leave",
+  "id": "readmit",
+  "tab": "재입학",
+  "mascot": "career-4",
+  "hero": {
+   "label": "재입학 신청",
+   "when": {
+    "notice": "재입학 전형",
+    "deadline": "신청|접수"
+   },
+   "text": "학기마다 한 번",
+   "sub": "교육지원팀에 방문해 접수해요"
+  },
+  "action": null,
+  "figure": {
+   "kind": "facts",
+   "title": "조건",
+   "rows": [
+    {
+     "icon": "calendar-blank",
+     "text": "자퇴나 제적 후 2학기(12개월)"
+    },
+    {
+     "icon": "books",
+     "text": "1개 학기 이상 이수(입학 연도에 따라)"
+    },
+    {
+     "icon": "users",
+     "text": "여석 범위, 같은 학과 및 전공"
+    }
+   ]
+  },
+  "steps": [
+   {
+    "title": "서류 준비",
+    "when": null,
+    "when_text": "신청 전에",
+    "text": "재입학 신청서, 학업계획서, 서약서를 써요. 서약서에는 보호자 서명도 필요해요.",
+    "klas": "",
+    "url": "",
+    "question": "status-readmission",
+    "guide": ""
+   },
+   {
+    "title": "재입학 신청",
+    "when": {
+     "notice": "재입학 전형",
+     "deadline": "신청|접수"
+    },
+    "when_text": "",
+    "text": "화도관 116호 교육지원팀에 방문해 접수해요. 성적증명서와 학적부 사본은 그 자리에서 발급받아요.",
+    "klas": "",
+    "url": "",
+    "question": "status-readmission",
+    "guide": "",
+    "todo": true
+   },
+   {
+    "title": "합격자 확인",
+    "when": null,
+    "when_text": "발표 예정",
+    "text": "심의를 거친 뒤 교육지원팀이 합격자 안내 공지를 올려요.",
+    "klas": "",
+    "url": "",
+    "question": "status-readmission",
+    "guide": "",
+    "todo": true,
+    "told_by": {
+     "notice": "재입학 합격자"
+    },
+    "told_name": "합격자 발표"
+   },
+   {
+    "title": "수강신청 및 납부",
+    "when": null,
+    "when_text": "정해진 등록기간",
+    "text": "수강신청을 하고 재입학금과 등록금을 내요. 정해진 날까지 하지 않으면 미등록 제적이 돼요.",
+    "klas": "",
+    "url": "",
+    "question": "tuition-readmission-fee",
+    "guide": ""
+   }
+  ],
+  "warn": [
+   "학사경고자는 유급 재입학을 해야 해요. 유급한 학기의 성적과 등록금은 사라져요.",
+   "징계 제적자와 입학 관련 제적자는 재입학할 수 없어요."
+  ],
+  "cases": [
+   {
+    "if": "입학금을 또 내요?",
+    "then": "신입생 입학금과 같은 재입학금과 해당 학년 등록금을 내요.",
+    "question": "tuition-readmission-fee"
+   },
+   {
+    "if": "몇 번까지 돼요?",
+    "then": "재입학은 2회까지 허가돼요.",
+    "question": "status-readmission"
+   },
+   {
+    "if": "한 학기도 못 마쳤어요",
+    "then": "입학하거나 편입한 해에 따라 1개 학기 이상 이수해야 신청할 수 있어요.",
+    "question": "status-readmission"
+   },
+   {
+    "if": "아직 12개월이 안 됐어요",
+    "then": "어느 날까지로 세는지는 공고에 없어요. 접수가 끝나기 전에 교육지원팀에 문의해요.",
+    "question": "status-readmission"
+   }
+  ],
+  "questions": [],
+  "office": "status-readmission",
+  "lead": "",
+  "notices": "재입학",
+  "rest": false
+ },
+ {
+  "theme": "major",
+  "id": "double",
+  "tab": "복수전공, 부전공",
+  "mascot": "academic-1",
+  "hero": {
+   "label": "다전공 신청",
+   "when": {
+    "calendar": "[다전공] 신청"
+   },
+   "text": "학기마다 받아요",
+   "sub": "편입생 말고는 2개 학기 뒤부터"
+  },
+  "action": null,
+  "figure": {
+   "kind": "table",
+   "title": "이수 학점",
+   "rows": [
+    [
+     "복수전공",
+     "25학번부터",
+     "45"
+    ],
+    [
+     "복수전공",
+     "참빛인재대학",
+     "39"
+    ],
+    [
+     "복수전공",
+     "건축학과",
+     "99"
+    ],
+    [
+     "부전공",
+     "대부분",
+     "21"
+    ],
+    [
+     "부전공",
+     "건축학과",
+     "45"
+    ],
+    [
+     "심화전공",
+     "대부분",
+     "70"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "title": "이수 계획",
+    "when": null,
+    "when_text": "신청 전에",
+    "text": "Daple에서 다전공을 미리 시뮬레이션해요.",
+    "klas": "",
+    "url": "https://daple.kwuniv.com",
+    "question": "multi-planner-daple",
+    "guide": ""
+   },
+   {
+    "title": "다전공 신청",
+    "when": {
+     "calendar": "[다전공] 신청"
+    },
+    "when_text": "",
+    "text": "KLAS 복수/부/심화전공 신청/조회에서 신청해요.",
+    "klas": "double",
+    "url": "",
+    "question": "multi-apply-period",
+    "guide": "",
+    "todo": true
+   },
+   {
+    "title": "과목 이수",
+    "when": null,
+    "when_text": "신청한 뒤",
+    "text": "주전공과 같은 과목은 상호인정 여부를 확인해요.",
+    "klas": "",
+    "url": "",
+    "question": "multi-mutual-recognition",
+    "guide": ""
+   },
+   {
+    "title": "졸업요건 확인",
+    "when": null,
+    "when_text": "졸업 앞두고",
+    "text": "졸업요건을 갖췄는데 다전공이 남았다면 졸업연기를 할 수 있어요.",
+    "klas": "",
+    "url": "",
+    "question": "multi-graduation-deferral",
+    "guide": ""
+   }
+  ],
+  "warn": [
+   "25학번부터는 예외 대상이 아니면 다전공 하나를 해야 졸업해요.",
+   "휴학생은 다전공을 신청할 수 없어요."
+  ],
+  "cases": [
+   {
+    "if": "중간에 포기할 수 있어요?",
+    "then": "신청 기간에 취소할 수 있어요. 이미 이수한 과목은 일반선택이 돼요.",
+    "question": "multi-cancel"
+   },
+   {
+    "if": "주전공 학점도 줄어요?",
+    "then": "학번과 학과에 따라 달라요. 본인 기준은 학사정보 표에서 확인해요.",
+    "question": "multi-major-credit-reduction"
+   },
+   {
+    "if": "전공필수도 들어야 해요?",
+    "then": "복수전공이나 부전공 학과의 전공필수는 꼭 듣지 않아도 돼요. 건축학과를 복수전공하거나 부전공하면 예외예요.",
+    "question": "multi-required-courses"
+   },
+   {
+    "if": "다전공을 못 채웠어요",
+    "then": "24학번까지와 25학번부터의 예외 대상은 주전공 등 졸업요건을 갖추면 졸업할 수 있어요. 나머지는 다전공을 이수해야 해요.",
+    "question": "multi-incomplete-graduation"
+   },
+   {
+    "if": "미리 들은 과목은요?",
+    "then": "신청 전 일반선택으로 이수한 다전공 개설 과목도 신청 후 인정돼요.",
+    "question": "multi-prior-courses"
+   },
+   {
+    "if": "저는 선배 학번이에요",
+    "then": "복수전공 학점은 학번과 복수전공할 학과에 따라 달라요.",
+    "question": "multi-double-credits"
+   }
+  ],
+  "questions": [
+   "multi-apply-eligibility",
+   "multi-minor-credits",
+   "multi-double-credits",
+   "multi-mandatory-exceptions",
+   "multi-advanced-major",
+   "multi-architecture",
+   "multi-athlete",
+   "multi-autonomous-major",
+   "multi-degree-notation",
+   "multi-course-restriction-fee",
+   "multi-chambit-college",
+   "transfer-free-major-multimajor"
+  ],
+  "office": "multi-apply-period",
+  "lead": "enrolled",
+  "notices": "복수|부전공|다전공",
+  "rest": true,
+  "task": "다전공"
+ },
+ {
+  "theme": "major",
+  "id": "linked",
+  "tab": "연계전공, 마이크로전공",
+  "mascot": "academic-3",
+  "hero": {
+   "label": "다전공 신청",
+   "when": {
+    "calendar": "[다전공] 신청"
+   },
+   "text": "학기마다 받아요",
+   "sub": "연계전공과 마이크로전공도 KLAS에서 해요"
+  },
+  "action": null,
+  "figure": {
+   "kind": "table",
+   "title": "이수 학점",
+   "rows": [
+    [
+     "연계전공",
+     "대부분",
+     "30"
+    ],
+    [
+     "연계전공",
+     "사회복지학",
+     "51"
+    ],
+    [
+     "마이크로전공",
+     "대부분",
+     "15"
+    ],
+    [
+     "마이크로전공",
+     "일부 과정",
+     "12, 9"
+    ],
+    [
+     "학생설계융합",
+     "",
+     "24 이상"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "title": "전공 선택",
+    "when": null,
+    "when_text": "신청 전에",
+    "text": "학점, 학위명, 상호인정 한도를 비교해요.",
+    "klas": "",
+    "url": "",
+    "question": "multi-linked-major",
+    "guide": ""
+   },
+   {
+    "title": "다전공 신청",
+    "when": {
+     "calendar": "[다전공] 신청"
+    },
+    "when_text": "",
+    "text": "연계전공이나 마이크로전공 신청/조회에서 신청해요.",
+    "klas": "linked",
+    "url": "",
+    "question": "multi-apply-period",
+    "guide": "",
+    "todo": true
+   },
+   {
+    "title": "필수과목 이수",
+    "when": null,
+    "when_text": "신청한 뒤",
+    "text": "연계전공에 필수과목이 있으면 반드시 이수해요.",
+    "klas": "",
+    "url": "",
+    "question": "multi-required-courses",
+    "guide": ""
+   }
+  ],
+  "warn": [
+   "본인 학과(부)의 마이크로전공은 이수할 수 없어요.",
+   "12학점과 9학점 마이크로전공은 각각 2개 이상 이수해야 25학번부터의 졸업요건을 충족해요."
+  ],
+  "cases": [
+   {
+    "if": "학위가 나와요?",
+    "then": "연계전공은 주전공 졸업요건까지 갖추면 학위를 함께 받아요. 마이크로전공은 학위 없이 표기만 돼요.",
+    "question": "multi-degree-notation"
+   },
+   {
+    "if": "마이크로 학점도 겹쳐요?",
+    "then": "주전공이나 다른 다전공 학점으로 중복 인정되지 않아요.",
+    "question": "multi-micro-no-double-count"
+   },
+   {
+    "if": "연계는 몇 학점 겹쳐요?",
+    "then": "전공마다 9학점 아니면 15학점까지예요. 졸업학점에는 한 번만 세요.",
+    "question": "multi-linked-mutual-cap"
+   },
+   {
+    "if": "직접 전공을 만들래요",
+    "then": "학생설계융합전공은 4월과 10월에만 교육지원팀(화도관 116호)에 서류로 신청해요.",
+    "question": "multi-student-designed"
+   }
+  ],
+  "questions": [
+   "multi-linked-degree-name",
+   "multi-micro-credits",
+   "multi-social-welfare-linked",
+   "multi-apply-period"
+  ],
+  "office": "multi-linked-major",
+  "lead": "",
+  "notices": "연계|마이크로|융합전공|다전공",
+  "rest": false,
+  "task": "연계전공 및 마이크로전공"
+ },
+ {
+  "theme": "major",
+  "id": "transfer",
+  "tab": "전과",
+  "mascot": "global-4",
+  "hero": {
+   "label": "전과 신청",
+   "when": null,
+   "text": "학기마다 한 번",
+   "sub": "1년에 두 번 신청받아요"
+  },
+  "action": null,
+  "figure": {
+   "kind": "table",
+   "title": "전과 신청까지 이수 학기",
+   "rows": [
+    [
+     "2학년 전과",
+     "",
+     "2~3개 학기"
+    ],
+    [
+     "3학년 전과",
+     "",
+     "4~5개 학기"
+    ],
+    [
+     "4학년 전과",
+     "",
+     "6~7개 학기"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "title": "심사 기준 확인",
+    "when": null,
+    "when_text": "신청 전에",
+    "text": "전과 공지에서 소속 학과와 희망 학과 기준을 확인해요.",
+    "klas": "",
+    "url": "",
+    "question": "transfer-eligibility",
+    "guide": ""
+   },
+   {
+    "title": "전과 신청",
+    "when": {
+     "notice": "전과제도 시행",
+     "deadline": "신청"
+    },
+    "when_text": "전과 공지의 신청 기간",
+    "text": "KLAS 전과 신청/조회에서 신청해요.",
+    "klas": "move",
+    "url": "",
+    "question": "transfer-procedure-timing",
+    "guide": "",
+    "todo": true
+   },
+   {
+    "title": "심사 결과 확인",
+    "when": null,
+    "when_text": "발표 예정",
+    "text": "학과장 승인과 심사를 거친 뒤 교육지원팀이 합격자 발표 공지를 올려요.",
+    "klas": "",
+    "url": "",
+    "question": "transfer-procedure-timing",
+    "guide": "",
+    "todo": true,
+    "told_by": {
+     "notice": "전과.*합격자"
+    },
+    "told_name": "합격자 발표"
+   },
+   {
+    "title": "이수과목 확인",
+    "when": null,
+    "when_text": "전과한 뒤",
+    "text": "전입 학과의 교과과정과 필수과목에 맞춰 이수해요.",
+    "klas": "",
+    "url": "",
+    "question": "transfer-credit-recognition",
+    "guide": ""
+   }
+  ],
+  "warn": [
+   "신청 후에는 학업계획서를 열람하거나 수정할 수 없어요.",
+   "입학 수석 장학생은 전과 시 자격을 상실할 수 있어요."
+  ],
+  "cases": [
+   {
+    "if": "성적 제한이 있어요?",
+    "then": "전교 공통 성적 하한은 없어요. 학과 자체 기준, 총취득학점, 평량평균 순으로 심사해요.",
+    "question": "transfer-eligibility"
+   },
+   {
+    "if": "저는 못 하나요?",
+    "then": "자율전공학부 소속, 체육특기자와 로봇특기자, 두 학과 이상 중복 지원자, 편입생은 전과할 수 없어요.",
+    "question": "transfer-restrictions-quota"
+   },
+   {
+    "if": "몇 번까지 돼요?",
+    "then": "횟수 제한은 없어요. 다만 전과한 뒤 두 학기 이상 다녀야 다시 신청할 수 있어요.",
+    "question": "transfer-count-limit"
+   },
+   {
+    "if": "학부 안에서 바꿀래요",
+    "then": "전공변경은 총 2회예요. 3학년 진급 전과 4학년 진급 전에 각 1회씩 신청해요.",
+    "question": "transfer-major-change-in-unit"
+   },
+   {
+    "if": "장학금은 끊겨요?",
+    "then": "입학 수석 장학생은 자격을 상실해요. 전과총괄심의위원회가 허가하면 유지될 수 있어요.",
+    "question": "transfer-scholarship-loss"
+   }
+  ],
+  "questions": [
+   "transfer-major-change-credits"
+  ],
+  "office": "transfer-eligibility",
+  "lead": "",
+  "notices": "전과",
+  "rest": false
+ },
+ {
+  "theme": "major",
+  "id": "track",
+  "tab": "전공배정",
+  "mascot": "academic-4",
+  "hero": {
+   "label": "학과 진입, 주전공 선택",
+   "when": {
+    "calendar": "자율전공학부 학과(부) 진입"
+   },
+   "text": "10월 말에 신청해요",
+   "sub": "학부 세부전공은 1학년 때 선택해요"
+  },
+  "action": null,
+  "figure": {
+   "kind": "table",
+   "title": "학과 진입과 주전공 선택",
+   "rows": [
+    [
+     "학과 진입",
+     "소속",
+     "그 학과"
+    ],
+    [
+     "학과 진입",
+     "졸업장",
+     "그 학과"
+    ],
+    [
+     "주전공 선택",
+     "소속",
+     "자율전공학부"
+    ],
+    [
+     "주전공 선택",
+     "졸업장",
+     "학부+주전공"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "title": "세부전공 선택",
+    "when": null,
+    "when_text": "1학년 11월",
+    "text": "세부전공이 안 정해진 학부 1학년은 KLAS에서 골라요.",
+    "klas": "track",
+    "url": "",
+    "question": "transfer-dept-major-assignment",
+    "guide": ""
+   },
+   {
+    "title": "학과 진입 및 주전공 선택",
+    "when": {
+     "calendar": "자율전공학부 학과(부) 진입"
+    },
+    "when_text": "10월 말",
+    "text": "자율전공학부는 학과 진입과 주전공 중 하나를 꼭 해요.",
+    "klas": "",
+    "url": "",
+    "question": "transfer-free-major-assignment",
+    "guide": "",
+    "todo": true
+   },
+   {
+    "title": "주전공 변경",
+    "when": {
+     "calendar": "자율전공학부 주전공 선택"
+    },
+    "when_text": "",
+    "text": "주전공만 골랐다면 4학년 첫 학기까지 총 5회 안에서 바꿔요.",
+    "klas": "",
+    "url": "",
+    "question": "transfer-free-major-entry-vs-major",
+    "guide": ""
+   }
+  ],
+  "warn": [
+   "자율전공학부는 기간 안에 선택하지 않으면 배정될 수 있어요."
+  ],
+  "cases": [
+   {
+    "if": "인원 제한이 있어요?",
+    "then": "학과별 인원 제한은 없어요. 선택 불가 학과가 아니면 원하는 곳을 선택해요.",
+    "question": "transfer-free-major-selection-criteria"
+   },
+   {
+    "if": "못 가는 학과가 있어요?",
+    "then": "지능형로봇, 스포츠융합과학, 건축학과(5년제), 참빛인재대학 학과, 디지털경제융합, 글로벌지속가능융합학과예요.",
+    "question": "transfer-free-major-excluded-depts"
+   },
+   {
+    "if": "진입은 언제까지 해요?",
+    "then": "3학년까지 10월 말에 한 번만 신청할 수 있어요.",
+    "question": "transfer-free-major-assignment"
+   },
+   {
+    "if": "다전공도 해야 해요?",
+    "then": "자율전공학부도 25학번부터 하나를 이수해야 졸업해요. 외국인전형, 편입생 같은 예외가 있어요.",
+    "question": "transfer-free-major-multimajor"
+   },
+   {
+    "if": "세부전공 바꿀 수 있어요?",
+    "then": "1차에서 고른 전공은 2차 기간에 한 번 바꿀 수 있어요.",
+    "question": "transfer-dept-major-assignment"
+   }
+  ],
+  "questions": [
+   "transfer-free-major-credit-recognition",
+   "transfer-free-major-advisor",
+   "multi-mandatory-exceptions"
+  ],
+  "office": "transfer-free-major-assignment",
+  "lead": "",
+  "notices": "세부전공|주전공|자율전공",
+  "rest": false
+ },
+ {
+  "theme": "grad",
+  "id": "finish",
+  "tab": "졸업요건",
+  "mascot": "graduate",
+  "hero": {
+   "label": "학위수여식",
+   "when": {
+    "calendar": "전기 학위"
+   },
+   "text": "2월과 8월",
+   "sub": "전기 졸업은 2월이에요"
+  },
+  "action": null,
+  "figure": {
+   "kind": "table",
+   "title": "졸업학점",
+   "rows": [
+    [
+     "이공계열",
+     "17학번부터",
+     "133"
+    ],
+    [
+     "인문계열",
+     "17학번부터",
+     "130"
+    ],
+    [
+     "건축학과",
+     "17학번부터",
+     "163"
+    ],
+    [
+     "재직자전형",
+     "17학번부터",
+     "120"
+    ],
+    [
+     "대부분",
+     "16학번 이전",
+     "140"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "title": "요건 확인",
+    "when": null,
+    "when_text": "졸업 학기 전에",
+    "text": "내 입학연도의 졸업학점, 교양, 전공 기준을 확인해요.",
+    "klas": "",
+    "url": "",
+    "question": "grad-requirements-overview",
+    "guide": ""
+   },
+   {
+    "title": "필수과목 이수",
+    "when": null,
+    "when_text": "수강신청 때",
+    "text": "전공필수와 교양 학점을 다 채워요.",
+    "klas": "",
+    "url": "",
+    "question": "grad-major-credits",
+    "guide": "enroll/apply"
+   },
+   {
+    "title": "졸업논문 및 대체요건",
+    "when": null,
+    "when_text": "졸업예정학기",
+    "text": "학과가 요구하면 논문이나 시험을 통과해요.",
+    "klas": "",
+    "url": "",
+    "question": "grad-thesis-substitute",
+    "guide": ""
+   },
+   {
+    "title": "졸업사정 결과 확인",
+    "when": null,
+    "when_text": "졸업 전",
+    "text": "KLAS에서 졸업 가능 여부와 불가 사유를 확인해요.",
+    "klas": "",
+    "url": "",
+    "question": "grad-degree-timing",
+    "guide": ""
+   },
+   {
+    "title": "자료 백업",
+    "when": null,
+    "when_text": "졸업 전",
+    "text": "졸업생이 되면 KLAS를 못 쓰니 미리 백업해요.",
+    "klas": "",
+    "url": "",
+    "question": "grad-degree-timing",
+    "guide": ""
+   }
+  ],
+  "warn": [
+   "졸업학점 전부를 원격수업으로만 채울 수는 없어요.",
+   "과정을 모두 이수해도 논문에 불합격하면 수료증만 받아요."
+  ],
+  "cases": [
+   {
+    "if": "광운인되기 꼭 들어요?",
+    "then": "아니요. 다만 총 교양학점은 균형교양으로 채워야 해요.",
+    "question": "grad-kwangwoonin-course"
+   },
+   {
+    "if": "어학 '대상'이 떠요",
+    "then": "전교 공통 영어 졸업요건은 없어요. 외국인 학생은 입학 시기에 따라 TOPIK 4급 이상이 필요해요.",
+    "question": "grad-english-certification"
+   },
+   {
+    "if": "논문에서 떨어졌어요",
+    "then": "학점을 모두 이수했으면 4학년 수업료의 12분의 1을 납부하고 등록해요.",
+    "question": "grad-thesis-fail-tuition"
+   },
+   {
+    "if": "교환학생 다녀와요",
+    "then": "수학기간 종료 전에는 졸업할 수 없어요. 중도 포기하면 졸업자격이 회복돼요.",
+    "question": "grad-exchange-student"
+   },
+   {
+    "if": "다전공 꼭 해야 해요?",
+    "then": "25학번부터는 꼭 해야 해요. 심화전공 70학점이나, 주전공 45학점과 다전공 하나예요. 24학번까지는 의무가 아니에요. 편입생, 건축학과 등은 예외예요.",
+    "question": "multi-mandatory-exceptions"
+   }
+  ],
+  "questions": [
+   "grad-total-credits",
+   "grad-liberal-arts-2025-2026",
+   "grad-liberal-arts-before-2024",
+   "grad-engineering-cert",
+   "grad-engineering-program-switch",
+   "grad-transfer-requirements",
+   "grad-foreign-topik",
+   "grad-honors",
+   "grad-completion-vs-degree"
+  ],
+  "office": "grad-requirements-overview",
+  "lead": "",
+  "notices": "",
+  "rest": true
+ },
+ {
+  "theme": "grad",
+  "id": "delay",
+  "tab": "졸업유예",
+  "mascot": "career-3",
+  "hero": {
+   "label": "졸업연기(졸업유예) 신청",
+   "when": {
+    "notice": "졸업연기",
+    "deadline": "졸업연기"
+   },
+   "text": "공지 기간에 신청해요",
+   "sub": "신청서는 방문 제출이에요"
+  },
+  "action": null,
+  "figure": {
+   "kind": "table",
+   "title": "수강 학점별 등록금",
+   "rows": [
+    [
+     "0학점",
+     "4학년 수업료",
+     "1/12"
+    ],
+    [
+     "1~3학점",
+     "",
+     "1/6"
+    ],
+    [
+     "4~6학점",
+     "",
+     "1/3"
+    ],
+    [
+     "7~9학점",
+     "",
+     "1/2"
+    ],
+    [
+     "10학점 이상",
+     "",
+     "전액"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "title": "대상 확인",
+    "when": null,
+    "when_text": "신청 전",
+    "text": "요건을 채운 8학기 이상이고 사유가 맞는지 봐요.",
+    "klas": "",
+    "url": "",
+    "question": "grad-deferral-eligibility",
+    "guide": ""
+   },
+   {
+    "title": "신청서 제출",
+    "when": {
+     "notice": "졸업연기",
+     "deadline": "졸업연기"
+    },
+    "when_text": "공고된 기간",
+    "text": "학과(부)장과 학장을 거쳐 화도관 116호에 제출해요.",
+    "klas": "",
+    "url": "",
+    "question": "grad-deferral-eligibility",
+    "guide": "",
+    "todo": true
+   },
+   {
+    "title": "수강신청서 확인",
+    "when": null,
+    "when_text": "등록기간",
+    "text": "등록기간에 교육지원팀 확인을 받아요.",
+    "klas": "",
+    "url": "",
+    "question": "grad-deferral-tuition",
+    "guide": "",
+    "todo": true
+   },
+   {
+    "title": "등록금 납부",
+    "when": {
+     "calendar": "학기 등록"
+    },
+    "when_text": "등록기간",
+    "text": "KLAS에서 고지서를 출력해 내요.",
+    "klas": "bill",
+    "url": "",
+    "question": "grad-deferral-tuition",
+    "guide": "",
+    "todo": true
+   }
+  ],
+  "warn": [
+   "학점 부족, 논문이나 시험 미통과는 연기 대상이 아니에요.",
+   "졸업유예 후 등록하면 등록금을 납부해야 해요."
+  ],
+  "cases": [
+   {
+    "if": "어떤 사유가 돼요?",
+    "then": "다전공 과목 미이수와 외국대학 교환학생 수학기간 미종료 두 가지예요.",
+    "question": "grad-deferral-eligibility"
+   },
+   {
+    "if": "수업 안 들어도 내요?",
+    "then": "0학점도 소속 학과 4학년 수업료의 12분의 1을 내요.",
+    "question": "grad-deferral-tuition"
+   },
+   {
+    "if": "수료랑 뭐가 달라요",
+    "then": "졸업은 학위를 받고, 수료는 학위 없이 과정 이수만 인정돼요.",
+    "question": "grad-completion-vs-degree"
+   },
+   {
+    "if": "논문에서 떨어졌어요",
+    "then": "수료증만 받고, 학과장이 정한 날까지 재심을 청구할 수 있어요.",
+    "question": "grad-thesis-fail-tuition"
+   },
+   {
+    "if": "교환학생 갈 수 있어요?",
+    "then": "졸업유예자는 교환학생에 지원할 수 없어요.",
+    "question": "grad-exchange-student"
+   },
+   {
+    "if": "마음이 바뀌었어요",
+    "then": "공지의 취소 기한 안에 졸업연기 취소원을 제출하면 졸업자격이 회복돼요.",
+    "question": "grad-deferral-eligibility"
+   }
+  ],
+  "questions": [],
+  "office": "grad-deferral-eligibility",
+  "lead": "",
+  "notices": "졸업\\s*(?:연기|유예)",
+  "rest": false
+ },
+ {
+  "theme": "grad",
+  "id": "early",
+  "tab": "조기졸업",
+  "mascot": "experience-3",
+  "hero": {
+   "label": "조기졸업 신청",
+   "when": {
+    "notice": "조기졸업 신청",
+    "deadline": "조기졸업"
+   },
+   "text": "개강하고 바로",
+   "sub": "기간은 공지에서 확인해요"
+  },
+  "action": null,
+  "figure": {
+   "kind": "facts",
+   "title": "조기졸업 자격",
+   "rows": [
+    {
+     "icon": "calendar-blank",
+     "text": "7학기 이상 이수"
+    },
+    {
+     "icon": "chart-line-up",
+     "text": "총 평점 4.30 이상"
+    },
+    {
+     "icon": "check-circle",
+     "text": "졸업요건 충족"
+    }
+   ]
+  },
+  "steps": [
+   {
+    "title": "자격 확인",
+    "when": null,
+    "when_text": "6학기 말에",
+    "text": "6학기 말(건축 8학기) 학점과 전 과목 B0 이상 여부를 확인해요.",
+    "klas": "",
+    "url": "",
+    "question": "grad-early-eligibility",
+    "guide": ""
+   },
+   {
+    "title": "신청서 제출",
+    "when": {
+     "notice": "조기졸업 신청",
+     "deadline": "조기졸업"
+    },
+    "when_text": "졸업할 학기 개강 후",
+    "text": "지도교수, 학과장, 학장을 거쳐 화도관 116호에 제출해요.",
+    "klas": "",
+    "url": "",
+    "question": "grad-early-application",
+    "guide": "",
+    "todo": true
+   },
+   {
+    "title": "졸업요건 이수",
+    "when": null,
+    "when_text": "졸업 학기",
+    "text": "7학기 이상, 평점 4.30 이상과 졸업요건을 채워요.",
+    "klas": "",
+    "url": "",
+    "question": "grad-early-eligibility",
+    "guide": ""
+   }
+  ],
+  "warn": [
+   "신청하고 학위를 못 받으면 남은 학기를 정규 등록해야 해요.",
+   "신청 마감은 수업일수 1/4선보다 빠를 수 있어요. 공지의 신청 기간을 확인하세요."
+  ],
+  "cases": [
+   {
+    "if": "평점이 몇 이상이에요?",
+    "then": "총 평점 4.30 이상이고, 7학기(건축 9학기) 이상 이수해야 해요.",
+    "question": "grad-early-eligibility"
+   },
+   {
+    "if": "누구는 안 돼요?",
+    "then": "국제기관 교환학생을 다녀온 학생, 학사경고자, 징계자, 편입학자, 재입학자는 신청할 수 없어요.",
+    "question": "grad-early-eligibility"
+   },
+   {
+    "if": "건축학과예요",
+    "then": "9학기 이상 이수해야 하고, 신청에 필요한 학점은 8학기 말 기준으로 따로 정해져 있어요.",
+    "question": "grad-early-eligibility"
+   },
+   {
+    "if": "신청을 취소할래요",
+    "then": "공지의 취소 기한까지 지도교수, 학과장, 학장을 거쳐 취소신청서를 제출해요. 기한은 기말고사보다 빠를 수 있어요.",
+    "question": "grad-early-application"
+   }
+  ],
+  "questions": [
+   "grad-honors"
+  ],
+  "office": "grad-early-application",
+  "lead": "",
+  "notices": "조기졸업",
+  "rest": false
+ },
+ {
+  "theme": "earn",
+  "id": "work",
+  "tab": "국가근로",
+  "mascot": "money-3",
+  "hero": {
+   "label": "국가근로 신청",
+   "when": {
+    "notice": "국가근로장학금",
+    "deadline": "신청",
+    "unless": "희망\\s*근로\\s*(?:기관|지(?!역))|선발\\s*확정|사전\\s*교육"
+   },
+   "text": "1차에만 받아요",
+   "sub": "한국장학재단에서 신청해요"
+  },
+  "action": {
+   "label": "신청하러 가기",
+   "url": "https://www.kosaf.go.kr"
+  },
+  "figure": {
+   "kind": "table",
+   "title": "시급(조정 예정)",
+   "rows": [
+    [
+     "교내 근로",
+     "",
+     "10,320원"
+    ],
+    [
+     "교외 근로",
+     "",
+     "12,790원"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "title": "장학금 신청",
+    "when": {
+     "notice": "국가근로장학금",
+     "deadline": "신청",
+     "unless": "희망\\s*근로\\s*(?:기관|지(?!역))|선발\\s*확정|사전\\s*교육"
+    },
+    "when_text": "",
+    "text": "한국장학재단 홈페이지나 앱에서 국가근로를 신청해요.",
+    "klas": "",
+    "url": "",
+    "question": "scholar-work-study",
+    "guide": "",
+    "todo": true
+   },
+   {
+    "title": "서류제출 및 가구원 동의",
+    "when": {
+     "notice": "국가근로장학금",
+     "deadline": "서류 제출",
+     "unless": "희망\\s*근로\\s*(?:기관|지(?!역))|선발\\s*확정|사전\\s*교육"
+    },
+    "when_text": "",
+    "text": "부모님 두 분 모두 한국장학재단에서 정보 제공에 동의해야 해요. 서류도 같은 기간에 내요.",
+    "klas": "",
+    "url": "",
+    "question": "scholar-work-study",
+    "guide": "",
+    "todo": true
+   },
+   {
+    "title": "근로지 신청",
+    "when": {
+     "notice": "국가근로.*희망\\s*근로\\s*(?:기관|지(?!역))",
+     "deadline": "신청"
+    },
+    "when_text": "공고 예정",
+    "text": "한국장학재단 홈페이지의 장학금 → 국가근로장학금 → 근로장학관리 → 희망근로지 신청에서 희망 근로지를 선택해요.",
+    "klas": "",
+    "url": "",
+    "question": "scholar-work-study",
+    "guide": "",
+    "todo": true,
+    "told_by": {
+     "notice": "국가근로.*희망\\s*근로\\s*(?:기관|지(?!역))"
+    },
+    "told_name": "근로지 공고"
+   },
+   {
+    "title": "선발 결과 확인",
+    "when": null,
+    "when_text": "발표 예정",
+    "text": "학생복지팀이 장학생 선발 확정 공지를 올려요.",
+    "klas": "",
+    "url": "",
+    "question": "scholar-work-study",
+    "guide": "",
+    "todo": true,
+    "told_by": {
+     "notice": "국가근로장학.*선발\\s*확정"
+    },
+    "told_name": "선발 결과"
+   },
+   {
+    "title": "근로와 장학금 지급",
+    "when": null,
+    "when_text": "일한 다음 달",
+    "text": "일한 시간만큼 다음 달 셋째 주 금요일까지 들어와요.",
+    "klas": "",
+    "url": "",
+    "question": "scholar-work-study",
+    "guide": ""
+   }
+  ],
+  "warn": [
+   "광운대는 2차 신청을 받지 않아요.",
+   "장학금 신청만으로 끝이 아니에요. 희망근로지를 따로 신청해요."
+  ],
+  "cases": [
+   {
+    "if": "저도 될까요?",
+    "then": "'라' 구간(기존 9구간) 이하, 직전학기 70점(C0) 이상인 정규학기 재학생 중 대학 기준으로 선발해요.",
+    "question": "scholar-work-study"
+   },
+   {
+    "if": "다른 장학금을 받아요",
+    "then": "근로장학금은 다른 장학금과 중복해서 받을 수 있어요.",
+    "question": "scholar-work-study"
+   },
+   {
+    "if": "교내 알바를 하고 있어요",
+    "then": "국가근로, 교비근로(교내 아르바이트), 대학생 청소년 교육지원사업은 중복 참여할 수 없어요.",
+    "question": "scholar-work-study"
+   },
+   {
+    "if": "몇 시간까지 해요?",
+    "then": "이전 학기에는 하루 8시간, 학기 중 월 80시간, 방학 중 주 40시간, 학기당 640시간까지였어요.",
+    "question": "scholar-work-study"
+   },
+   {
+    "if": "방학에 몰아서 할래요",
+    "then": "광운대는 방학 집중근로 프로그램을 운영하지 않아요.",
+    "question": "scholar-work-study"
+   }
+  ],
+  "questions": [],
+  "office": "scholar-work-study",
+  "lead": "",
+  "notices": "국가근로|근로장학|근로기관",
+  "rest": false,
+  "task": "국가근로장학금"
+ },
+ {
+  "theme": "earn",
+  "id": "intern",
+  "tab": "현장실습, 인턴",
+  "mascot": "career-1",
+  "hero": {
+   "label": "현장실습",
+   "when": null,
+   "text": "온라인으로 지원",
+   "sub": "학교 홈페이지 계정을 써요"
+  },
+  "action": null,
+  "figure": {
+   "kind": "table",
+   "title": "인정 학점",
+   "rows": [
+    [
+     "장기",
+     "4개월 및 80일 이상",
+     "15학점"
+    ],
+    [
+     "단기",
+     "1개월 또는 20일",
+     "3학점"
+    ],
+    [
+     "단기",
+     "2개월 또는 40일",
+     "6학점"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "title": "기관에 지원",
+    "when": null,
+    "when_text": "",
+    "text": "현장실습온라인시스템에서 실습기관에 지원해요.",
+    "klas": "",
+    "url": "https://internship.kw.ac.kr/index.do",
+    "question": "career-internship-apply-contact",
+    "guide": ""
+   },
+   {
+    "title": "사전승인 등록",
+    "when": null,
+    "when_text": "최종 선발된 뒤",
+    "text": "뽑히면 학과(부)장이나 지도교수의 승인 서류를 올려요.",
+    "klas": "",
+    "url": "",
+    "question": "career-internship-apply-contact",
+    "guide": ""
+   },
+   {
+    "title": "수강신청",
+    "when": null,
+    "when_text": "승인 서류를 올린 뒤",
+    "text": "현장실습 교과목을 수강신청해요.",
+    "klas": "",
+    "url": "",
+    "question": "career-internship-apply-contact",
+    "guide": ""
+   },
+   {
+    "title": "최종보고서 제출",
+    "when": null,
+    "when_text": "실습이 끝난 뒤",
+    "text": "최종보고서를 안 내면 학점이 인정되지 않아요.",
+    "klas": "",
+    "url": "",
+    "question": "class-field-practice-credit",
+    "guide": ""
+   }
+  ],
+  "warn": [
+   "교내 수업을 병행하면 현장실습 학점이 인정되지 않아요.",
+   "5분의 1 이상 결석, 중도 해지, 평가 60점 미만, 서류 미제출은 학점이 안 나와요."
+  ],
+  "cases": [
+   {
+    "if": "돈을 받나요?",
+    "then": "표준 현장실습은 지원비를 꼭 줘야 해요. 최저임금에 실습시간과 직무수행 비율을 곱한 금액 이상이에요.",
+    "question": "career-internship-pay-hours"
+   },
+   {
+    "if": "몇 학기부터 돼요?",
+    "then": "장기는 등록을 완료한 5학기 이상, 단기는 3학기 이상 재학생이에요.",
+    "question": "career-internship-apply-contact"
+   },
+   {
+    "if": "복수전공으로 돼요?",
+    "then": "1회에 한해 최대 6학점까지 복수전공선택이나 부전공선택으로 인정받을 수 있어요.",
+    "question": "career-internship-credit-rules"
+   },
+   {
+    "if": "하루에 몇 시간 해요?",
+    "then": "휴게시간을 빼고 1일 8시간, 주 40시간이 기준이에요.",
+    "question": "career-internship-pay-hours"
+   }
+  ],
+  "questions": [],
+  "office": "career-internship-apply-contact",
+  "lead": "",
+  "notices": "현장실습|인턴|IPP",
+  "rest": false
+ },
+ {
+  "theme": "earn",
+  "id": "job",
+  "tab": "취업지원",
+  "mascot": "career-2",
+  "hero": {
+   "label": "취업지원",
+   "when": null,
+   "text": "상담부터 예약해요",
+   "sub": "졸업생도 받을 수 있어요"
+  },
+  "action": null,
+  "figure": {
+   "kind": "table",
+   "title": "국민취업지원",
+   "rows": [
+    [
+     "Ⅰ유형 수당",
+     "월 60만, 6개월",
+     "최대 360만 원"
+    ],
+    [
+     "Ⅱ유형 참여",
+     "최대",
+     "15만~25만 원"
+    ],
+    [
+     "Ⅱ유형 장려",
+     "최대",
+     "10만 원"
+    ],
+    [
+     "취업성공",
+     "일부 대상",
+     "최대 150만 원"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "title": "상담 예약",
+    "when": null,
+    "when_text": "",
+    "text": "홈페이지에서 컨설턴트를 선택하고 일시를 예약해요.",
+    "klas": "",
+    "url": "https://job.kw.ac.kr/jobprogram/counsel.php",
+    "question": "career-counsel-booking",
+    "guide": ""
+   },
+   {
+    "title": "채용공고 확인",
+    "when": null,
+    "when_text": "",
+    "text": "인스타그램 @kwu_career와 홈페이지 채용정보에서 확인해요.",
+    "klas": "",
+    "url": "https://www.instagram.com/kwu_career",
+    "question": "career-job-postings-instagram",
+    "guide": ""
+   },
+   {
+    "title": "프로그램 신청",
+    "when": null,
+    "when_text": "진행 2주 전 공지 예정",
+    "text": "이력서 클리닉, 면접캠프 공지를 보고 신청해요.",
+    "klas": "",
+    "url": "",
+    "question": "career-program-schedule",
+    "guide": ""
+   },
+   {
+    "title": "역량검사",
+    "when": null,
+    "when_text": "",
+    "text": "JOBDA에 가입하고 제휴대학 인증을 해요.",
+    "klas": "",
+    "url": "https://jobda.im",
+    "question": "career-online-platforms",
+    "guide": ""
+   }
+  ],
+  "warn": [
+   "취업상담 신청은 하루 1회까지예요."
+  ],
+  "cases": [
+   {
+    "if": "졸업했어요",
+    "then": "졸업자도 상담받을 수 있고, 졸업자 담당 컨설턴트를 선택할 수 있어요.",
+    "question": "career-counsel-graduates"
+   },
+   {
+    "if": "이력서 첨삭받고 싶어요",
+    "then": "온라인 이력서 클리닉이 3~4월, 9~10월에 열려요. 1인당 총 5회까지예요.",
+    "question": "career-program-schedule"
+   },
+   {
+    "if": "구직 지원금이 있어요?",
+    "then": "국민취업지원제도를 커리어라운지(B106호)에서 신청해요. 나이, 소득, 재산 등 조건은 유형마다 달라요.",
+    "question": "career-national-employment-support"
+   },
+   {
+    "if": "취업박람회는 언제예요?",
+    "then": "지난번에는 11월에 80주년 기념관에서 진행했어요. 다음 일정은 경력개발팀 공지에 안내돼요.",
+    "question": "career-job-fair"
+   },
+   {
+    "if": "진로 수업도 있어요?",
+    "then": "'진로탐색 및 설계'(1학점)와 '경력개발과 취업전략'(2학점)이 있어요.",
+    "question": "career-courses"
+   }
+  ],
+  "questions": [],
+  "office": "career-counsel-booking",
+  "lead": "",
+  "notices": "",
+  "rest": true
+ },
+ {
+  "theme": "exchange",
+  "id": "abroad",
+  "tab": "교환학생",
+  "mascot": "exchange",
+  "hero": {
+   "label": "교환학생 지원",
+   "when": null,
+   "text": "선발공고부터 봐요",
+   "sub": "대학마다 일정이 달라요"
+  },
+  "action": null,
+  "figure": {
+   "kind": "facts",
+   "title": "지원 자격",
+   "rows": [
+    {
+     "icon": "clock",
+     "text": "1년(2개 학기) 이상"
+    },
+    {
+     "icon": "books",
+     "text": "35학점 이상 이수"
+    },
+    {
+     "icon": "chart-line-up",
+     "text": "평점평균 3.0 이상"
+    }
+   ]
+  },
+  "steps": [
+   {
+    "title": "공고 확인",
+    "when": null,
+    "when_text": "",
+    "text": "Outbound에서 대학별 파견조건과 선발공고를 확인해요.",
+    "klas": "",
+    "url": "",
+    "question": "exchange-outbound-eligibility",
+    "guide": ""
+   },
+   {
+    "title": "서류 제출",
+    "when": null,
+    "when_text": "선발공고의 기간에",
+    "text": "학부(과)장과 학장 추천을 받아 화도관 103호에 제출해요.",
+    "klas": "",
+    "url": "",
+    "question": "exchange-outbound-selection",
+    "guide": ""
+   },
+   {
+    "title": "합격 후 준비",
+    "when": null,
+    "when_text": "합격한 뒤",
+    "text": "추가서류, 입학허가서, 비자, 항공권, 보험을 챙겨요.",
+    "klas": "",
+    "url": "",
+    "question": "exchange-outbound-after-selection",
+    "guide": ""
+   },
+   {
+    "title": "출국 신고",
+    "when": null,
+    "when_text": "출국 전 15일 이내",
+    "text": "이수계획서 승인을 받고 출국신고서를 내요.",
+    "klas": "",
+    "url": "",
+    "question": "exchange-outbound-departure-return",
+    "guide": ""
+   },
+   {
+    "title": "귀국 신고",
+    "when": null,
+    "when_text": "신고는 귀국 후 7일 안에",
+    "text": "귀국신고서를 내고 상대교 성적표 원본을 보내요.",
+    "klas": "",
+    "url": "",
+    "question": "exchange-outbound-credit",
+    "guide": ""
+   }
+  ],
+  "warn": [
+   "졸업예정학기에 다녀오면 본교에서 한 학기 이상 더 다녀야 학위를 받아요.",
+   "전공선택과 일반선택만 인정돼서 교양과 전공필수는 본교에서 이수해요."
+  ],
+  "cases": [
+   {
+    "if": "어학점수가 없어요",
+    "then": "중국은 없어도 지원할 수 있어요. 미국, 유럽, 일본, 아시아권은 점수가 있어야 해요.",
+    "question": "exchange-outbound-language-score"
+   },
+   {
+    "if": "학점은 얼마나 돼요?",
+    "then": "1년에 최대 35학점, 한 학기 최대 19학점까지 인정돼요. 예전 학번은 한 학기 21학점까지예요.",
+    "question": "exchange-outbound-credit"
+   },
+   {
+    "if": "등록금은 어디에 내요?",
+    "then": "미국과 SAF는 상대교에 내고 영수증을 글로벌전략팀에 내요. 유럽, 아시아, 일본, 중국은 2월과 8월 납부기간에 본교에 내요. 네브라스카대(커니)는 본교에 내고 Fees가 따로예요.",
+    "question": "exchange-outbound-tuition"
+   },
+   {
+    "if": "장학금도 돼요?",
+    "then": "교환 성적으로 교내장학금은 못 받지만 교환학생 대상 교외장학금은 신청할 수 있어요.",
+    "question": "exchange-outbound-scholarship"
+   },
+   {
+    "if": "졸업이 늦어지나요?",
+    "then": "교환 기간은 재학으로 인정돼요. 다만 졸업예정학기에 가면 한 학기 이상 더 다녀야 해요.",
+    "question": "exchange-outbound-graduation"
+   }
+  ],
+  "questions": [
+   "exchange-partner-list",
+   "exchange-outbound-withdraw",
+   "exchange-outbound-period-change",
+   "exchange-outbound-life-report",
+   "exchange-outbound-grade-appeal",
+   "exchange-short-term-program"
+  ],
+  "office": "exchange-outbound-eligibility",
+  "lead": "",
+  "notices": "",
+  "rest": false
+ },
+ {
+  "theme": "exchange",
+  "id": "domestic",
+  "tab": "국내 학점교류",
+  "mascot": "global-3",
+  "hero": {
+   "label": "학점교류",
+   "when": null,
+   "text": "KLAS에서 신청해요",
+   "sub": "2학년부터 할 수 있어요"
+  },
+  "action": null,
+  "figure": {
+   "kind": "facts",
+   "title": "학점 한도",
+   "rows": [
+    {
+     "icon": "books",
+     "text": "학기당 6학점까지"
+    },
+    {
+     "icon": "percent",
+     "text": "모두 합쳐 졸업학점 1/5"
+    },
+    {
+     "icon": "calendar-blank",
+     "text": "본교 최대학점에 포함"
+    }
+   ]
+  },
+  "steps": [
+   {
+    "title": "협약대학, 기간 확인",
+    "when": null,
+    "when_text": "교류대학마다 달라요",
+    "text": "공지에서 교류대학과 신청 기간을 확인해요.",
+    "klas": "",
+    "url": "",
+    "question": "exchange-credit-transfer-apply",
+    "guide": ""
+   },
+   {
+    "title": "KLAS 신청",
+    "when": null,
+    "when_text": "",
+    "text": "대학생활 → 교류학점신청에서 신청해요.",
+    "klas": "exchange",
+    "url": "",
+    "question": "exchange-credit-transfer-apply",
+    "guide": ""
+   },
+   {
+    "title": "허가 및 등록",
+    "when": null,
+    "when_text": "선발된 뒤",
+    "text": "학기 중은 본교에, 계절학기는 교류대학에 등록해요.",
+    "klas": "",
+    "url": "",
+    "question": "exchange-credit-transfer-apply",
+    "guide": ""
+   },
+   {
+    "title": "성적 확인",
+    "when": null,
+    "when_text": "",
+    "text": "KLAS 수강/성적 조회에서 확인해요.",
+    "klas": "grades",
+    "url": "",
+    "question": "exchange-credit-transfer-grade",
+    "guide": ""
+   }
+  ],
+  "warn": [
+   "전공필수 과목과 재수강은 학점교류로 할 수 없어요."
+  ],
+  "cases": [
+   {
+    "if": "평점에 들어가요?",
+    "then": "평량평균에는 안 들어가요. 다만 정규학기 서울권역 e-러닝 성적은 그 학기 평점에 들어가요.",
+    "question": "exchange-credit-transfer-grade"
+   },
+   {
+    "if": "방학에 듣고 싶어요",
+    "then": "협약대학 계절학기를 들을 수 있어요. 본교 계절과목과 합쳐 6학점 이내예요.",
+    "question": "exchange-credit-transfer-summer"
+   },
+   {
+    "if": "휴학 중이에요",
+    "then": "휴학생과 졸업예정자는 신청할 수 없어요.",
+    "question": "exchange-credit-transfer-eligibility"
+   },
+   {
+    "if": "수강 한도와 따로예요?",
+    "then": "아니요, 교류학점은 본교 수강신청 최대학점 안에 들어가요.",
+    "question": "exchange-credit-transfer-limit"
+   }
+  ],
+  "questions": [],
+  "office": "exchange-credit-transfer-limit",
+  "lead": "",
+  "notices": "",
+  "rest": false
+ }
+]

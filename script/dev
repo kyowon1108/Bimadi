@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+# 개발 서버를 띄운다. 코드가 바뀌면 다시 읽는다.
+set -euo pipefail
+cd "$(dirname "$0")/.."
+export PATH="$HOME/.local/bin:$PATH"
+export PORT="${PORT:-3000}"
+export DATA_DIR="${DATA_DIR:-./data}"
+if [ ! -f frontend/out/index.html ]; then
+  npm --prefix frontend run build
+fi
+exec uv run --no-sync python -m app --reload

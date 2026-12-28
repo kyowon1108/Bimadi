@@ -1,0 +1,75 @@
+#!/usr/bin/env bash
+# 형식 검사, 정적 검사, 타입 검사, 시험, 화면 글자 시험을 모두 돌린다. 배포 전 관문이다.
+# 서로 기다릴 까닭이 없어 함께 돌린다. 끝나는 대로 걸린 시간을 적고, 떨어진 까닭은 맨 끝에 모은다.
+set -euo pipefail
+cd "$(dirname "$0")/.."
+export PATH="$HOME/.local/bin:$PATH"
+logs=$(mktemp -d)
+trap 'rm -rf "$logs"' EXIT
+
+style() {
+  uv run --no-sync --offline ruff format --check . &&
+    uv run --no-sync --offline ruff check --output-format concise .
+}
+types() {
+  npm --prefix frontend run typecheck
+}
+tests() {
+  COLUMNS=200 script/test
+}
+# 화면이 만드는 글자(남은 날, 마감, 금액). 의존성 없이 Node의 시험 도구로 돈다
+screens() {
+  npm --prefix frontend test
+}
+
+# 학생이 몰리는 날에는 배포하지 않는다. 다른 날 손으로 돌릴 때는 보지 않는다
+busy() {
+  uv run --no-sync --offline python -m app.seed.upkeep
+}
+
+# 켜진 뒤로 흐른 시간(1/100초). 시각은 컴퓨터가 맞추느라 뒤로 가기도 한다
+now() {
+  local up
+  read -r up _ </proc/uptime
+  echo "${up/./}"
+}
+say() { # 이름 시작한_때 덧붙일_말
+  local took=$(($(now) - $2))
+  printf '%-8s %3d.%d초  %s\n' "$1" $((took / 100)) $((took % 100 / 10)) "$3"
+}
+step() {
+  local began
+  began=$(now)
+  if "$1" >"$logs/$1" 2>&1; then
+    touch "$logs/$1.passed"
+    say "$1" "$began" "$(grep -oE '^(=* ?[0-9]+ passed.*|ℹ pass [0-9]+)' "$logs/$1" | tr -d '=' || true)"
+  else
+    say "$1" "$began" 실패
+  fi
+}
+
+began=$(now)
+steps=(style types tests screens)
+if [ "${HOMELAB_ENV:-}" = check ]; then steps+=(busy); fi
+for name in "${steps[@]}"; do
+  step "$name" &
+done
+wait
+say all "$began" ""
+
+failed=()
+for name in "${steps[@]}"; do
+  [ -e "$logs/$name.passed" ] || failed+=("$name")
+done
+[ ${#failed[@]} -gt 0 ] || exit 0
+
+for name in "${failed[@]}"; do
+  printf '\n== %s의 출력\n' "$name"
+  cat "$logs/$name"
+done
+why='^(FAILED|ERROR) |error TS|^Would reformat|^[^ ]+:[0-9]+:[0-9]+: |^✖ [^f]'
+for name in "${failed[@]}"; do
+  printf '\n== 실패: %s\n' "$name"
+  { grep -E "$why" "$logs/$name" || tail -n 15 "$logs/$name"; } | sort -u | head -n 30
+done
+exit 1

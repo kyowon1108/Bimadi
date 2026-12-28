@@ -1,0 +1,35 @@
+/*
+ * 홈의 크기. 1280px부터는 화면 한 장에 다 보이게 포스터를 남는 높이에 맞춘다.
+ * 할 일 한 줄(148px)이 있으면 그만큼 줄인다. 받는 중에는 찜이 있던 기기(html[data-saved])만 자리를 비운다.
+ */
+.home-todo-slot {
+  display: none;
+}
+html[data-saved] .home-todo-slot {
+  display: block;
+}
+
+@media (min-width: 1280px) {
+  .home-fit {
+    --tile: clamp(140px, calc((100dvh - 712px) * 0.75), 200px);
+  }
+  .home-fit[data-todo="yes"],
+  html[data-saved] .home-fit[data-todo="maybe"] {
+    --tile: clamp(140px, calc((100dvh - 860px) * 0.75), 200px);
+  }
+}
+@media (min-width: 1280px) and (min-height: 900px) and (max-height: 1049px) {
+  .home-fit[data-todo="yes"],
+  html[data-saved] .home-fit[data-todo="maybe"] {
+    --tile: clamp(120px, calc((100dvh - 724px) * 0.75), 200px);
+  }
+}
+@media (min-width: 1280px) and (max-height: 899px) {
+  .home-fit {
+    --tile: clamp(118px, calc((100dvh - 632px) * 0.75), 200px);
+  }
+  .home-fit[data-todo="yes"],
+  html[data-saved] .home-fit[data-todo="maybe"] {
+    --tile: clamp(88px, calc((100dvh - 648px) * 0.75), 200px);
+  }
+}

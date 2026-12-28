@@ -1,0 +1,678 @@
+[
+ {
+  "query": "국장",
+  "expected": [
+   "scholar-national-timing",
+   "scholar-national-type1-income",
+   "scholar-national-result-check",
+   "scholar-national-payment-method"
+  ],
+  "notices": [
+   "national"
+  ],
+  "situations": [
+   "tuition/national"
+  ]
+ },
+ {
+  "query": "장학금 언제 들어와",
+  "expected": [
+   "scholar-national-result-check",
+   "scholar-national-payment-method"
+  ],
+  "notices": [
+   "payment"
+  ],
+  "situations": []
+ },
+ {
+  "query": "졸업요건",
+  "expected": [
+   "grad-requirements-overview",
+   "grad-total-credits",
+   "grad-major-credits"
+  ],
+  "notices": [
+   "graduate"
+  ],
+  "situations": [
+   "grad/finish"
+  ]
+ },
+ {
+  "query": "휴학 연장",
+  "expected": [
+   "status-leave-limit",
+   "status-no-return-expulsion"
+  ],
+  "notices": [
+   "leave"
+  ],
+  "situations": [
+   "leave/leave"
+  ]
+ },
+ {
+  "query": "휴학 어떻게 신청해",
+  "expected": [
+   "status-leave-how-to-apply"
+  ]
+ },
+ {
+  "query": "등록금 분납",
+  "expected": [
+   "tuition-installment",
+   "scholar-installment"
+  ],
+  "notices": [
+   "installment"
+  ],
+  "situations": [
+   "tuition/pay"
+  ]
+ },
+ {
+  "query": "알바",
+  "expected": [
+   "scholar-work-study"
+  ],
+  "notices": [
+   "work"
+  ],
+  "situations": [
+   "earn/work"
+  ]
+ },
+ {
+  "query": "학고",
+  "expected": [
+   "grade-academic-warning-dismissal",
+   "grade-academic-warning-registration",
+   "scholar-probation"
+  ],
+  "notices": [],
+  "forbid_notices": [
+   "intern"
+  ],
+  "situations": []
+ },
+ {
+  "query": "돈 주는 거",
+  "expected": [
+   "scholar-types-list",
+   "scholar-work-study",
+   "career-internship-pay-hours"
+  ],
+  "notices": [
+   "national",
+   "merit",
+   "work",
+   "payment",
+   "housing"
+  ],
+  "situations": [
+   "tuition/national",
+   "tuition/campus",
+   "tuition/outside",
+   "earn/work"
+  ]
+ },
+ {
+  "query": "기숙사 통금 몇 시야",
+  "expected": [
+   "dorm-rules-life"
+  ]
+ },
+ {
+  "query": "복전 언제부터 신청해",
+  "expected": [
+   "multi-apply-eligibility",
+   "multi-apply-period"
+  ],
+  "notices": [
+   "double"
+  ],
+  "situations": [
+   "major/double"
+  ]
+ },
+ {
+  "query": "수강포기 언제까지야",
+  "expected": [
+   "grade-course-drop"
+  ],
+  "notices": [
+   "sugang"
+  ],
+  "situations": [
+   "enroll/change"
+  ]
+ },
+ {
+  "query": "재수강 성적 최대 뭐까지 나와",
+  "expected": [
+   "grade-retake-grade-cap"
+  ]
+ },
+ {
+  "query": "재수강 몇 번까지 돼",
+  "expected": [
+   "grade-retake-limit",
+   "enroll-retake"
+  ]
+ },
+ {
+  "query": "계절학기 학점당 얼마야",
+  "expected": [
+   "season-fee"
+  ]
+ },
+ {
+  "query": "군휴학 신청 어떻게 해",
+  "expected": [
+   "status-military-leave"
+  ],
+  "notices": [
+   "military"
+  ],
+  "situations": [
+   "leave/army"
+  ]
+ },
+ {
+  "query": "전역하고 복학할 때 서류 뭐 내",
+  "expected": [
+   "status-return-after-military"
+  ]
+ },
+ {
+  "query": "전과 조건 어떻게 돼",
+  "expected": [
+   "transfer-eligibility"
+  ],
+  "notices": [
+   "transfer"
+  ],
+  "situations": [
+   "major/transfer"
+  ]
+ },
+ {
+  "query": "졸업유예 하면 등록금 내야 돼",
+  "expected": [
+   "grad-deferral-tuition"
+  ]
+ },
+ {
+  "query": "졸논 다른 걸로 대체 돼",
+  "expected": [
+   "grad-thesis-substitute"
+  ]
+ },
+ {
+  "query": "긱사 한 학기 얼마야",
+  "expected": [
+   "dorm-fee-payment"
+  ]
+ },
+ {
+  "query": "자취 월세 지원 있어",
+  "expected": [
+   "dorm-housing-scholarship"
+  ],
+  "notices": [
+   "housing"
+  ],
+  "situations": []
+ },
+ {
+  "query": "도서관 책 몇 권까지 빌려",
+  "expected": [
+   "library-loan-limit"
+  ]
+ },
+ {
+  "query": "열람실 24시간 열어",
+  "expected": [
+   "library-reading-room-hours"
+  ]
+ },
+ {
+  "query": "천원의 아침밥 언제 해",
+  "expected": [
+   "campus-thousand-won-breakfast"
+  ],
+  "notices": [
+   "breakfast"
+  ],
+  "situations": []
+ },
+ {
+  "query": "학교 와이파이 비번 뭐야",
+  "expected": [
+   "campus-wifi-access"
+  ]
+ },
+ {
+  "query": "셔틀 어디서 타",
+  "expected": [
+   "shuttle-stop-location"
+  ]
+ },
+ {
+  "query": "결석 몇 번 하면 F야",
+  "expected": [
+   "class-absence-f"
+  ]
+ },
+ {
+  "query": "예비군 가면 출석 인정 돼",
+  "expected": [
+   "class-reserve-training"
+  ]
+ },
+ {
+  "query": "재학증명서 인터넷으로 뗄 수 있어",
+  "expected": [
+   "cert-internet-issue"
+  ]
+ },
+ {
+  "query": "학교 수영장 언제 열어",
+  "expected": []
+ },
+ {
+  "query": "사물함 신청 언제 해",
+  "expected": []
+ },
+ {
+  "query": "기숙사 세탁기 유료야",
+  "expected": []
+ },
+ {
+  "query": "학식 배달 돼",
+  "expected": []
+ },
+ {
+  "query": "썸머",
+  "expected": [
+   "season-max-credits",
+   "season-fee",
+   "season-eligibility-registration"
+  ]
+ },
+ {
+  "query": "윈터",
+  "expected": [
+   "season-max-credits",
+   "season-fee"
+  ],
+  "notices": [
+   "winter"
+  ],
+  "situations": []
+ },
+ {
+  "query": "썸머 수강료",
+  "expected": [
+   "season-fee"
+  ]
+ },
+ {
+  "query": "윈터 학점",
+  "expected": [
+   "season-max-credits",
+   "season-other-univ-credit"
+  ]
+ },
+ {
+  "query": "재수강 방법",
+  "expected": [
+   "enroll-retake",
+   "grade-retake-eligibility"
+  ]
+ },
+ {
+  "query": "학사경고 조건",
+  "expected": [
+   "grade-academic-warning-dismissal"
+  ]
+ },
+ {
+  "query": "계절학기 비용",
+  "expected": [
+   "season-fee"
+  ]
+ },
+ {
+  "query": "성적 발표",
+  "expected": [
+   "grade-transcript-issue"
+  ]
+ },
+ {
+  "query": "드랍 기준",
+  "expected": [
+   "grade-course-drop"
+  ],
+  "notices": [
+   "sugang"
+  ],
+  "situations": [
+   "enroll/change"
+  ]
+ },
+ {
+  "query": "수꾸",
+  "expected": [
+   "enroll-wishlist"
+  ],
+  "notices": [
+   "sugang"
+  ],
+  "situations": []
+ },
+ {
+  "query": "국장 소득분위",
+  "expected": [
+   "scholar-national-type1-income"
+  ],
+  "notices": [
+   "national"
+  ],
+  "situations": [
+   "tuition/national"
+  ]
+ },
+ {
+  "query": "막학기 최소학점",
+  "expected": [
+   "enroll-final-semester-min"
+  ]
+ },
+ {
+  "query": "셔틀버스 시간표",
+  "expected": [
+   "shuttle-route-schedule"
+  ],
+  "notices": [
+   "shuttle"
+  ],
+  "situations": []
+ },
+ {
+  "query": "전과 방법",
+  "expected": [
+   "transfer-procedure-timing",
+   "transfer-eligibility"
+  ]
+ },
+ {
+  "query": "성적 언제 나와",
+  "expected": [
+   "grade-transcript-issue"
+  ]
+ },
+ {
+  "query": "복학 기간",
+  "expected": [
+   "status-return-apply"
+  ],
+  "notices": [
+   "return"
+  ],
+  "situations": [
+   "leave/return"
+  ]
+ },
+ {
+  "query": "자퇴 방법",
+  "expected": [
+   "status-withdrawal-procedure"
+  ]
+ },
+ {
+  "query": "기숙사 비용",
+  "expected": [
+   "dorm-fee-payment"
+  ],
+  "notices": [
+   "dorm"
+  ],
+  "situations": []
+ },
+ {
+  "query": "증명서 발급 비용",
+  "expected": [
+   "cert-fee"
+  ]
+ },
+ {
+  "query": "성적장학금 조건",
+  "expected": [
+   "scholar-merit-criteria"
+  ],
+  "notices": [
+   "merit"
+  ],
+  "situations": [
+   "tuition/campus"
+  ]
+ },
+ {
+  "query": "교환학생 조건",
+  "expected": [
+   "exchange-outbound-eligibility"
+  ],
+  "notices": [
+   "exchange"
+  ],
+  "situations": [
+   "exchange/abroad"
+  ]
+ },
+ {
+  "query": "조졸 조건",
+  "expected": [
+   "grad-early-eligibility"
+  ],
+  "notices": [
+   "early-grad"
+  ],
+  "situations": [
+   "grad/early"
+  ]
+ },
+ {
+  "query": "졸유 신청 기간",
+  "expected": [
+   "grad-deferral-eligibility"
+  ],
+  "notices": [
+   "early-grad"
+  ],
+  "situations": [
+   "grad/delay"
+  ]
+ },
+ {
+  "query": "학포 기준",
+  "expected": [
+   "grade-credit-withdrawal",
+   "grade-withdrawal-restrictions"
+  ]
+ },
+ {
+  "query": "공결 방법",
+  "expected": [
+   "class-official-absence",
+   "class-absence-claim-procedure"
+  ]
+ },
+ {
+  "query": "학자금대출 방법",
+  "expected": [
+   "tuition-student-loan"
+  ],
+  "notices": [
+   "loan"
+  ],
+  "situations": [
+   "tuition/pay"
+  ]
+ },
+ {
+  "query": "수강정정 기간",
+  "expected": [
+   "enroll-change-period"
+  ],
+  "notices": [
+   "sugang"
+  ],
+  "situations": [
+   "enroll/change"
+  ]
+ },
+ {
+  "query": "성적 이의신청 기간",
+  "expected": [
+   "grade-appeal"
+  ]
+ },
+ {
+  "query": "학생증 발급 방법",
+  "expected": [
+   "cert-student-id",
+   "cert-mobile-id"
+  ]
+ },
+ {
+  "query": "다전공 시뮬",
+  "expected": [
+   "multi-planner-daple"
+  ]
+ },
+ {
+  "query": "마전 몇 학점이야",
+  "expected": [
+   "multi-micro-credits"
+  ]
+ },
+ {
+  "query": "피에프 과목 평점 들어가",
+  "expected": [
+   "grade-pass-fail-gpa"
+  ]
+ },
+ {
+  "query": "초과학기 등록금 얼마야",
+  "expected": [
+   "tuition-excess-semester"
+  ]
+ },
+ {
+  "query": "도서관 연체료",
+  "expected": [
+   "library-overdue-fee"
+  ]
+ },
+ {
+  "query": "노트북 열람실 어디 있어",
+  "expected": [
+   "library-laptop-room"
+  ]
+ },
+ {
+  "query": "학식 가격",
+  "expected": [
+   "campus-cafeteria-menu-price-hours"
+  ]
+ },
+ {
+  "query": "동아리 가입 방법",
+  "expected": [
+   "club-join-how"
+  ]
+ },
+ {
+  "query": "기숙사 헬스장 가격",
+  "expected": []
+ },
+ {
+  "query": "교내 미용실 위치",
+  "expected": []
+ },
+ {
+  "query": "교내 세탁소 어디야",
+  "expected": []
+ },
+ {
+  "query": "재수강",
+  "expected": [
+   "grade-retake-grade-cap",
+   "grade-retake-limit",
+   "enroll-retake",
+   "grade-retake-eligibility"
+  ],
+  "notices": [],
+  "allow_passing": true,
+  "situations": [
+   "enroll/retake"
+  ]
+ },
+ {
+  "query": "B0 재수강",
+  "expected": [
+   "grade-retake-eligibility",
+   "grade-retake-limit",
+   "enroll-retake"
+  ],
+  "notices": [],
+  "allow_passing": true,
+  "situations": [
+   "enroll/retake"
+  ]
+ },
+ {
+  "query": "토익",
+  "expected": [
+   "etc-iie-english-toeic",
+   "grad-english-certification"
+  ],
+  "notices": [],
+  "tab_notices": [
+   "thesis-exempt"
+  ],
+  "situations": []
+ },
+ {
+  "query": "과 바꾸기",
+  "expected": [
+   "transfer-eligibility",
+   "transfer-procedure-timing"
+  ],
+  "notices": [
+   "transfer"
+  ],
+  "forbid_notices": [
+   "early-grad"
+  ],
+  "situations": [
+   "major/transfer"
+  ]
+ },
+ {
+  "query": "군대",
+  "expected": [
+   "military-elearning-credit",
+   "military-enlistment-deferral",
+   "status-military-leave"
+  ],
+  "notices": [
+   "military"
+  ],
+  "situations": [
+   "leave/army"
+  ]
+ }
+]

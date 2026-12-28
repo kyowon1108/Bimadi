@@ -1,0 +1,1811 @@
+[
+{
+"key": "675584077f4311fd2730",
+"mark": "4932b8d2b092b490",
+"days": 1,
+"rules": 1,
+"duties": 1,
+"pays": true,
+"answer": {
+"intent": "choose",
+"programs": [],
+"conditions": [
+{
+"quote": "2026학년도 2학년/3학년/4학년 대상",
+"source": "body",
+"role": "must",
+"text": "2·3·4학년",
+"program": "",
+"about": "grade",
+"values": [
+"2",
+"3",
+"4"
+],
+"when": "now"
+}
+],
+"details": [
+{
+"quote": "관련문의 | 교육혁신원 성과관리팀, 02-940-5594, [이메일]",
+"source": "body",
+"slot": "where",
+"text": "문의: 교육혁신원 성과관리팀 02-940-5594",
+"program": ""
+}
+],
+"duties": [
+{
+"quote": "진단 참가자 선착순 400명 격려품(5,000원 상당) 지급",
+"source": "body",
+"text": "격려품(5,000원 상당)은 진단 참가자 선착순 400명에게만 지급"
+}
+],
+"deadlines": [
+{
+"label": "진단 참여",
+"kind": "apply",
+"starts_at": "2026-09-21",
+"ends_at": "2026-12-31",
+"time_zone": "",
+"is_dept_priority": false,
+"source": "body",
+"evidence_quote": "2026.09.21(월) ~ 2026.12.31(목)"
+}
+],
+"glance": [
+{
+"quote": "바로가기 배너 또는 링크 클릭 https://itplusinfo.kw.ac.kr/kwMovePage.do?KMP=P1&KMPS=1183",
+"source": "body",
+"kind": "apply",
+"text": "온라인"
+}
+],
+"ended_quote": "",
+"benefit_text": "5,000원 상당 격려품",
+"apply_method": "배너 또는 링크 클릭 → 진단 참여",
+"apply_url": "https://itplusinfo.kw.ac.kr/kwMovePage.do?KMP=P1&KMPS=1183",
+"eligibility_summary": "광운대학교 2·3·4학년",
+"summary": "바로가기 링크로 핵심역량 진단에 참여하면 선착순 400명에게 5,000원 상당 격려품을 준다.",
+"topics": [
+"참빛핵심역량",
+"역량진단",
+"진로탐색",
+"교육혁신원",
+"격려품"
+],
+"purpose": "experience",
+"is_spam": false,
+"poster_number": 1,
+"left_out": []
+}
+},
+{
+"key": "0a147fa7dc284843a97a",
+"mark": "f6b3816275ed0e19",
+"days": 1,
+"rules": 1,
+"duties": 6,
+"pays": false,
+"answer": {
+"intent": "know",
+"programs": [],
+"conditions": [
+{
+"quote": "산학협력단 등 자체 사업단 소속 구성원은 사용 불가",
+"source": "body",
+"role": "exclude",
+"text": "산학협력단 등 자체 사업단 소속 구성원은 교내 허가 소프트웨어 사용 불가",
+"program": "",
+"about": "other",
+"values": [],
+"when": "now"
+}
+],
+"details": [],
+"duties": [
+{
+"quote": "※ 불법 소프트웨어의 무단 배포·복제 및 이미지 폰트의 무단 사용은 형사상 책임의 대상이 될 수 있으며, 적발 시 사용자 및 소속 부서(학과)에도 책임이 발생할 수 있으므로 각별히 주의하여 주시기 바랍니다.",
+"source": "body",
+"text": "무단 복제·배포 및 이미지·폰트 무단 사용 시 형사상 책임 및 사용자·소속 부서(학과) 책임 발생 가능"
+},
+{
+"quote": "•광운대학교 자산으로 등록된 컴퓨터에만 설치할 수 있으며, 개인 소유 컴퓨터에 임의로 설치할 경우 법적 책임이 개인에게 발생할 수 있습니다.",
+"source": "body",
+"text": "학교 허가 S/W는 학교 자산 등록 PC만 설치 가능, 개인 PC 임의 설치 시 개인 법적 책임 발생"
+},
+{
+"quote": "•개인에게 무료로 배포되는 프리웨어S/W(예: Zook, 팀뷰어, Zbrush, ad-aware, Nero, 타사 무료백신, 네스PDF, Unity, Oracle VM VirtualBox 등)라도 교내(행정부서, 연구실, 컴퓨터실습실, 그 외 교내공간)에서 사용을 원할 경우 라이선스 위반으로 간주되어 법적 책임이 개인에게 발생할 수 있으므로 반드시 개별 라이선스를 구매해야 함",
+"source": "body",
+"text": "무료 프리웨어 S/W도 교내 사용 시 위반 간주 및 개인 법적 책임 발생, 개별 라이선스 구매 필요"
+},
+{
+"quote": "어도비 ETLA, ACSP, 크랙 버전 모두 삭제",
+"source": "body",
+"text": "계약이 끝난 어도비 ETLA·ACSP 버전은 사용하면 불법, 크랙 버전과 함께 모두 삭제"
+},
+{
+"quote": "한글 HWP, Office에 있는 폰트라 하더라도 웹페이지 제작이나 PDF로 홈페이지 게재 등으로 사용시에는 반드시 별도 구입 필요",
+"source": "body",
+"text": "한글·Office에 든 폰트도 웹페이지 제작이나 PDF 홈페이지 게재에 쓰려면 별도 구입 필요"
+},
+{
+"quote": "•Adobe 제품은 정보통신처에서 실습목적으로 설치한 PC실습실 외의 실습실이나 기타목적으로 필요한 경우 개별적으로 라이선스를 구매해야 함",
+"source": "body",
+"text": "Adobe는 정보통신처가 설치한 PC실습실에서만 사용 가능, 다른 실습실이나 용도는 개별 라이선스 구매"
+}
+],
+"deadlines": [
+{
+"label": "Adobe 1년 임대 계약기간",
+"kind": "event",
+"starts_at": "2026-08-04",
+"ends_at": "2027-08-03",
+"time_zone": "",
+"is_dept_priority": false,
+"source": "body",
+"evidence_quote": "Adobe | Adobe 1년 임대 (계약기간: 2026. 8. 4.~2027. 8. 3.)"
+}
+],
+"glance": [],
+"ended_quote": "",
+"benefit_text": "",
+"apply_method": "",
+"apply_url": "",
+"eligibility_summary": "부서·학과 및 교내 자산 PC 이용자(자체 사업단 제외)",
+"summary": "교내 허가 소프트웨어와 별도 라이선스 구매 대상, 불법 복제·사용 시 법적 책임을 안내한다.",
+"topics": [
+"소프트웨어",
+"저작권",
+"라이선스",
+"폰트",
+"이미지",
+"보안",
+"정보통신처"
+],
+"purpose": "life",
+"is_spam": false,
+"poster_number": 0,
+"left_out": []
+}
+},
+{
+"key": "d0701741fe43461934a8",
+"mark": "a8e946bd79788cfe",
+"days": 0,
+"rules": 0,
+"duties": 3,
+"pays": false,
+"answer": {
+"intent": "know",
+"programs": [],
+"conditions": [],
+"details": [],
+"duties": [
+{
+"quote": "학교에서 공식적으로 승인하지 않은 외부 서비스에 KLAS 계정정보(ID/PW)를 입력하지 마시기 바랍니다.",
+"source": "body",
+"text": "공식 미승인 외부 서비스에 KLAS 계정정보(ID/PW) 입력 금지"
+},
+{
+"quote": "이미 GPAI에 학교 계정정보를 입력하였거나 KLAS를 연동한 경우, 다음 조치를 진행해 주시기 바랍니다.\n1) GPAI의 학교 포털 연결 해제\n2) GPAI 드라이브에 저장된 강의자료 삭제 (연결 해제 후에도 기존 자료는 직접 삭제할 때까지 보관됨)\n3) KLAS 비밀번호 변경",
+"source": "body",
+"text": "기존 GPAI 이용자는 포털 연결 해제, 강의자료 삭제(직접 삭제 전까지 보관), KLAS 비밀번호 변경"
+},
+{
+"quote": "GPAI는 우리 대학과 공식적인 연동 협의나 승인을 거친 서비스가 아니며, 외부 서비스에 학교 계정정보를 입력할 경우 로그인 정보의 외부 저장, 강의자료(교수자 저작물)의 무단 복제, 개인정보 노출 등의 보안상 위험이 발생할 수 있습니다.",
+"source": "body",
+"text": "계정정보 입력 시 로그인 정보 외부 저장, 강의자료 무단 복제, 개인정보 노출 위험 있음"
+}
+],
+"deadlines": [],
+"glance": [],
+"ended_quote": "",
+"benefit_text": "",
+"apply_method": "",
+"apply_url": "",
+"eligibility_summary": "",
+"summary": "GPAI에 KLAS 계정 입력을 금하고 기존 이용자의 연결 해제·강의자료 삭제·비밀번호 변경을 안내합니다.",
+"topics": [
+"보안",
+"KLAS",
+"GPAI",
+"계정보호",
+"비밀번호변경",
+"저작권"
+],
+"purpose": "life",
+"is_spam": false,
+"poster_number": 0,
+"left_out": []
+}
+},
+{
+"key": "e42d147beeaff5cac8c1",
+"mark": "9b05448be2f5340c",
+"days": 3,
+"rules": 2,
+"duties": 0,
+"pays": false,
+"answer": {
+"intent": "choose",
+"programs": [],
+"conditions": [
+{
+"quote": "의약품 안전 정책에 관심 있는 만 18세 이상 누리소통망(sns) 사용자",
+"source": "body",
+"role": "must",
+"text": "만 18세 이상",
+"program": "",
+"about": "other",
+"values": [],
+"when": "now"
+},
+{
+"quote": "의약품 안전 정책에 관심 있는 만 18세 이상 누리소통망(sns) 사용자",
+"source": "body",
+"role": "must",
+"text": "의약품 안전 정책에 관심 있는 SNS 사용자",
+"program": "",
+"about": "other",
+"values": [],
+"when": "now"
+}
+],
+"details": [
+{
+"quote": "❶ 지원서 ❷ 개인정보 수집·이용동의서",
+"source": "image",
+"slot": "paper",
+"text": "지원서, 개인정보 수집·이용동의서",
+"program": ""
+},
+{
+"quote": "'식약처 대표누리집(https://www.mfds.go.kr)>알림>공지'의 양식을 작성하여",
+"source": "body",
+"slot": "paper",
+"text": "식약처 대표누리집(알림>공지)에서 내려받은 양식 작성",
+"program": ""
+},
+{
+"quote": "전자우편 [이메일]로 송부",
+"source": "image",
+"slot": "where",
+"text": "전자우편([이메일])으로 제출",
+"program": ""
+},
+{
+"quote": "식품의약품안전처 의약품관리과 043-719-2687",
+"source": "image",
+"slot": "where",
+"text": "문의: 식품의약품안전처 의약품관리과 043-719-2687",
+"program": ""
+},
+{
+"quote": "30명",
+"source": "body",
+"slot": "select",
+"text": "30명 선발",
+"program": ""
+},
+{
+"quote": "지원서 기재 내용을 평가하여 상위 지원자 선발",
+"source": "image",
+"slot": "select",
+"text": "지원서 기재 내용 평가로 상위 지원자 선발",
+"program": ""
+},
+{
+"quote": "홍보 콘텐츠 제작 가능 지원자 우대, 자세한 내용은 식약처 홈페이지에서 확인",
+"source": "image",
+"slot": "select",
+"text": "홍보 콘텐츠 제작 가능 지원자 우대",
+"program": ""
+},
+{
+"quote": "식약처, 충북 청주시",
+"source": "image",
+"slot": "activity",
+"text": "위촉식은 식약처(충북 청주시)에서 진행",
+"program": ""
+},
+{
+"quote": "개인 SNS를 통한 의약품 안전정책 홍보 / 홍보 콘텐츠 제작 / 의약품 관련 행사 및 대국민 캠페인 참여",
+"source": "image",
+"slot": "activity",
+"text": "개인 SNS 정책 홍보, 홍보 콘텐츠 제작, 행사·대국민 캠페인 참여",
+"program": ""
+},
+{
+"quote": "위촉장 수여 및 지킴이 기념품 증정 / 홍보 콘텐츠 제작 지원 / 활동 실적에 따른 봉사시간 부여 / 행사 또는 캠페인 참여 시 교통비 지원 / 우수 활동자 포상(처장 상장)",
+"source": "image",
+"slot": "activity",
+"text": "행사 또는 캠페인 참여 시 교통비 지원, 활동 실적에 따른 봉사시간 부여",
+"program": ""
+}
+],
+"duties": [],
+"deadlines": [
+{
+"label": "신청",
+"kind": "apply",
+"starts_at": "2026-12-07",
+"ends_at": "2026-12-31",
+"time_zone": "",
+"is_dept_priority": false,
+"source": "image",
+"evidence_quote": "2026.12.7(월)~12.31(목)"
+},
+{
+"label": "합격자 발표(개별 통보)",
+"kind": "result",
+"starts_at": null,
+"ends_at": "2027-01-08",
+"time_zone": "",
+"is_dept_priority": false,
+"source": "image",
+"evidence_quote": "2027년 1월 8일 (금)"
+},
+{
+"label": "위촉식",
+"kind": "event",
+"starts_at": null,
+"ends_at": "2027-01-27",
+"time_zone": "",
+"is_dept_priority": false,
+"source": "image",
+"evidence_quote": "위촉식 (2027. 1. 27.)"
+},
+{
+"label": "활동 기간",
+"kind": "event",
+"starts_at": "2027-01-01",
+"ends_at": "2027-11-30",
+"time_zone": "",
+"is_dept_priority": false,
+"source": "image",
+"evidence_quote": "2027년 1월 ~ 2027년 11월"
+}
+],
+"glance": [
+{
+"quote": "2027년 1 ~ 11월",
+"source": "body",
+"kind": "period",
+"text": "2027년 1~11월"
+},
+{
+"quote": "30명",
+"source": "body",
+"kind": "people",
+"text": "30명"
+},
+{
+"quote": "전자우편 [이메일]로 송부",
+"source": "image",
+"kind": "apply",
+"text": "이메일"
+}
+],
+"ended_quote": "",
+"benefit_text": "홍보 콘텐츠 제작 지원 + 봉사시간 부여 + 우수 활동자 포상(처장 상장)",
+"apply_method": "누리집에서 양식 내려받기 → 지원서·동의서 작성 → 전자우편 제출",
+"apply_url": "https://www.mfds.go.kr",
+"eligibility_summary": "의약품 안전 정책에 관심 있는 만 18세 이상 SNS 사용자",
+"summary": "SNS로 의약품 안전정책을 홍보하고 콘텐츠 제작 지원과 교통비, 봉사시간, 우수자 포상을 받는다.",
+"topics": [
+"대외활동",
+"의약품",
+"SNS 홍보",
+"콘텐츠 제작",
+"봉사활동",
+"식품의약품안전처"
+],
+"purpose": "experience",
+"is_spam": false,
+"poster_number": 1,
+"left_out": []
+}
+},
+{
+"key": "32c75a56039337105a3e",
+"mark": "dc3335931456b258",
+"days": 2,
+"rules": 0,
+"duties": 3,
+"pays": false,
+"answer": {
+"intent": "know",
+"programs": [],
+"conditions": [],
+"details": [],
+"duties": [
+{
+"quote": "1. 업무 시간 10:00 ∼ 16:00 | 2. 단축 근무 기간 2026. 12. 22.(화) ∼ 2027. 2. 15.(월)",
+"source": "body",
+"text": "동계방학 기간 행정부서 업무 시간이 10:00~16:00으로 변경"
+},
+{
+"quote": "※ 혹한기 집중휴무 기간 : 2026. 12. 28.(월) ~ 12. 31.(목), 4일간 (에너지 절약 휴무)",
+"source": "body",
+"text": "혹한기 집중휴무 4일간 에너지 절약 휴무 실시"
+},
+{
+"quote": "카드, 핸드폰, T-Money 결제 가능 | 화도관 1층 / 한울관 1층 광운80주년기념관 L층 / 누리관 2층 | 24시간 가능",
+"source": "body",
+"text": "자동증명 발급기는 화도관·한울관 1층, 광운80주년기념관 L층, 누리관 2층에서 24시간 운영"
+}
+],
+"deadlines": [
+{
+"label": "행정부서 단축 근무(매일 10~16시)",
+"kind": "event",
+"starts_at": "2026-12-22",
+"ends_at": "2027-02-15",
+"time_zone": "",
+"is_dept_priority": false,
+"source": "body",
+"evidence_quote": "1. 업무 시간 10:00 ∼ 16:00 | 2. 단축 근무 기간 2026. 12. 22.(화) ∼ 2027. 2. 15.(월)"
+},
+{
+"label": "혹한기 집중휴무",
+"kind": "event",
+"starts_at": "2026-12-28",
+"ends_at": "2026-12-31",
+"time_zone": "",
+"is_dept_priority": false,
+"source": "body",
+"evidence_quote": "※ 혹한기 집중휴무 기간 : 2026. 12. 28.(월) ~ 12. 31.(목), 4일간 (에너지 절약 휴무)"
+}
+],
+"glance": [],
+"ended_quote": "",
+"benefit_text": "",
+"apply_method": "",
+"apply_url": "",
+"eligibility_summary": "",
+"summary": "행정부서 업무를 10~16시로 단축하고 4일간 휴무하며, 업무 시간 외엔 자동발급기와 전자증명을 이용한다.",
+"topics": [
+"행정부서",
+"업무시간",
+"동계방학",
+"집중휴무",
+"증명서발급",
+"자동증명발급기"
+],
+"purpose": "life",
+"is_spam": false,
+"poster_number": 0,
+"left_out": []
+}
+},
+{
+"key": "1a18f16041ffe6f63e85",
+"mark": "a25457ae60f4ae5f",
+"days": 7,
+"rules": 11,
+"duties": 12,
+"pays": false,
+"answer": {
+"intent": "do",
+"programs": [
+{
+"name": "일반휴학",
+"benefit_text": "",
+"open_to": ""
+},
+{
+"name": "일반휴학연기",
+"benefit_text": "",
+"open_to": ""
+},
+{
+"name": "질병휴학",
+"benefit_text": "",
+"open_to": ""
+},
+{
+"name": "군입휴학",
+"benefit_text": "",
+"open_to": ""
+},
+{
+"name": "군입휴학연기",
+"benefit_text": "",
+"open_to": ""
+},
+{
+"name": "창업휴학",
+"benefit_text": "",
+"open_to": ""
+},
+{
+"name": "졸업불가자 휴학",
+"benefit_text": "",
+"open_to": ""
+}
+],
+"conditions": [
+{
+"quote": "재학생의 경우 입영일자가 2027년 3월 29일(화)을 경과하는 학생은 일반휴학 후 군입휴학연기 신청을 하기 바람. (장학생의 경우 등록 후 일반휴학 불가)",
+"source": "body",
+"role": "exclude",
+"text": "장학생은 등록 후 일반휴학 불가",
+"program": "일반휴학",
+"about": "other",
+"values": [],
+"when": "now"
+},
+{
+"quote": "일반휴학 기간은 한 번에 2학기를 초과할 수 없으며, 통산 3년(6학기), 연속해서는 2년을 초과할 수 없습니다.",
+"source": "body",
+"role": "must",
+"text": "한 번에 2학기, 연속 2년, 통산 3년(6학기) 이내만 가능",
+"program": "일반휴학",
+"about": "other",
+"values": [],
+"when": "now"
+},
+{
+"quote": "일반휴학 신청기간을 반드시 준수하기 바랍니다. (학기 중 휴학은 군입대, 질병휴학만 가능)",
+"source": "body",
+"role": "exclude",
+"text": "군입대·질병휴학 외 학기 중 휴학 불가",
+"program": "일반휴학",
+"about": "other",
+"values": [],
+"when": "now"
+},
+{
+"quote": "일반휴학연기는 휴학기간이 만료된 자가 복학을 할 수 없는 경우 1회에 한하여 기간 내 신청하여 휴학기간을 연장할 수 있음.",
+"source": "body",
+"role": "must",
+"text": "휴학기간 만료 후 복학 불가 시 1회만 연장 가능",
+"program": "일반휴학연기",
+"about": "other",
+"values": [],
+"when": "now"
+},
+{
+"quote": "군입휴학(연기)는 입영일자 15일 전부터 신청 가능합니다.",
+"source": "body",
+"role": "must",
+"text": "입영일자 15일 전부터 신청 가능",
+"program": "군입휴학",
+"about": "other",
+"values": [],
+"when": "now"
+},
+{
+"quote": "일반 휴학 중 군입영자 (입영일 15일 전부터 신청 가능)",
+"source": "body",
+"role": "must",
+"text": "일반 휴학 중 군입영자이며 입영일 15일 전부터 신청 가능",
+"program": "군입휴학연기",
+"about": "other",
+"values": [],
+"when": "now"
+},
+{
+"quote": "창업휴학 신청 학생의 경우, 신청 학생 본인이 대표로 등록되어 있는 경우에 한하여 신청이 가능합니다.",
+"source": "body",
+"role": "must",
+"text": "신청 학생 본인이 대표로 등록된 경우만 가능",
+"program": "창업휴학",
+"about": "other",
+"values": [],
+"when": "now"
+},
+{
+"quote": "제1항에 따른 휴학을 하는 경우에는 이를 휴학기간에 산입하지 아니하며, 학생창업휴학은 총 2년을 초과할 수 없다.",
+"source": "body",
+"role": "must",
+"text": "학생창업휴학은 총 2년 이내(휴학기간 미산입)",
+"program": "창업휴학",
+"about": "other",
+"values": [],
+"when": "now"
+},
+{
+"quote": "[2027년 2월 졸업예정자 중 졸업불가자 휴학 신청 안내]",
+"source": "body",
+"role": "must",
+"text": "2027년 2월 졸업예정자 중 졸업불가자",
+"program": "졸업불가자 휴학",
+"about": "other",
+"values": [],
+"when": "now"
+},
+{
+"quote": "본인의 휴학 가능 기간(통산 휴학 연한)이 남아있을 경우에만 가능합니다.",
+"source": "body",
+"role": "must",
+"text": "통산 휴학 연한(가능 기간)이 남아 있어야 함",
+"program": "졸업불가자 휴학",
+"about": "other",
+"values": [],
+"when": "now"
+},
+{
+"number": 0,
+"replaces": "",
+"quote": "② 대학은 학생창업휴학의 전제조건으로 창업 관련 교과목 중 일정과목의 이수를 요구할 수 있다.",
+"source": "body",
+"role": "must",
+"text": "창업 관련 교과목 중 일정과목 이수를 전제조건으로 요구할 수 있음",
+"program": "창업휴학",
+"about": "other",
+"values": [],
+"when": "now"
+}
+],
+"details": [
+{
+"quote": "※ 제출 서류는 생년월일만 나오도록 하여 제출 바랍니다. (송부 시 본인의 학번과 성명 기재)",
+"source": "body",
+"slot": "paper",
+"text": "제출 서류는 생년월일만 나오도록 가리고, 학번·성명 기재",
+"program": ""
+},
+{
+"quote": "일반휴학 | 기간 내 구비서류 면제",
+"source": "body",
+"slot": "paper",
+"text": "기간 내 구비서류 면제",
+"program": "일반휴학"
+},
+{
+"number": 8,
+"replaces": "일반휴학→일반휴학연기는 면제, 군입휴학→일반휴학연기는 군 경력증명서·전역증 앞/뒷면 사본·병적사항 증명서 중 1개",
+"quote": "일반휴학연기 | ▶ 일반휴학 → 일반휴학연기 : 구비서류 면제 ▶ 군입휴학 → 일반휴학연기 : 아래 중 1개 제출 ① 군 경력증명서, ② 전역증 앞/뒷면 사본, ③ 병적사항 증명서(초본/병적증명서/복무확인서 등)",
+"source": "body",
+"slot": "paper",
+"text": "일반휴학→일반휴학연기는 면제, 군입휴학→일반휴학연기는 군 경력증명서·전역증 앞/뒷면 사본·병적사항 증명서(초본·병적증명서·복무확인서 등) 중 1개",
+"program": "일반휴학연기"
+},
+{
+"quote": "학기 중 일반휴학(질병휴학): 종합병원 이상 전문의의 4주 이상 진단서 첨부 필요, 학기 중 휴학은 기말고사 시작일 전까지만 신청 가능",
+"source": "body",
+"slot": "paper",
+"text": "종합병원 이상 전문의의 4주 이상 진단서",
+"program": "질병휴학"
+},
+{
+"quote": "군입휴학 / 연기 | 입영통지서 사본",
+"source": "body",
+"slot": "paper",
+"text": "입영통지서 사본",
+"program": "군입휴학"
+},
+{
+"quote": "군입휴학 / 연기 | 입영통지서 사본",
+"source": "body",
+"slot": "paper",
+"text": "입영통지서 사본",
+"program": "군입휴학연기"
+},
+{
+"quote": "창업휴학 | ▶ 예비창업자 : 사업계획서(개강 전까지 사업자등록이 완료되어야 함) ▶ 창업자 : 사업설명서, 사업자등록증, 법인등기부등본, 법인인감증명서 등 ※ 신청 전 교육지원팀 전화 문의 필수",
+"source": "body",
+"slot": "paper",
+"text": "예비창업자는 사업계획서, 창업자는 사업설명서·사업자등록증·법인등기부등본·법인인감증명서 등",
+"program": "창업휴학"
+},
+{
+"quote": "1. 학생창업휴학 승인 신청서",
+"source": "body",
+"slot": "paper",
+"text": "학생창업휴학 승인 신청서(교무처 제출)",
+"program": "창업휴학"
+},
+{
+"quote": "4. 기타 심의에 필요한 자료",
+"source": "body",
+"slot": "paper",
+"text": "기타 심의에 필요한 자료",
+"program": "창업휴학"
+},
+{
+"number": 0,
+"replaces": "서류 E-mail 제출([이메일], 제목에 학번+성명 기재)",
+"quote": "- E-mail: [이메일] (제목에 학번 + 성명 기재 요망)",
+"source": "body",
+"slot": "where",
+"text": "서류 E-mail 제출(제목에 학번 + 성명 기재, 주소는 원문 확인)",
+"program": ""
+},
+{
+"quote": "- FAX: 02) 940 - 5510",
+"source": "body",
+"slot": "where",
+"text": "서류 FAX 제출: 02) 940-5510",
+"program": ""
+},
+{
+"number": 0,
+"replaces": "문의 교무처 교육지원팀 02-940-5511~2, [이메일]",
+"quote": "문의: 교무처 교육지원팀\nEmail: [이메일] | 전화: 02-940-5511~2",
+"source": "body",
+"slot": "where",
+"text": "문의 교무처 교육지원팀 02-940-5511~2, Email(주소는 원문 확인)",
+"program": ""
+},
+{
+"number": 0,
+"replaces": "2027.03.23~06.07 학교 방문(이후 입영자·재학 중 3.29 전 문의 필수)",
+"quote": "학교 방문 | 2027.03.23.(화) ~ 2027.06.07.(월) ※ 위 기간 이후 입영자는 교육지원팀 문의 | ※ 입영일자가 2027.03.29(화) 경과 시: 일반휴학 후 군입휴학연기 신청 요망 ※ 재학 중 군입휴학 시: 3.29(화) 전 교육지원팀 문의 필수",
+"source": "body",
+"slot": "where",
+"text": "학교 방문(2027.06.07 이후 입영자·재학 중 3.29(화) 전 교육지원팀 문의 필수)",
+"program": "군입휴학"
+},
+{
+"quote": "창업휴학 | 학교 방문 | 2027.01.18.(월) ~ 2027.01.22.(금) | 위원회 심의 필요 ※ 본인이 대표인 경우만 가능 ※ 신청 전 교육지원팀 사전 문의 필수",
+"source": "body",
+"slot": "where",
+"text": "학교 방문 제출(신청 전 교육지원팀 사전 문의 필수)",
+"program": "창업휴학"
+},
+{
+"quote": "① 교무처는 제7조에 따라 접수된 학생창업휴학신청에 대해 책임지도교수 확인 후 위원회의 심의를 거쳐 승인결과를 학생에게 통보하여야 한다.",
+"source": "body",
+"slot": "select",
+"text": "책임지도교수 확인 후 위원회 심의를 거쳐 승인",
+"program": "창업휴학"
+},
+{
+"number": 7,
+"replaces": "",
+"quote": "KLAS 로그인 ▶ 상단 펼침 상자(≡) 클릭 ▶ 대학생활 ▶ 학적관리 ▶ 휴복학신청 ▶ 관련서류 송부 (관련서류는 E-mail, FAX, 직접 제출 중 택 1)",
+"source": "body",
+"slot": "where",
+"text": "관련서류는 E-mail·FAX·직접 제출 중 택 1(KLAS 대학생활→학적관리→휴복학신청)",
+"program": ""
+},
+{
+"number": 10,
+"replaces": "",
+"quote": "- 직접 제출: 방학 중 업무시간 변경이 있으니 확인 후 방문 요망",
+"source": "body",
+"slot": "where",
+"text": "서류 직접 제출 시 방학 중 업무시간 변경 확인 후 방문",
+"program": ""
+},
+{
+"number": 13,
+"replaces": "",
+"quote": "- ㆍ휴학 신청은 기간 내 토, 일요일 포함 24시간 인터넷 신청 가능합니다.",
+"source": "body",
+"slot": "where",
+"text": "인터넷 신청은 기간 내 토·일요일 포함 24시간 가능",
+"program": ""
+}
+],
+"duties": [
+{
+"quote": "가. 시행 시기: 2027학년도 1학기부터\n* 단, 2026학년도 2학기까지 등록금을 납부하고 휴학한 학생은 복학학기까지 기존 이월제도 유지\n나. 주요 변경 사항: 등록금 납부 후 휴학 시 반환기준에 따라 차등 반환",
+"source": "body",
+"text": "2027-1학기부터 등록금 이월 폐지·차등 반환(2026-2까지 납부·휴학자는 유지)"
+},
+{
+"quote": "학기 개시일 전일까지 | 등록금의 전액\n학기 개시일부터 30일까지 | 등록금의 6분의 5 해당액\n학기 개시일에서 30일이 지난 날부터 60일까지 | 등록금의 3분의 2 해당액\n학기 개시일에서 60일이 지난 날부터 90일까지 | 등록금의 2분의 1 해당액\n학기 개시일에서 90일이 지난 날 | 반환하지 아니함",
+"source": "body",
+"text": "반환: 개시 전 전액, ~30일 6분의 5, ~60일 3분의 2, ~90일 2분의 1, 이후 없음"
+},
+{
+"quote": "일반휴학 중 군 입대자는 반드시 군입휴학연기 신청을 해야 하며, 미신청 시 제적 처리됨을 유념하시기 바랍니다.",
+"source": "body",
+"text": "일반휴학 중 군 입대자가 군입휴학연기를 미신청하면 제적 처리"
+},
+{
+"quote": "1. 장학생의 등록 후 휴학 제도 폐지 : 아래 학생복지팀 \"[필독] 교내장학제도 개편 안내(2020학년도 1학기부터 적용)\" 공지 링크 참조",
+"source": "body",
+"text": "장학생의 등록 후 휴학 제도 폐지(2020-1학기부터, 관련 공지 참조)"
+},
+{
+"quote": "주의: 2027년 8월 졸업 희망자는 이번 학기(2027-1학기) 휴학 신청 시 2027년 8월 졸업이 불가합니다.",
+"source": "body",
+"text": "2027년 8월 졸업 희망자는 2027-1학기 휴학 시 2027년 8월 졸업 불가"
+},
+{
+"quote": "도서(연체료 포함) 및 기자재 미반납 시 휴학 처리가 되지 않으므로 반드시 반납 후 신청 바랍니다.",
+"source": "body",
+"text": "도서(연체료 포함) 및 기자재 미반납 시 휴학 처리 불가"
+},
+{
+"quote": "재학생의 경우 입영일자가 2027년 3월 29일(화)을 경과하는 학생은 일반휴학 후 군입휴학연기 신청을 하기 바람. (장학생의 경우 등록 후 일반휴학 불가)",
+"source": "body",
+"text": "재학생 입영일 2027.03.29(화) 경과 시 일반휴학 후 군입휴학연기(원문의 날짜와 요일이 달라 확인 필요)"
+},
+{
+"quote": "휴학 중에는 졸업이 불가능하며, 졸업 희망 학기 전 정규학기에 반드시 복학 및 등록해야 합니다.",
+"source": "body",
+"text": "졸업불가자 휴학 중 졸업 불가, 졸업 희망 학기 전 정규학기 복학·등록 필수"
+},
+{
+"quote": "귀향 조치 받은 학생은 일주일 이내에 일반휴학으로 변경해야 합니다.",
+"source": "body",
+"text": "귀향 조치 학생은 일주일 이내에 일반휴학으로 변경 필수"
+},
+{
+"quote": "학기 중 일반휴학(질병휴학): 종합병원 이상 전문의의 4주 이상 진단서 첨부 필요, 학기 중 휴학은 기말고사 시작일 전까지만 신청 가능",
+"source": "body",
+"text": "학기 중 휴학(질병휴학)은 기말고사 시작일 전까지만 신청 가능"
+},
+{
+"quote": "▶ 예비창업자 : 사업계획서(개강 전까지 사업자등록이 완료되어야 함)",
+"source": "body",
+"text": "창업휴학 예비창업자는 개강 전까지 사업자등록 완료 필수"
+},
+{
+"quote": "학생창업휴학한 학생 가운데 창업한 사업의 종료 및 폐지 또는 창업요건의 미달성의 사실이 있는 학생의 경우에는 사유발생 다음 해에 복학신청서를 제출하여야 한다.",
+"source": "body",
+"text": "창업휴학 중 사업 종료·폐지·요건 미달성 시 다음 해 복학신청서 제출"
+}
+],
+"deadlines": [
+{
+"label": "일반휴학·일반휴학연기 인터넷 신청",
+"kind": "apply",
+"starts_at": "2027-02-10T00:00",
+"ends_at": "2027-02-26T23:59",
+"time_zone": "",
+"is_dept_priority": false,
+"source": "body",
+"evidence_quote": "일반휴학 (일반휴학연기) | 인터넷 신청 | 2027.02.10.(수) 0시 ~ 2027.02.26.(금) 24시 | 2027.03.02.(화) 개강"
+},
+{
+"label": "2027-1학기 개강",
+"kind": "event",
+"starts_at": null,
+"ends_at": "2027-03-02",
+"time_zone": "",
+"is_dept_priority": false,
+"source": "body",
+"evidence_quote": "일반휴학 (일반휴학연기) | 인터넷 신청 | 2027.02.10.(수) 0시 ~ 2027.02.26.(금) 24시 | 2027.03.02.(화) 개강"
+},
+{
+"label": "군입휴학 인터넷 신청",
+"kind": "apply",
+"starts_at": "2026-12-22",
+"ends_at": "2027-03-22",
+"time_zone": "",
+"is_dept_priority": false,
+"source": "body",
+"evidence_quote": "군입휴학 | 인터넷 신청 | 2026.12.22.(화) ~ 2027.03.22.(월) | 입영일 15일 전부터 신청 가능"
+},
+{
+"label": "군입휴학 학교 방문 신청",
+"kind": "apply",
+"starts_at": "2027-03-23",
+"ends_at": "2027-06-07",
+"time_zone": "",
+"is_dept_priority": false,
+"source": "body",
+"evidence_quote": "학교 방문 | 2027.03.23.(화) ~ 2027.06.07.(월) ※ 위 기간 이후 입영자는 교육지원팀 문의 | ※ 입영일자가 2027.03.29(화) 경과 시: 일반휴학 후 군입휴학연기 신청 요망 ※ 재학 중 군입휴학 시: 3.29(화) 전 교육지원팀 문의 필수"
+},
+{
+"label": "군입휴학연기 인터넷 신청",
+"kind": "apply",
+"starts_at": "2026-12-22",
+"ends_at": "2027-06-21",
+"time_zone": "",
+"is_dept_priority": false,
+"source": "body",
+"evidence_quote": "군입휴학연기 | 인터넷 신청 | 2026.12.22.(화) ~ 2027.06.21.(월) | 일반 휴학 중 군입영자 (입영일 15일 전부터 신청 가능)"
+},
+{
+"label": "창업휴학 학교 방문 신청",
+"kind": "apply",
+"starts_at": "2027-01-18",
+"ends_at": "2027-01-22",
+"time_zone": "",
+"is_dept_priority": false,
+"source": "body",
+"evidence_quote": "창업휴학 | 학교 방문 | 2027.01.18.(월) ~ 2027.01.22.(금) | 위원회 심의 필요 ※ 본인이 대표인 경우만 가능 ※ 신청 전 교육지원팀 사전 문의 필수"
+},
+{
+"label": "2027년 2월 졸업불가자 휴학 신청",
+"kind": "apply",
+"starts_at": "2027-02-24",
+"ends_at": "2027-02-26",
+"time_zone": "",
+"is_dept_priority": false,
+"source": "body",
+"evidence_quote": "- 신청 기간: 2027. 2. 24.(수) ~ 2. 26.(금) (KLAS 신청)"
+}
+],
+"glance": [],
+"ended_quote": "",
+"benefit_text": "",
+"apply_method": "KLAS 로그인 → 휴복학신청 → 관련서류 송부",
+"apply_url": "",
+"eligibility_summary": "2027-1학기 휴학 희망 학생(유형별 요건 상이)",
+"summary": "2027-1학기 휴학 일정·서류 안내이며 등록금 이월 폐지로 등록 후 휴학 시 차등 반환됩니다.",
+"topics": [
+"휴학",
+"군입휴학",
+"창업휴학",
+"등록금반환",
+"학적관리",
+"일반휴학"
+],
+"purpose": "academic",
+"is_spam": false,
+"poster_number": 0,
+"left_out": []
+}
+},
+{
+"key": "03fb5b891aa8fc2d2918",
+"mark": "da9f0293bd7db86a",
+"days": 11,
+"rules": 15,
+"duties": 13,
+"pays": false,
+"answer": {
+"intent": "do",
+"programs": [],
+"conditions": [
+{
+"number": 5,
+"replaces": "해외에서 수강신청 프로그램 사용 불가",
+"quote": "2027학년도 1학기부터 해외에서 수강신청프로그램 사용이 불가합니다.",
+"source": "body",
+"role": "exclude",
+"text": "2027학년도 1학기부터 해외에서 수강신청 프로그램 사용 불가",
+"program": "",
+"about": "other",
+"values": [],
+"when": "later"
+},
+{
+"quote": "2017학번부터 | 12학점 | 19학점",
+"source": "body",
+"role": "must",
+"text": "2017학번부터 신청 학점은 최소 12학점, 최대 19학점",
+"program": "",
+"about": "other",
+"values": [],
+"when": "now"
+},
+{
+"quote": "2~4학년 재학생 및 복학생(건축학과 5학년 포함)은 아래 지정일에 소속 학과 전공 교과목과 전체 교양 교과목만 신청할 수 있습니다.",
+"source": "body",
+"role": "must",
+"text": "2~4학년 재학생·복학생(건축학과 5학년 포함)은 지정일에 소속 학과 전공과 전체 교양만 신청 가능",
+"program": "",
+"about": "other",
+"values": [],
+"when": "now"
+},
+{
+"quote": "• 복학생: 복학 처리가 완료되어야 수강신청 프로그램에 접속할 수 있습니다.",
+"source": "body",
+"role": "must",
+"text": "복학생은 복학 처리가 완료되어야 수강신청 프로그램 접속 가능",
+"program": "",
+"about": "other",
+"values": [],
+"when": "later"
+},
+{
+"quote": "2. 18.(목) 10:00~15:00 | 인공지능융합대학, 공과대학, 인문사회과학대학, 경영대학 | 인공지능융합대학, 공과대학, 인문사회과학대학, 경영대학 소속 학과(부)를 주전공으로 선택한 학생",
+"source": "body",
+"role": "must",
+"text": "2.18. 지정일: 인공지능융합·공과·인문사회과학·경영대학 소속 및 해당 학과(부) 주전공 자율전공학부생",
+"program": "",
+"about": "other",
+"values": [],
+"when": "now"
+},
+{
+"quote": "2. 19.(금) 10:00~15:00 | 전자정보공과대학, 자연과학대학, 정책법학대학, 참빛인재대학 | 전자정보공과대학, 자연과학대학, 정책법학대학, 참빛인재대학 소속 학과(부)를 주전공으로 선택한 학생",
+"source": "body",
+"role": "must",
+"text": "2.19. 지정일: 전자정보공과·자연과학·정책법학·참빛인재대학 소속 및 해당 학과(부) 주전공 자율전공학부생",
+"program": "",
+"about": "other",
+"values": [],
+"when": "now"
+},
+{
+"quote": "2016학번까지 | 12학점 | 21학점",
+"source": "body",
+"role": "must",
+"text": "2016학번까지 신청 학점은 최소 12학점, 최대 21학점",
+"program": "",
+"about": "other",
+"values": [],
+"when": "now"
+},
+{
+"quote": "• 2027학년도 1학기 2~4학년 재입학생과 편입생도 신청할 수 있습니다.",
+"source": "body",
+"role": "exception",
+"text": "2027학년도 1학기 2~4학년 재입학생과 편입생도 전체 신청일에 신청 가능",
+"program": "",
+"about": "other",
+"values": [],
+"when": "later"
+},
+{
+"quote": "• 정규 수강신청 기간(2. 18.~2. 23.) 이후 복학한 학생과 한 과목도 신청하지 못한 재학생은 추가 신청 기간 중 1일만 신청할 수 있습니다.",
+"source": "body",
+"role": "must",
+"text": "추가 신청 기간: 정규 기간(2.18.~2.23.) 이후 복학한 학생과 한 과목도 신청하지 못한 재학생만 1일 가능",
+"program": "",
+"about": "other",
+"values": [],
+"when": "later"
+},
+{
+"quote": "수강포기 후 총 신청학점이 12학점 미만이면 신청할 수 없습니다.",
+"source": "body",
+"role": "exclude",
+"text": "수강포기 후 총 신청학점이 12학점 미만이면 수강포기 불가",
+"program": "",
+"about": "other",
+"values": [],
+"when": "later"
+},
+{
+"quote": "• 최소학점 예외: 졸업예정학기(8학기, 건축학과 10학기) 학생의 최소 신청학점은 6학점입니다. 8학기(건축학과 10학기)를 초과하여 수강신청하는 학생은 12학점 미만으로 신청할 수 있습니다.",
+"source": "body",
+"role": "exception",
+"text": "졸업예정학기(8학기, 건축학과 10학기) 최소 6학점, 초과 학기 학생은 12학점 미만 신청 가능",
+"program": "",
+"about": "other",
+"values": [],
+"when": "later"
+},
+{
+"quote": "다만, 졸업예정학기(8학기, 건축학과 10학기) 학생은 수강포기 후 6학점 이상이면 신청할 수 있습니다.",
+"source": "body",
+"role": "exception",
+"text": "졸업예정학기(8학기, 건축학과 10학기) 학생은 수강포기 후 6학점 이상이면 신청 가능",
+"program": "",
+"about": "other",
+"values": [],
+"when": "later"
+},
+{
+"quote": "학점이월제도(2016학번까지) 또는 조건부 최대학점 추가신청제도(2017학번부터)를 적용받는 경우 신청 가능 학점이 추가됩니다.",
+"source": "body",
+"role": "exception",
+"text": "2016학번까지 학점이월제도, 2017학번부터 조건부 최대학점 추가신청제도 적용 시 학점 추가 가능",
+"program": "",
+"about": "other",
+"values": [],
+"when": "now"
+},
+{
+"quote": "다만, ‘수리와자연(수학)’과 ‘외국어로서의한국어’ 영역은 동일 난이도 수강 제한을 적용하지 않습니다.",
+"source": "body",
+"role": "exception",
+"text": "‘수리와자연(수학)’과 ‘외국어로서의한국어’ 영역은 교양 동일 난이도 제한 예외",
+"program": "",
+"about": "other",
+"values": [],
+"when": "now"
+},
+{
+"quote": "폐강 교과목 수강 정정 기간 | 3. 11.(목) 13:00~17:00 3. 12.(금) 10:00~17:00 | 폐강 교과목을 신청한 학생",
+"source": "body",
+"role": "must",
+"text": "폐강 교과목 정정은 폐강 교과목을 신청한 학생 대상",
+"program": "",
+"about": "other",
+"values": [],
+"when": "later"
+}
+],
+"details": [
+{
+"quote": "(공학계열 학생은 수학계획서를 작성한 뒤 책임지도교수와 수강 상담을 진행합니다.)",
+"source": "body",
+"slot": "paper",
+"text": "공학계열 학생은 수강정정 시 수학계획서 작성 후 책임지도교수와 수강 상담",
+"program": ""
+},
+{
+"quote": "• 수강 지도: 이수한 교과목과 이번 학기에 신청할 교과목·학점을 정리하여 지도교수의 수강 지도를 받으시기 바랍니다.",
+"source": "body",
+"slot": "paper",
+"text": "이수 교과목과 신청할 교과목·학점을 정리해 지도교수 수강 지도",
+"program": ""
+},
+{
+"quote": "수강포기 기간 | 3. 16.(화) ~ 3. 22.(월) 09:00~17:00 | KLAS에서 학생 본인이 신청",
+"source": "body",
+"slot": "where",
+"text": "수강포기는 KLAS에서 학생 본인이 신청",
+"program": ""
+},
+{
+"quote": "• 수강 사이트: 교내 원격수업 교과목은 KLAS에서, 서울권역 e-러닝 교과목은 서울권역 e-러닝 홈페이지(www.selc.or.kr)에서 로그인 후 수강합니다.",
+"source": "body",
+"slot": "where",
+"text": "교내 원격수업은 KLAS, 서울권역 e-러닝은 www.selc.or.kr",
+"program": ""
+},
+{
+"quote": "폐강 공고 | 3. 11.(목) | 대학 홈페이지 학사 공지에서 확인",
+"source": "body",
+"slot": "where",
+"text": "폐강 공고는 대학 홈페이지 학사 공지 확인",
+"program": ""
+},
+{
+"number": 4,
+"replaces": "대면수업 원칙(교육혁신원 선정 원격수업 50% 이상·100% 교과목은 예외)",
+"quote": "수업 운영 방식: 대면수업을 원칙으로 합니다. 다만, 교육혁신원이 ‘원격수업 50% 이상’ 또는 ‘원격수업 100%’로 선정한 교과목은 예외입니다. 세부 운영 방식은 KLAS 강의계획서에서 확인하시기 바랍니다.",
+"source": "body",
+"slot": "activity",
+"text": "대면수업 원칙(교육혁신원 선정 원격수업 50% 이상·100% 예외), 세부 방식은 KLAS 강의계획서 확인",
+"program": ""
+},
+{
+"quote": "수업 기간 | 3. 2.(화) 개강 ~ 6. 21.(월) 종강 | 수업 주차는 화요일부터 다음 월요일까지입니다.",
+"source": "body",
+"slot": "activity",
+"text": "수업 주차는 화요일부터 다음 월요일까지",
+"program": ""
+},
+{
+"number": 3,
+"replaces": "",
+"quote": "수업 정보 확인: 수강신청자료집을 참고하되, 강의시간·담당교수·강의실 등이 변경될 수 있으므로 최신 공지와 KLAS 강의계획서를 확인하시기 바랍니다.",
+"source": "body",
+"slot": "where",
+"text": "강의시간·담당교수·강의실이 변경될 수 있어 자료집 참고 후 최신 공지·KLAS 강의계획서 확인",
+"program": ""
+}
+],
+"duties": [
+{
+"quote": "학생이 KLAS에서 직접 신청하면 담당 교수가 승인 또는 불가 처리합니다. 기간이 지나면 신청할 수 없습니다.",
+"source": "body",
+"text": "수강포기는 담당 교수가 승인 또는 불가 처리하며, 기간이 지나면 신청 불가"
+},
+{
+"quote": "• 처리 결과 확인: 수강포기 기간에는 다른 교과목을 추가로 신청할 수 없습니다. 수강포기 처리 후에는 KLAS에서 수강 내역과 시간표를 직접 확인하시기 바랍니다.",
+"source": "body",
+"text": "수강포기 기간에는 다른 교과목 추가 신청 불가, 처리 후 KLAS에서 내역·시간표 직접 확인"
+},
+{
+"quote": "• 폐강과목 수강정정 범위: 폐강된 교과목의 학점을 초과하여 신청할 수 없습니다(예: 2학점 교과목이 폐강된 경우 3학점 교과목으로 정정 불가). 폐강 교과목 외 다른 교과목은 변경하거나 취소할 수 없습니다.",
+"source": "body",
+"text": "폐강 정정은 폐강 과목 학점 초과 불가(예: 2학점→3학점 불가), 다른 과목 변경·취소 불가"
+},
+{
+"quote": "• 폐강 교과목 수강정정: 3. 11.(목) 폐강 공고를 확인한 뒤, 3. 11.(목) 13:00~17:00 또는 3. 12.(금) 10:00~17:00에 수강신청 프로그램에서 여석이 있는 교과목으로 본인이 직접 정정해야 합니다.",
+"source": "body",
+"text": "폐강 과목은 수강신청 프로그램에서 여석이 있는 과목으로 본인이 직접 정정"
+},
+{
+"quote": "• 교양 교과목 난이도: 같은 교양 영역에서 동일한 난이도의 교과목은 1개만 신청할 수 있습니다.",
+"source": "body",
+"text": "같은 교양 영역에서 동일 난이도 교과목은 1개만 신청 가능"
+},
+{
+"quote": "• 인기 강좌 여석: 강의 매매 방지를 위해 만석인 인기 강좌는 기존 신청자가 취소하더라도 여석이 즉시 발생하지 않습니다.",
+"source": "body",
+"text": "만석인 인기 강좌는 기존 신청자가 취소해도 여석이 즉시 발생하지 않음"
+},
+{
+"quote": "• 2~4학년의 1학년 교과목 신청: 분반이 지정된 교과목은 전체학생 수강신청일인 2. 23.(화)에 분반과 관계없이 신청할 수 있습니다. 분반이 지정되지 않은 교과목은 소속 학과 수강신청일에 신청할 수 있습니다.",
+"source": "body",
+"text": "2~4학년의 1학년 과목: 분반 지정 과목은 2.23. 신청, 미지정 과목은 소속 학과 지정일 신청"
+},
+{
+"quote": "• 신입생 및 1학년 재학생은 분반이 지정된 교과목의 경우 소속 분반만 신청할 수 있습니다. 소속 분반은 수강신청자료집에서 확인하시기 바랍니다.",
+"source": "body",
+"text": "신입생·1학년 재학생은 분반 지정 과목의 경우 소속 분반만 신청 가능(자료집 확인)"
+},
+{
+"quote": "• 자율전공학부 1학년은 분반이 지정된 교과목의 경우 소속 분반만 신청할 수 있으며, 다른 분반은 2. 23.(화)에 신청할 수 있습니다. 분반이 지정되지 않은 전공 교과목은 개설 학과와 관계없이 신청할 수 있습니다.",
+"source": "body",
+"text": "자율전공학부 1학년: 분반 지정 과목은 소속 분반만(타 분반 2.23.), 미지정 전공은 학과 무관 신청"
+},
+{
+"quote": "• 소속 학과 학생의 수강신청이 끝난 뒤 남은 여석에 한하여 타 학과 개설 교과목(다전공 포함)을 신청할 수 있습니다. 소속 학과 전공 교과목과 교양 교과목도 여석이 있으면 신청할 수 있습니다.",
+"source": "body",
+"text": "타 학과(다전공 포함)·소속 학과 전공·교양은 소속 학과 신청 후 남은 여석에 한해 신청 가능"
+},
+{
+"quote": "• 신청 및 확인: 수강신청일 0시부터 프로그램에 로그인하여 교과목 검색, 즐겨찾기 등록 및 여석 확인이 가능합니다. 지정된 신청 시간에 본인이 직접 신청한 뒤, 프로그램에서 신청 내역을 다시 확인하시기 바랍니다.",
+"source": "body",
+"text": "수강신청일 0시부터 로그인·즐겨찾기·여석 확인 가능, 신청 후 프로그램에서 신청 내역 재확인"
+},
+{
+"quote": "• 수강신청자료집: 「2027학년도 1학기 수강신청자료집」은 2027년 1월 초에 공지할 예정입니다.",
+"source": "body",
+"text": "2027학년도 1학기 수강신청자료집은 2027년 1월 초 공지 예정"
+},
+{
+"number": 10,
+"replaces": "",
+"quote": "※ 난이도 확인: 학정번호의 하이픈을 제외한 다섯 번째 숫자(예: 영어회화 0000-1-1077-01 → 난이도 1)",
+"source": "body",
+"text": "교양 난이도는 학정번호의 하이픈을 제외한 다섯 번째 숫자(예: 0000-1-1077-01→난이도 1)"
+}
+],
+"deadlines": [
+{
+"label": "인공지능융합·공과·인문사회과학·경영대 2~4학년(건축학과 5학년) 수강신청",
+"kind": "apply",
+"starts_at": "2027-02-18T10:00",
+"ends_at": "2027-02-18T15:00",
+"time_zone": "",
+"is_dept_priority": true,
+"source": "body",
+"evidence_quote": "2. 18.(목) 10:00~15:00 | 인공지능융합대학, 공과대학, 인문사회과학대학, 경영대학 | 인공지능융합대학, 공과대학, 인문사회과학대학, 경영대학 소속 학과(부)를 주전공으로 선택한 학생"
+},
+{
+"label": "전자정보공과·자연과학·정책법학·참빛인재대 2~4학년(건축학과 5학년) 수강신청",
+"kind": "apply",
+"starts_at": "2027-02-19T10:00",
+"ends_at": "2027-02-19T15:00",
+"time_zone": "",
+"is_dept_priority": true,
+"source": "body",
+"evidence_quote": "2. 19.(금) 10:00~15:00 | 전자정보공과대학, 자연과학대학, 정책법학대학, 참빛인재대학 | 전자정보공과대학, 자연과학대학, 정책법학대학, 참빛인재대학 소속 학과(부)를 주전공으로 선택한 학생"
+},
+{
+"label": "1학년(신입생·재학생·복학생) 수강신청",
+"kind": "apply",
+"starts_at": "2027-02-22T10:00",
+"ends_at": "2027-02-22T15:00",
+"time_zone": "",
+"is_dept_priority": false,
+"source": "body",
+"evidence_quote": "2. 22.(월) 10:00~15:00 | 1학년(신입생, 재학생, 복학생)"
+},
+{
+"label": "전체 학생·편입생·타 학과 교과목 수강신청",
+"kind": "apply",
+"starts_at": "2027-02-23T10:00",
+"ends_at": "2027-02-23T15:00",
+"time_zone": "",
+"is_dept_priority": false,
+"source": "body",
+"evidence_quote": "2. 23.(화) 10:00~15:00 | 전체 학생 및 편입생 타 학과 개설 교과목(다전공 포함) 신청 가능"
+},
+{
+"label": "2.23. 이후 복학·미신청 재학생 수강신청 (매일 10~15시)",
+"kind": "apply",
+"starts_at": "2027-02-24T10:00",
+"ends_at": "2027-02-26T15:00",
+"time_zone": "",
+"is_dept_priority": false,
+"source": "body",
+"evidence_quote": "2. 24.(수) ~ 2. 26.(금) 10:00~15:00 | 2. 23.(화) 이후 복학한 학생, 한 과목도 신청하지 못한 재학생(기간 중 1일만 가능)"
+},
+{
+"label": "2027-1학기 수업 기간",
+"kind": "event",
+"starts_at": "2027-03-02",
+"ends_at": "2027-06-21",
+"time_zone": "",
+"is_dept_priority": false,
+"source": "body",
+"evidence_quote": "수업 기간 | 3. 2.(화) 개강 ~ 6. 21.(월) 종강 | 수업 주차는 화요일부터 다음 월요일까지입니다."
+},
+{
+"label": "전체 재학생 수강 정정 (매일 10~17시)",
+"kind": "apply",
+"starts_at": "2027-03-02T10:00",
+"ends_at": "2027-03-08T17:00",
+"time_zone": "",
+"is_dept_priority": false,
+"source": "body",
+"evidence_quote": "수강 정정 기간 | 3. 2.(화) ~ 3. 8.(월) 10:00~17:00 | 전체 재학생"
+},
+{
+"label": "폐강 공고",
+"kind": "result",
+"starts_at": null,
+"ends_at": "2027-03-11",
+"time_zone": "",
+"is_dept_priority": false,
+"source": "body",
+"evidence_quote": "폐강 공고 | 3. 11.(목) | 대학 홈페이지 학사 공지에서 확인"
+},
+{
+"label": "폐강 교과목 수강 정정 (1일차)",
+"kind": "apply",
+"starts_at": "2027-03-11T13:00",
+"ends_at": "2027-03-11T17:00",
+"time_zone": "",
+"is_dept_priority": false,
+"source": "body",
+"evidence_quote": "폐강 교과목 수강 정정 기간 | 3. 11.(목) 13:00~17:00 3. 12.(금) 10:00~17:00 | 폐강 교과목을 신청한 학생"
+},
+{
+"label": "폐강 교과목 수강 정정 (2일차)",
+"kind": "apply",
+"starts_at": "2027-03-12T10:00",
+"ends_at": "2027-03-12T17:00",
+"time_zone": "",
+"is_dept_priority": false,
+"source": "body",
+"evidence_quote": "폐강 교과목 수강 정정 기간 | 3. 11.(목) 13:00~17:00 3. 12.(금) 10:00~17:00 | 폐강 교과목을 신청한 학생"
+},
+{
+"label": "수강포기 신청 (매일 09~17시)",
+"kind": "apply",
+"starts_at": "2027-03-16T09:00",
+"ends_at": "2027-03-22T17:00",
+"time_zone": "",
+"is_dept_priority": false,
+"source": "body",
+"evidence_quote": "수강포기 기간 | 3. 16.(화) ~ 3. 22.(월) 09:00~17:00 | KLAS에서 학생 본인이 신청"
+}
+],
+"glance": [
+{
+"quote": "신청 전에 프로그램을 새로 설치하여 정상 작동 여부를 확인할 것을 권장합니다.",
+"source": "body",
+"kind": "apply",
+"text": "수강신청 프로그램"
+}
+],
+"ended_quote": "",
+"benefit_text": "",
+"apply_method": "프로그램 설치·로그인 → 지정일 신청 → 내역 재확인",
+"apply_url": "",
+"eligibility_summary": "전체 학부 재학생·복학생·신입생·편입생·재입학생(학년별 지정일)",
+"summary": "2027학년도 1학기 학부 수강신청, 정정, 폐강 정정, 수강포기 일정과 학점 기준을 안내한다.",
+"topics": [
+"수강신청",
+"수강정정",
+"수강포기",
+"폐강",
+"학사일정",
+"학점"
+],
+"purpose": "academic",
+"is_spam": false,
+"poster_number": 0,
+"left_out": []
+}
+},
+{
+"key": "e14cb7cf0d75696cffbd",
+"mark": "63906238cd7b3cc0",
+"days": 1,
+"rules": 0,
+"duties": 2,
+"pays": false,
+"answer": {
+"intent": "know",
+"programs": [],
+"conditions": [],
+"details": [],
+"duties": [
+{
+"quote": "2. 업무시간 : 10:00∼16:00 (점심시간 12:00~13:00 제외)",
+"source": "body",
+"text": "동계방학 중 업무시간 10:00~16:00 (점심시간 12:00~13:00 제외)"
+},
+{
+"quote": "3. 문의: 국제통상학부 사무실(Tel. 02-940-5320)",
+"source": "body",
+"text": "문의는 국제통상학부 사무실(02-940-5320)"
+}
+],
+"deadlines": [
+{
+"label": "국제통상학부 동계방학 단축근무 기간 (매일 10~16시, 점심 12~13시 제외)",
+"kind": "event",
+"starts_at": "2026-12-22T10:00",
+"ends_at": "2027-02-15T16:00",
+"time_zone": "",
+"is_dept_priority": false,
+"source": "body",
+"evidence_quote": "1. 단축근무 기간 : 2026. 12. 22.(화)∼2027. 2. 15.(월)"
+}
+],
+"glance": [],
+"ended_quote": "",
+"benefit_text": "",
+"apply_method": "",
+"apply_url": "",
+"eligibility_summary": "",
+"summary": "2026학년도 동계방학 중 국제통상학부 사무실 업무시간이 10~16시(점심 12~13시 제외)로 단축된다.",
+"topics": [
+"국제통상학부",
+"경영대학",
+"동계방학",
+"업무시간",
+"단축근무"
+],
+"purpose": "life",
+"is_spam": false,
+"poster_number": 0,
+"left_out": []
+}
+},
+{
+"key": "ccabec47457d1cd65040",
+"mark": "dc3335931456b258",
+"days": 2,
+"rules": 0,
+"duties": 3,
+"pays": false,
+"answer": {
+"intent": "know",
+"programs": [],
+"conditions": [],
+"details": [],
+"duties": [
+{
+"quote": "1. 업무 시간 10:00 ∼ 16:00 | 2. 단축 근무 기간 2026. 12. 22.(화) ∼ 2027. 2. 15.(월)",
+"source": "body",
+"text": "동계방학 기간 중 행정부서 업무시간이 10:00~16:00으로 단축됨"
+},
+{
+"quote": "※ 혹한기 집중휴무 기간 : 2026. 12. 28.(월) ~ 12. 31.(목), 4일간 (에너지 절약 휴무)",
+"source": "body",
+"text": "혹한기 에너지 절약으로 12.28.~12.31. 4일간 집중휴무"
+},
+{
+"quote": "카드, 핸드폰, T-Money 결제 가능 | 화도관 1층 / 한울관 1층 광운80주년기념관 L층 / 누리관 2층 | 24시간 가능",
+"source": "body",
+"text": "업무시간 외 화도관·한울관 1층, 광운80주년기념관 L층, 누리관 2층 발급기 24시간 이용"
+}
+],
+"deadlines": [
+{
+"label": "행정부서 단축 근무(매일 10~16시)",
+"kind": "event",
+"starts_at": "2026-12-22T10:00",
+"ends_at": "2027-02-15T16:00",
+"time_zone": "",
+"is_dept_priority": false,
+"source": "body",
+"evidence_quote": "1. 업무 시간 10:00 ∼ 16:00 | 2. 단축 근무 기간 2026. 12. 22.(화) ∼ 2027. 2. 15.(월)"
+},
+{
+"label": "혹한기 집중휴무",
+"kind": "event",
+"starts_at": "2026-12-28",
+"ends_at": "2026-12-31",
+"time_zone": "",
+"is_dept_priority": false,
+"source": "body",
+"evidence_quote": "※ 혹한기 집중휴무 기간 : 2026. 12. 28.(월) ~ 12. 31.(목), 4일간 (에너지 절약 휴무)"
+}
+],
+"glance": [],
+"ended_quote": "",
+"benefit_text": "",
+"apply_method": "",
+"apply_url": "",
+"eligibility_summary": "",
+"summary": "동계방학 중 행정부서를 10~16시로 단축 운영하며, 업무시간 외에는 자동·전자증명 발급을 이용합니다.",
+"topics": [
+"동계방학",
+"행정부서",
+"단축근무",
+"업무시간",
+"집중휴무",
+"증명서발급",
+"자동증명발급기"
+],
+"purpose": "life",
+"is_spam": false,
+"poster_number": 0,
+"left_out": []
+}
+},
+{
+"key": "7fbc07fd23ea889bca57",
+"mark": "eb922cfb090f2f92",
+"days": 1,
+"rules": 0,
+"duties": 2,
+"pays": false,
+"answer": {
+"intent": "know",
+"programs": [],
+"conditions": [],
+"details": [],
+"duties": [
+{
+"quote": "2. 업무시간: 월~금, 10:00~16:00(점심시간 12:00~13:00)",
+"source": "body",
+"text": "참빛인재대학 교학팀 업무시간 월~금 10:00~16:00(점심시간 12:00~13:00)"
+},
+{
+"quote": "※ 방학 기간에는 야간, 주말 운영을 하지 않습니다.",
+"source": "body",
+"text": "방학 기간 야간·주말 미운영"
+}
+],
+"deadlines": [
+{
+"label": "동계방학 교학팀 업무시간 변경(월~금 10:00~16:00)",
+"kind": "event",
+"starts_at": "2026-12-22",
+"ends_at": "2027-02-15",
+"time_zone": "",
+"is_dept_priority": false,
+"source": "body",
+"evidence_quote": "1. 시행일: 2026. 12. 22.(화)~2027. 2. 15.(월)"
+}
+],
+"glance": [],
+"ended_quote": "",
+"benefit_text": "",
+"apply_method": "",
+"apply_url": "",
+"eligibility_summary": "",
+"summary": "참빛인재대학 교학팀이 평일 10~16시(점심 12~13시)에만 운영하고 야간·주말은 운영하지 않는다.",
+"topics": [
+"동계방학",
+"교학팀",
+"업무시간",
+"참빛인재대학",
+"단축운영"
+],
+"purpose": "life",
+"is_spam": false,
+"poster_number": 0,
+"left_out": []
+}
+},
+{
+"key": "6dffd460baa02c316d72",
+"mark": "310f636c6120bb16",
+"days": 1,
+"rules": 1,
+"duties": 1,
+"pays": false,
+"answer": {
+"intent": "do",
+"programs": [],
+"conditions": [
+{
+"quote": "연구실 소속 사업단 학생 전원의 인적사항 및 서명 必",
+"source": "body",
+"role": "must",
+"text": "연구실 소속 반도체특성화대학사업단 학생(인턴십 제출 대상자)",
+"program": "",
+"about": "other",
+"values": [],
+"when": "now"
+}
+],
+"details": [
+{
+"quote": "작성 양식: 본 공지사항의 첨부파일 참조",
+"source": "body",
+"slot": "paper",
+"text": "본 공지 첨부 양식으로 작성(필수 기재 사항은 양식 확인)",
+"program": ""
+},
+{
+"quote": "연구실 당 1개의 보고서를 함께 작성해서 제출하시면 됩니다. (연구실 소속 사업단 학생 전원의 인적사항 및 서명 必)",
+"source": "body",
+"slot": "paper",
+"text": "연구실당 1개 공동 작성, 소속 사업단 학생 전원 인적사항·서명 필수",
+"program": ""
+},
+{
+"quote": "작성 분량: 별도의 제한은 없으나, 사진을 적극활용하고 활동 내용 및 성과를 구체적으로 작성할 것",
+"source": "body",
+"slot": "paper",
+"text": "분량 제한 없음, 사진 활용 및 활동 내용·성과 구체적 작성",
+"program": ""
+},
+{
+"quote": "파일 형식: PDF",
+"source": "body",
+"slot": "paper",
+"text": "PDF 파일 형식",
+"program": ""
+},
+{
+"quote": "지도교수 서명: 자필 서명 후 스캔 또는 전자서명 모두 가능",
+"source": "body",
+"slot": "paper",
+"text": "지도교수 서명 포함(자필 스캔 또는 전자서명 가능)",
+"program": ""
+},
+{
+"quote": "제출 방법: [이메일]",
+"source": "body",
+"slot": "where",
+"text": "이메일 제출",
+"program": ""
+},
+{
+"quote": "광운대학교 반도체특성화대학사업단 공식홈페이지 문의게시판\nhttps://semi.kw.ac.kr/communication/faq.php",
+"source": "body",
+"slot": "where",
+"text": "문의: 반도체특성화대학사업단 문의게시판(https://semi.kw.ac.kr/communication/faq.php)",
+"program": ""
+}
+],
+"duties": [
+{
+"quote": "제출 전 필수 기재 항목 및 지도교수 서명 누락 여부를 반드시 확인하시기 바랍니다.",
+"source": "body",
+"text": "제출 전 필수 기재 항목과 지도교수 서명 누락 여부 확인 필요"
+}
+],
+"deadlines": [
+{
+"label": "결과보고서 제출",
+"kind": "document",
+"starts_at": null,
+"ends_at": "2027-01-28T12:00",
+"time_zone": "",
+"is_dept_priority": false,
+"source": "body",
+"evidence_quote": "제출 기한: 2027. 1. 28.(목) 정오까지"
+}
+],
+"glance": [
+{
+"quote": "제출 방법: [이메일]",
+"source": "body",
+"kind": "apply",
+"text": "이메일"
+}
+],
+"ended_quote": "",
+"benefit_text": "",
+"apply_method": "양식 작성·서명 → 이메일 제출",
+"apply_url": "",
+"eligibility_summary": "연구실 소속 반도체특성화대학사업단 학생",
+"summary": "연구실당 1개의 인턴십 결과보고서에 전원과 지도교수 서명을 받아 PDF로 이메일 제출합니다.",
+"topics": [
+"연구실인턴십",
+"결과보고서",
+"반도체",
+"사업단",
+"보고서제출"
+],
+"purpose": "career",
+"is_spam": false,
+"poster_number": 0,
+"left_out": []
+}
+},
+{
+"key": "e605e55c55e99b0337dc",
+"mark": "f4c95b969fa81645",
+"days": 0,
+"rules": 1,
+"duties": 2,
+"pays": false,
+"answer": {
+"intent": "do",
+"programs": [],
+"conditions": [
+{
+"number": 1,
+"replaces": "캡스톤종합설계1 수강 예정 학생",
+"quote": "2027학년도 1학기 캡스톤종합설계1 안내",
+"source": "body",
+"role": "must",
+"text": "2027학년도 1학기 캡스톤종합설계1 수강 예정 학생",
+"program": "",
+"about": "other",
+"values": [],
+"when": "later"
+}
+],
+"details": [
+{
+"number": 0,
+"replaces": "조 결성·지도교수 확정 후 [이메일]로 조장이 메일 발송",
+"quote": "지도현황 파악을 위해 조 결성 및 지도교수가 확정된 후 [이메일]로 조장이 메일을 보내주시기 바랍니다.",
+"source": "body",
+"slot": "where",
+"text": "조 결성·지도교수 확정 후 조장이 본문 이메일로 지도현황 발송",
+"program": ""
+},
+{
+"quote": "교수 | 인원 | 주제 또는 분야 | 메일주소",
+"source": "body",
+"slot": "select",
+"text": "교수별 지도 인원·주제·분야·메일주소는 본문 표 참고",
+"program": ""
+},
+{
+"quote": "이대석 | 1개 조(3명이내) | 반도체소자 공정 및 분석 *1월부터 진행 예정 | [이메일]",
+"source": "body",
+"slot": "select",
+"text": "반도체소자 공정 및 분석 분야는 1개 조(3명 이내)",
+"program": ""
+},
+{
+"quote": "이대석 | 1개 조(3명이내) | 반도체소자 공정 및 분석 *1월부터 진행 예정 | [이메일]",
+"source": "body",
+"slot": "activity",
+"text": "반도체소자 공정 및 분석 분야는 1월부터 진행 예정",
+"program": ""
+},
+{
+"number": 3,
+"replaces": "",
+"quote": "신현철 | 1개 조 | AI반도체, 집적회로설계 | [이메일]",
+"source": "body",
+"slot": "select",
+"text": "AI반도체, 집적회로설계 분야는 1개 조",
+"program": ""
+},
+{
+"number": 4,
+"replaces": "",
+"quote": "이준환 | 최대 2개 조 | 디지털회로설계 전 분야 | [이메일]",
+"source": "body",
+"slot": "select",
+"text": "디지털회로설계 전 분야는 최대 2개 조",
+"program": ""
+},
+{
+"number": 5,
+"replaces": "",
+"quote": "황인찬 | 1개 조 | 차세대 태양전지 및 발광소자 설계 | [이메일]",
+"source": "body",
+"slot": "select",
+"text": "차세대 태양전지 및 발광소자 설계 분야는 1개 조",
+"program": ""
+},
+{
+"number": 6,
+"replaces": "",
+"quote": "배주영 | 1개 조 | 혼성신호 집적회로 설계 | [이메일]",
+"source": "body",
+"slot": "select",
+"text": "혼성신호 집적회로 설계 분야는 1개 조",
+"program": ""
+}
+],
+"duties": [
+{
+"quote": "*****반드시 수강신청기간에 수강신청을 하셔야합니다.",
+"source": "body",
+"text": "반드시 수강신청기간에 수강신청해야 함"
+},
+{
+"quote": "각 교수님별로 조기마감 될 수도 있기 때문에, 속히 진행하시길 권장드립니다.",
+"source": "body",
+"text": "교수별로 조기 마감될 수 있음"
+}
+],
+"deadlines": [],
+"glance": [
+{
+"quote": "지도현황 파악을 위해 조 결성 및 지도교수가 확정된 후 [이메일]로 조장이 메일을 보내주시기 바랍니다.",
+"source": "body",
+"kind": "apply",
+"text": "이메일"
+}
+],
+"ended_quote": "",
+"benefit_text": "",
+"apply_method": "조 결성·교수 연락 → 조장이 이메일 발송 → 수강신청",
+"apply_url": "",
+"eligibility_summary": "캡스톤종합설계1 수강 예정 학생",
+"summary": "캡스톤종합설계1 수강생은 조를 짜서 지도교수 지도를 확정해 메일로 알리고 수강신청기간에 신청해야 합니다.",
+"topics": [
+"캡스톤",
+"종합설계",
+"지도교수",
+"조별과제",
+"수강신청",
+"반도체"
+],
+"purpose": "academic",
+"is_spam": false,
+"poster_number": 0,
+"left_out": []
+}
+}
+]

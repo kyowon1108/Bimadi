@@ -1,0 +1,24 @@
+#!/usr/bin/env bash
+# 시험을 돌린다. 인자가 없으면 모든 시험을 여럿이 나눠 동시에 돌린다. 하나만: script/test tests/test_ai.py::이름
+# 다른 날에도 도는지 볼 때: TEST_TODAY=2027-03-05 script/test (2027-03-05T23:50처럼 시각도 된다. 한국 시각)
+# 몇이 나눌지 정할 때: TEST_JOBS=3 script/test
+set -euo pipefail
+cd "$(dirname "$0")/.."
+export PATH="$HOME/.local/bin:$PATH"
+
+# 쓸 수 있는 CPU만큼 나눈다. 컨테이너에서 nproc은 컴퓨터 전체의 수를 말하므로 준 몫을 따로 본다.
+jobs_for_cpus() {
+  local count quota period
+  count=$(nproc)
+  if read -r quota period 2>/dev/null </sys/fs/cgroup/cpu.max && [ "$quota" != max ]; then
+    quota=$(((quota + period - 1) / period))
+    [ "$quota" -ge "$count" ] || count=$quota
+  fi
+  [ "$count" -le 8 ] || count=8 # 더 늘리면 저마다 앱을 불러오는 값이 더 든다
+  echo "$count"
+}
+
+if [ $# -eq 0 ]; then
+  set -- --numprocesses "${TEST_JOBS:-$(jobs_for_cpus)}" --dist worksteal --quiet
+fi
+exec uv run --no-sync --offline pytest "$@"
